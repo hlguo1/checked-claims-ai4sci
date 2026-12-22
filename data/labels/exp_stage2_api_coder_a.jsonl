@@ -1,0 +1,280 @@
+{"id": "EVC_00412", "verdict": "neither", "rationale": "Preprint on Zenodo (not peer-reviewed) evaluating general TCR representations rather than TULIP's headline claims."}
+{"id": "EVC_00477", "verdict": "neither", "rationale": "Preprint on Research Square (not peer-reviewed)."}
+{"id": "EVC_00475", "verdict": "neither", "rationale": "Author reply with empty candidate text (insufficient evidence and not a non-author critique)."}
+{"id": "EVC_00698", "verdict": "neither", "rationale": "Reproduces a separate 2007–2023 geodetic InSAR/GNSS inversion model rather than the target study's ML-based seismic catalog findings."}
+{"id": "EVC_00374", "verdict": "critique", "rationale": "Peer-reviewed non-author article systematically testing AlphaFold 3 under mutations and finding severe structural invariance and unreliable confidence metrics that dispute its accuracy and generalization claims."}
+{"id": "EVC_00484", "verdict": "neither", "rationale": "Empty candidate text provides insufficient evidence to determine whether the correction alters a headline claim."}
+{"id": "EVC_00662", "verdict": "neither", "rationale": "Brief descriptive editorial highlight summarizing the study without disputing or re-testing its claims."}
+{"id": "EVC_00278", "verdict": "neither", "rationale": "Single-protein application finding experimental discrepancies with an unspecified AlphaFold-predicted NS4B oligomer model, without disputing AlphaFold 3's headline benchmark claims."}
+{"id": "EVC_00673", "verdict": "neither", "rationale": "Tests unnamed ML conformational sampling for downstream rigid protein-protein docking rather than disputing or reproducing BioEmu's headline claims."}
+{"id": "EVC_00647", "verdict": "neither", "rationale": "Empty candidate text provides insufficient evidence (and title suggests a positive commentary)."}
+{"id": "EVC_00709", "verdict": "neither", "rationale": "Empty candidate text provides insufficient evidence (and title suggests a positive commentary)."}
+{"id": "EVC_00053", "verdict": "neither", "rationale": "Preprint on bioRxiv (not peer-reviewed) assessing PoseBusters checks on RNA-ligand complexes."}
+{"id": "EVC_00667", "verdict": "neither", "rationale": "Preprint on Research Square (not peer-reviewed)."}
+{"id": "EVC_00075", "verdict": "neither", "rationale": "Empty candidate text for a research highlight/commentary."}
+{"id": "EVC_00402", "verdict": "neither", "rationale": "Empty candidate text for a research highlight/commentary."}
+{"id": "EVC_00419", "verdict": "neither", "rationale": "Empty candidate text for a research highlight/commentary."}
+{"id": "EVC_00085", "verdict": "critique", "rationale": "Peer-reviewed non-author review demonstrating issues with AlphaFold 3 on protein-DNA recognition and challenging its headline protein-nucleic acid interaction accuracy claim."}
+{"id": "EVC_00462", "verdict": "neither", "rationale": "Brief descriptive editorial highlight summarizing the study without disputing or re-testing its claims."}
+{"id": "EVC_00452", "verdict": "neither", "rationale": "Empty candidate text provides insufficient evidence (and title suggests a positive commentary)."}
+{"id": "EVC_00078", "verdict": "neither", "rationale": "Protocol and application paper using AlphaFold 3 to model glycans with caveats on static models, neither disputing nor re-testing its headline benchmark claims."}
+{"id": "EVC_00416", "verdict": "neither", "rationale": "Descriptive commentary summarizing the study without disputing or re-testing its claims."}
+{"id": "EVC_00392", "verdict": "neither", "rationale": "Empty candidate text provides insufficient evidence to evaluate whether this letter disputes a headline claim."}
+{"id": "EVC_00542", "verdict": "neither", "rationale": "Empty candidate text for a commentary/highlight."}
+{"id": "EVC_00046", "verdict": "neither", "rationale": "Protocol paper on modeling glycans with AlphaFold 3 that does not mention, dispute, or re-test RoseTTAFold All-Atom."}
+{"id": "EVC_00543", "verdict": "neither", "rationale": "Preprint on SSRN (not peer-reviewed) with empty candidate text."}
+{"id": "EVC_00557", "verdict": "neither", "rationale": "General literature-based conceptual analysis of diffusion models for crystal design that does not name or specifically dispute MatterGen's headline claims."}
+{"id": "EVC_00643", "verdict": "neither", "rationale": "Empty candidate text for a commentary/highlight."}
+{"id": "EVC_00646", "verdict": "neither", "rationale": "Author reply with empty candidate text."}
+{"id": "EVC_00422", "verdict": "neither", "rationale": "Empty candidate text provides insufficient evidence to evaluate the article's relationship to NeuralGCM."}
+{"id": "EVC_00499", "verdict": "neither", "rationale": "Preprint on arXiv (not peer-reviewed)."}
+{"id": "EVC_00408", "verdict": "neither", "rationale": "Positive commentary praising the study rather than disputing or re-testing its claims."}
+{"id": "EVC_00723", "verdict": "neither", "rationale": "Empty candidate text for a commentary/highlight."}
+{"id": "EVC_00599", "verdict": "neither", "rationale": "Brief descriptive editorial highlight summarizing the study without disputing or re-testing its claims."}
+{"id": "EVC_00056", "verdict": "neither", "rationale": "Letter critiques a different Heliyon review on epitope-based vaccine design rather than RoseTTAFold All-Atom."}
+{"id": "EVC_00191", "verdict": "neither", "rationale": "Preprint on arXiv (not peer-reviewed)."}
+{"id": "EVC_00545", "verdict": "neither", "rationale": "Letter responding to a separate editorial while positively citing the study's in silico toxin-neutralizing approach."}
+{"id": "EVC_00393", "verdict": "neither", "rationale": "Unrelated correspondence on biliary tract cancer with empty candidate text."}
+{"id": "EVC_00688", "verdict": "neither", "rationale": "Preprint on arXiv (not peer-reviewed)."}
+{"id": "EVC_00359", "verdict": "neither", "rationale": "Preprint on bioRxiv (not peer-reviewed)."}
+{"id": "EVC_00704", "verdict": "neither", "rationale": "Unrelated author reply with empty candidate text."}
+{"id": "EVC_00407", "verdict": "neither", "rationale": "Empty candidate text for a research highlight/commentary."}
+{"id": "EVC_00113", "verdict": "neither", "rationale": "Preprint on bioRxiv (not peer-reviewed)."}
+{"id": "EVC_00424", "verdict": "neither", "rationale": "Preprint on arXiv (not peer-reviewed)."}
+{"id": "EVC_00563", "verdict": "neither", "rationale": "Empty candidate text provides insufficient evidence to determine whether the correction alters a headline claim."}
+{"id": "EVC_00262", "verdict": "neither", "rationale": "Preprint on bioRxiv (not peer-reviewed)."}
+{"id": "EVC_00459", "verdict": "neither", "rationale": "Empty candidate text provides insufficient evidence to determine whether the correction alters a headline claim."}
+{"id": "EVC_00621", "verdict": "neither", "rationale": "Author reply with empty candidate text."}
+{"id": "EVC_00375", "verdict": "neither", "rationale": "Zenodo dataset deposit containing raw AlphaFold 3 outputs rather than a peer-reviewed publication disputing headline claims."}
+{"id": "EVC_00482", "verdict": "neither", "rationale": "PNAS commentary lacks text and shows no evidence of disputing the study's headline claims."}
+{"id": "EVC_00418", "verdict": "neither", "rationale": "PNAS commentary lacks text and shows no evidence of disputing the study's headline claims."}
+{"id": "EVC_00368", "verdict": "neither", "rationale": "Non-peer-reviewed ChemRxiv preprint benchmarking docking engines and RoseTTAFold-All-Atom rather than AlphaFold 3."}
+{"id": "EVC_00289", "verdict": "neither", "rationale": "Non-peer-reviewed Zenodo preprint evaluating Chai-1, Boltz-2, and Protenix on covalent complexes."}
+{"id": "EVC_00495", "verdict": "neither", "rationale": "Positive Science commentary summarizing the study without disputing or re-testing its claims."}
+{"id": "EVC_00691", "verdict": "neither", "rationale": "Positive Cell Host & Microbe commentary summarizing the study without disputing or re-testing its claims."}
+{"id": "EVC_00413", "verdict": "neither", "rationale": "Author correction lacks text, so it cannot be determined whether any headline claim was changed."}
+{"id": "EVC_00065", "verdict": "neither", "rationale": "Reply by the original study authors defending their 2024 analysis against external criticism."}
+{"id": "EVC_00569", "verdict": "neither", "rationale": "Descriptive Science commentary summarizing the study without disputing or re-testing its claims."}
+{"id": "EVC_00421", "verdict": "neither", "rationale": "Non-peer-reviewed arXiv preprint evaluating AIMIP climate models."}
+{"id": "EVC_00555", "verdict": "neither", "rationale": "NeurIPS paper critiquing general crystal structure prediction datasets and match-rate metrics without directly disputing MatterGen's headline claims."}
+{"id": "EVC_00077", "verdict": "neither", "rationale": "Addendum lacks text, so it cannot be determined whether any headline claim was altered or re-scoped."}
+{"id": "EVC_00076", "verdict": "neither", "rationale": "Letter comments on a different article and contains no text."}
+{"id": "EVC_00573", "verdict": "neither", "rationale": "PNAS commentary lacks text and gives no evidence of disputing the study's headline claims."}
+{"id": "EVC_00395", "verdict": "neither", "rationale": "Positive Science commentary summarizing the study without disputing or re-testing its claims."}
+{"id": "EVC_00054", "verdict": "neither", "rationale": "Non-peer-reviewed ChemRxiv preprint benchmarking docking methods including RoseTTAFold-All-Atom."}
+{"id": "EVC_00689", "verdict": "neither", "rationale": "Positive commentary title with no text and no evidence of disputing or re-testing claims."}
+{"id": "EVC_00312", "verdict": "neither", "rationale": "Non-peer-reviewed bioRxiv preprint benchmarking Chai-1, Boltz-1, and Protenix."}
+{"id": "EVC_00577", "verdict": "neither", "rationale": "Author reply to a comment, with no text provided."}
+{"id": "EVC_00476", "verdict": "neither", "rationale": "Positive PNAS commentary title with no text and no evidence of disputing or re-testing claims."}
+{"id": "EVC_00376", "verdict": "neither", "rationale": "Non-peer-reviewed ChemRxiv preprint auditing a co-folding virtual screening cascade."}
+{"id": "EVC_00454", "verdict": "neither", "rationale": "Non-peer-reviewed bioRxiv preprint examining model-selection stability in connectome-constrained circuit models."}
+{"id": "EVC_00182", "verdict": "critique", "rationale": "Peer-reviewed JCIM study finds AlphaFold 3 achieves under 10% hit rate at 2 A RMSD and fails to outperform AutoDock Vina on physically plausible enzyme-substrate complexes, disputing its protein-ligand accuracy claim."}
+{"id": "EVC_00600", "verdict": "neither", "rationale": "Positive commentary title with no text and no evidence of disputing or re-testing claims."}
+{"id": "EVC_00550", "verdict": "neither", "rationale": "NeurIPS paper evaluating standard PLM embeddings on phylogenetic reconstruction to introduce Phyla rather than testing or disputing ESM3's generative design claims."}
+{"id": "EVC_00017", "verdict": "neither", "rationale": "Protein Science article extends ThermoMPNN to double mutants and notes poor epistasis prediction without disputing the study's single-point mutation claims."}
+{"id": "EVC_00003", "verdict": "neither", "rationale": "Author correction lacks text, so it cannot be determined whether any headline claim was changed."}
+{"id": "EVC_00478", "verdict": "neither", "rationale": "Non-peer-reviewed arXiv preprint; preprints are excluded from critique."}
+{"id": "EVC_00572", "verdict": "neither", "rationale": "Correction lacks text, so it cannot be determined whether any headline claim was changed."}
+{"id": "EVC_00514", "verdict": "neither", "rationale": "Erratum lacks text, so it cannot be determined whether any headline claim was changed."}
+{"id": "EVC_00074", "verdict": "neither", "rationale": "Positive Science commentary summarizing the study without disputing or re-testing its claims."}
+{"id": "EVC_00322", "verdict": "neither", "rationale": "Non-peer-reviewed bioRxiv preprint benchmarking single-site mutation-induced structural change prediction."}
+{"id": "EVC_00058", "verdict": "neither", "rationale": "Non-peer-reviewed SSRN preprint with no text."}
+{"id": "EVC_00593", "verdict": "neither", "rationale": "Author reply to a comment, with no text provided."}
+{"id": "EVC_00071", "verdict": "neither", "rationale": "Erratum lacks text, so it cannot be determined whether any headline claim was changed."}
+{"id": "EVC_00554", "verdict": "neither", "rationale": "Article lacks text, so it cannot be determined whether MatterGen or its headline claims were tested or disputed."}
+{"id": "EVC_00391", "verdict": "neither", "rationale": "Letter lacks text and targets AlphaFold2 rather than AlphaFold 3's headline claims."}
+{"id": "EVC_00396", "verdict": "neither", "rationale": "Positive commentary title with no text and no evidence of disputing or re-testing claims."}
+{"id": "EVC_00721", "verdict": "neither", "rationale": "Non-peer-reviewed Zenodo preprint; preprints are excluded from critique."}
+{"id": "EVC_00595", "verdict": "neither", "rationale": "Author correction lacks text, so it cannot be determined whether any headline claim was changed."}
+{"id": "EVC_00060", "verdict": "neither", "rationale": "Rejoinder broadly reflecting on responsible AI and evaluation standards without presenting evidence or specifying a disputed headline claim in its text."}
+{"id": "EVC_01220", "verdict": "neither", "rationale": "Publisher correction notice has no text describing what changed, so there is insufficient evidence of a headline-claim change."}
+{"id": "EVC_00882", "verdict": "neither", "rationale": "Author correction contains only a generic amendment link pointer with insufficient text to assess whether a headline claim changed."}
+{"id": "EVC_01291", "verdict": "neither", "rationale": "Author correction notice has empty text, providing insufficient information to determine if any headline claim changed."}
+{"id": "EVC_01343", "verdict": "neither", "rationale": "The letter introduces a separate web platform (READRetro web) rather than disputing or re-testing BioNavi-NP's headline claims."}
+{"id": "EVC_01833", "verdict": "neither", "rationale": "This candidate is a preprint (and benchmarks GPT-5.1 on a different catalysis task rather than LLM-RDF)."}
+{"id": "EVC_01926", "verdict": "neither", "rationale": "The article gives a general conceptual analysis of diffusion-model failure modes without naming or specifically disputing Chemeleon's headline claims."}
+{"id": "EVC_01544", "verdict": "neither", "rationale": "This candidate is a preprint (and audits a different preprint's composite score rather than this study)."}
+{"id": "EVC_01218", "verdict": "neither", "rationale": "The letter has empty candidate text, leaving insufficient information to determine whether it disputes CRISPRon's headline claims."}
+{"id": "EVC_01132", "verdict": "neither", "rationale": "Author correction provides only a DOI link with insufficient text to tell whether any headline claim changed."}
+{"id": "EVC_01629", "verdict": "neither", "rationale": "The reusability report evaluates and reproduces RXNGraphormer, a different model than this study's RetroExplainer."}
+{"id": "EVC_01934", "verdict": "neither", "rationale": "Author correction notice has empty text, providing insufficient evidence of any headline-claim change."}
+{"id": "EVC_01553", "verdict": "neither", "rationale": "Publisher correction notice has empty text, providing insufficient evidence of any headline-claim change."}
+{"id": "EVC_00810", "verdict": "neither", "rationale": "The letter has empty text and an unrelated title on early bactericidal activity, giving insufficient evidence of a critique."}
+{"id": "EVC_00823", "verdict": "neither", "rationale": "The PubMed comment has empty text and a positive news-style title summarizing the study."}
+{"id": "EVC_01288", "verdict": "neither", "rationale": "This candidate is a preprint (and evaluates NRI on CFD/acoustic source localization rather than protein allostery)."}
+{"id": "EVC_01786", "verdict": "neither", "rationale": "Author correction notice has empty text, providing insufficient evidence of any headline-claim change."}
+{"id": "EVC_00793", "verdict": "neither", "rationale": "The article proposes a different simulated memristor bridge synapse architecture rather than disputing or reproducing the study's fabricated multilayer hardware claims."}
+{"id": "EVC_01811", "verdict": "neither", "rationale": "This candidate is a preprint (and does not list GraphEC among the re-run published methods)."}
+{"id": "EVC_01759", "verdict": "neither", "rationale": "Author correction notice has empty text, providing insufficient evidence of any headline-claim change."}
+{"id": "EVC_01804", "verdict": "neither", "rationale": "Author correction notice has empty text, providing insufficient evidence of any headline-claim change."}
+{"id": "EVC_01044", "verdict": "neither", "rationale": "Author correction notice has empty text, providing insufficient evidence of any headline-claim change."}
+{"id": "EVC_01637", "verdict": "neither", "rationale": "Author correction notice has empty text, providing insufficient evidence of any headline-claim change."}
+{"id": "EVC_00871", "verdict": "neither", "rationale": "The letter has empty candidate text, leaving insufficient information to determine whether it disputes DeepHF's headline claims."}
+{"id": "EVC_01825", "verdict": "neither", "rationale": "This candidate is a preprint, which is excluded from critique coding under the rules."}
+{"id": "EVC_00857", "verdict": "neither", "rationale": "The comment disputes a different paper (van Gerwen et al., 2022) on reaction barrier heights rather than ANI-1ccx."}
+{"id": "EVC_01466", "verdict": "neither", "rationale": "The letter introduces a separate web platform (READRetro web) rather than disputing or re-testing this study's hybrid synthesis planning claims."}
+{"id": "EVC_01738", "verdict": "neither", "rationale": "Publisher correction notice has empty text, providing insufficient evidence of any headline-claim change."}
+{"id": "EVC_01197", "verdict": "neither", "rationale": "Author correction notice has empty text, providing insufficient evidence of any headline-claim change."}
+{"id": "EVC_01564", "verdict": "neither", "rationale": "This candidate is a preprint, which is excluded from critique coding even though it reappraises the CMRT dataset."}
+{"id": "EVC_01704", "verdict": "neither", "rationale": "The TarPass benchmark evaluates 15 unnamed models across broad paradigms without naming this study or disputing its specific headline claims."}
+{"id": "EVC_01746", "verdict": "neither", "rationale": "The article studies declining inner-core tropical cyclone precipitation rather than disputing this study's global DIST30 footprint expansion finding."}
+{"id": "EVC_02026", "verdict": "neither", "rationale": "The candidate article has empty text, providing insufficient evidence of any critique or confirmation."}
+{"id": "EVC_02017", "verdict": "neither", "rationale": "Author correction notice has empty text, providing insufficient evidence of any headline-claim change."}
+{"id": "EVC_01075", "verdict": "neither", "rationale": "The article broadly compares ML methods for aqueous solubility without naming, disputing, or reproducing this study's specific headline claims."}
+{"id": "EVC_01435", "verdict": "neither", "rationale": "Author correction notice has empty text, providing insufficient evidence of any headline-claim change."}
+{"id": "EVC_01377", "verdict": "neither", "rationale": "The article examines temporal ordering of drought propagation pathways rather than disputing or re-testing this study's LAI sensitivity to soil moisture claims."}
+{"id": "EVC_01826", "verdict": "neither", "rationale": "The TarPass benchmark evaluates 15 unnamed models across broad paradigms without naming TamGen or disputing its specific headline claims."}
+{"id": "EVC_01606", "verdict": "neither", "rationale": "Author correction notice has empty text, providing insufficient evidence of any headline-claim change."}
+{"id": "EVC_01769", "verdict": "neither", "rationale": "Author correction notice has empty text, providing insufficient evidence of any headline-claim change."}
+{"id": "EVC_00862", "verdict": "neither", "rationale": "The letter has empty candidate text (and its title aligns with rather than disputes the study's Xist B/C Polycomb claim)."}
+{"id": "EVC_01853", "verdict": "neither", "rationale": "This candidate is a preprint, which is excluded from critique coding under the rules."}
+{"id": "EVC_01263", "verdict": "neither", "rationale": "The meta-study surveys 532 groundwater ML papers on validation and persistence baselines without naming or disputing this study's Germany RCP8.5 projections."}
+{"id": "EVC_01526", "verdict": "neither", "rationale": "This candidate is a preprint (and benchmarks Chai-1, Boltz-1, and Protenix rather than IgFold)."}
+{"id": "EVC_01841", "verdict": "neither", "rationale": "Author correction notice has empty text, providing insufficient evidence of any headline-claim change."}
+{"id": "EVC_01174", "verdict": "neither", "rationale": "This candidate is a preprint (and examines internal uncertainty propagation rather than disputing dPL's scaling claims)."}
+{"id": "EVC_01019", "verdict": "neither", "rationale": "Author correction contains only a generic amendment link pointer with insufficient text to assess whether a headline claim changed."}
+{"id": "EVC_01869", "verdict": "neither", "rationale": "Author correction notice has empty text, providing insufficient evidence of any headline-claim change."}
+{"id": "EVC_01030", "verdict": "neither", "rationale": "The article benchmarks a local MACE NNP for aqueous MgCl2 rather than disputing or re-testing this study's fourth-generation non-local neural network potential."}
+{"id": "EVC_01349", "verdict": "neither", "rationale": "This candidate is a preprint (and characterizes a failure mode in MACE-MPA-0 rather than PFP)."}
+{"id": "EVC_00907", "verdict": "neither", "rationale": "The article gives a general critique of random train-test splitting in small-crystal prediction without naming or disputing this study's transfer-learning claims."}
+{"id": "EVC_00982", "verdict": "neither", "rationale": "Author correction contains only a generic amendment link pointer with insufficient text to assess whether a headline claim changed."}
+{"id": "EVC_01697", "verdict": "neither", "rationale": "The TarPass benchmark evaluates 15 unnamed models across broad paradigms without naming PMDM or disputing its specific headline claims."}
+{"id": "EVC_01669", "verdict": "neither", "rationale": "Author correction has empty candidate text, so it cannot be determined whether a headline claim changed."}
+{"id": "EVC_01703", "verdict": "neither", "rationale": "Author correction has empty candidate text, so it cannot be determined whether a headline claim changed."}
+{"id": "EVC_01986", "verdict": "neither", "rationale": "Author correction has empty candidate text, so it cannot be determined whether a headline claim changed."}
+{"id": "EVC_01836", "verdict": "neither", "rationale": "Author correction has empty candidate text, so it cannot be determined whether a headline claim changed."}
+{"id": "EVC_01723", "verdict": "neither", "rationale": "Systematic review of SOH benchmark reporting protocols across 168 studies that does not specifically dispute or re-test the target study's claims."}
+{"id": "EVC_01903", "verdict": "neither", "rationale": "Preprint with empty candidate text, ineligible as a peer-reviewed critique or confirmation."}
+{"id": "EVC_01471", "verdict": "neither", "rationale": "Publisher correction has empty candidate text, so it cannot be determined whether a headline claim changed."}
+{"id": "EVC_01403", "verdict": "neither", "rationale": "Field-wide audit of 532 groundwater ML studies that does not identify, re-test, or dispute this study's global fluoride hazard map claims."}
+{"id": "EVC_02015", "verdict": "neither", "rationale": "Preprint with empty candidate text, ineligible as a peer-reviewed critique or confirmation."}
+{"id": "EVC_01040", "verdict": "neither", "rationale": "General failure-mode analysis of one-step retrosynthesis models that does not specifically target or dispute this study's SMILES-augmentation claims."}
+{"id": "EVC_01908", "verdict": "neither", "rationale": "Applies a similar MLFF grand canonical NQE approach to a different reaction (CO reduction on Cu(111) rather than hydrogen evolution) without re-testing or disputing the target study's claims."}
+{"id": "EVC_01889", "verdict": "neither", "rationale": "Author correction has empty candidate text, so it cannot be determined whether a headline claim changed."}
+{"id": "EVC_01492", "verdict": "neither", "rationale": "Letter critiques a different paper (van Gerwen et al., 2022) on reaction barrier heights rather than the target study on transition state structures."}
+{"id": "EVC_01661", "verdict": "neither", "rationale": "Author correction has empty candidate text, so it cannot be determined whether a headline claim changed."}
+{"id": "EVC_00822", "verdict": "neither", "rationale": "Candidate article has empty text, providing insufficient evidence to judge whether it critiques or confirms the study's claims."}
+{"id": "EVC_00958", "verdict": "neither", "rationale": "Correction notice contains only boilerplate amendment text with no details on whether a headline claim changed."}
+{"id": "EVC_01119", "verdict": "neither", "rationale": "General study of deep-learning RNA folding caveats on synthetic data that does not name MXfold2 or specifically dispute its thermodynamic-integration claims."}
+{"id": "EVC_01188", "verdict": "neither", "rationale": "Broad epistemological discussion of protein function prediction that does not name DeepFRI or specifically dispute or re-test its claims."}
+{"id": "EVC_01671", "verdict": "neither", "rationale": "Multi-tool benchmark on enzyme-substrate complexes finding low geometric accuracy across all eight ML docking tools without disputing DynamicBind's published study, and noting DynamicBind positively for active-site localization."}
+{"id": "EVC_01831", "verdict": "neither", "rationale": "Author correction has empty candidate text, so it cannot be determined whether a headline claim changed."}
+{"id": "EVC_01024", "verdict": "neither", "rationale": "Correction notice contains only boilerplate amendment text with no details on whether a headline claim changed."}
+{"id": "EVC_00974", "verdict": "neither", "rationale": "Conceptual decision-theoretic article on predictive uncertainty in experimental selection that does not mention, re-test, or dispute the target study's claims."}
+{"id": "EVC_00877", "verdict": "neither", "rationale": "Field-wide critique of Materials Project dataset bias that does not identify, re-test, or dispute the target study's stoichiometry-based model claims."}
+{"id": "EVC_01152", "verdict": "neither", "rationale": "Author correction has empty candidate text, so it cannot be determined whether a headline claim changed."}
+{"id": "EVC_01397", "verdict": "neither", "rationale": "Examines MODIS/VIIRS surface albedo harmonization and 1941-2024 trends without disputing or re-testing the study's cloud radiative effect claims."}
+{"id": "EVC_00904", "verdict": "neither", "rationale": "Correction notice contains only boilerplate amendment text with no details on whether a headline claim changed."}
+{"id": "EVC_01565", "verdict": "neither", "rationale": "Author correction has empty candidate text, so it cannot be determined whether a headline claim changed."}
+{"id": "EVC_01733", "verdict": "neither", "rationale": "Preprint with empty candidate text, ineligible as a peer-reviewed critique or confirmation."}
+{"id": "EVC_01241", "verdict": "neither", "rationale": "General literature-based analysis of GNN fine-tuning failures in small-data materials regimes that does not identify, re-test, or dispute the target study's specific cross-property transfer-learning results."}
+{"id": "EVC_00867", "verdict": "neither", "rationale": "Methodological guide on caveats in NN-based optical equalizers that does not dispute or re-test the target study's specific experimental demonstration."}
+{"id": "EVC_01711", "verdict": "neither", "rationale": "arXiv preprint presenting a theoretical Ising-to-NN correspondence without disputing or re-testing the study's equilibrium propagation training claims."}
+{"id": "EVC_00996", "verdict": "neither", "rationale": "Preprint auditing waveform provenance and a PhaseNet-style baseline, ineligible as a peer-reviewed critique or confirmation."}
+{"id": "EVC_01863", "verdict": "neither", "rationale": "Preprint evaluating on-board BMS SOH reporting across manufacturers, ineligible as a peer-reviewed critique or confirmation."}
+{"id": "EVC_01272", "verdict": "neither", "rationale": "General failure-mode analysis of GNNs for metastable phase energies that does not identify, re-test, or dispute the target study's crystal structure prediction claims."}
+{"id": "EVC_01948", "verdict": "neither", "rationale": "Author correction has empty candidate text, so it cannot be determined whether a headline claim changed."}
+{"id": "EVC_01400", "verdict": "neither", "rationale": "Evaluates phylogenetic reasoning from PLM embeddings without naming ProtGPT2 or disputing or re-testing its de novo protein generation claims."}
+{"id": "EVC_02012", "verdict": "neither", "rationale": "Publisher correction has empty candidate text, so it cannot be determined whether a headline claim changed."}
+{"id": "EVC_01237", "verdict": "neither", "rationale": "Candidate article on ALS has empty text, providing insufficient evidence of disputing or re-testing the target Parkinson's study's claims."}
+{"id": "EVC_01718", "verdict": "neither", "rationale": "arXiv preprint analyzing Q events in wall-bounded turbulence, ineligible as a peer-reviewed critique or confirmation."}
+{"id": "EVC_00770", "verdict": "neither", "rationale": "Comparative benchmark of four MLFFs on azobenzene isomerization confirming global 1 kcal/mol accuracy for sGDML while noting general transition-region challenges rather than disputing the target study's published results."}
+{"id": "EVC_01144", "verdict": "neither", "rationale": "Letter on genetic studies of liver injury has empty candidate text and does not address the target HLA imputation study's claims."}
+{"id": "EVC_01574", "verdict": "neither", "rationale": "Author correction has empty candidate text, so it cannot be determined whether a headline claim changed."}
+{"id": "EVC_01821", "verdict": "neither", "rationale": "bioRxiv preprint benchmarking splice-disruption predictors, ineligible as a peer-reviewed critique or confirmation."}
+{"id": "EVC_01855", "verdict": "neither", "rationale": "Unrelated medical-education letter with empty candidate text."}
+{"id": "EVC_01118", "verdict": "neither", "rationale": "bioRxiv preprint re-evaluating epigenetic control of alternative splicing, ineligible as a peer-reviewed critique or confirmation."}
+{"id": "EVC_01561", "verdict": "neither", "rationale": "General theoretical analysis of deep-learning image super-resolution in microscopy that does not name, re-test, or specifically dispute SFSRM's claims."}
+{"id": "EVC_01219", "verdict": "neither", "rationale": "Publisher correction has empty candidate text, so it cannot be determined whether a headline claim changed."}
+{"id": "EVC_01012", "verdict": "neither", "rationale": "ChemRxiv preprint analyzing MOF topology hold-out splits, ineligible as a peer-reviewed critique or confirmation."}
+{"id": "EVC_00746", "verdict": "neither", "rationale": "Corrigendum only adds a missing funding acknowledgement and does not alter any headline claim."}
+{"id": "EVC_00972", "verdict": "neither", "rationale": "General failure-mode analysis of uncertainty sampling for defect formation energies that does not identify, re-test, or dispute the target study's claims."}
+{"id": "EVC_01545", "verdict": "neither", "rationale": "bioRxiv preprint benchmarking AI-designed VHH antibodies, ineligible as a peer-reviewed critique or confirmation."}
+{"id": "EVC_01182", "verdict": "neither", "rationale": "Positive follow-on commentary written by the original team rather than a non-author critique or independent confirmation."}
+{"id": "EVC_00942", "verdict": "neither", "rationale": "Letter critiques a different paper on cerium oxide catalysts rather than the target study on CO on platinum."}
+{"id": "EVC_00944", "verdict": "neither", "rationale": "Bare amendment notice provides no text showing whether a headline claim changed."}
+{"id": "EVC_01106", "verdict": "neither", "rationale": "Author reply concerning a different paper on soil water flow equations."}
+{"id": "EVC_01748", "verdict": "neither", "rationale": "ChemRxiv preprint, which is excluded from critique/confirmation labels."}
+{"id": "EVC_01695", "verdict": "neither", "rationale": "Empty Publisher Correction notice lacks text indicating any headline claim change."}
+{"id": "EVC_01255", "verdict": "neither", "rationale": "ESS Open Archive preprint, which is excluded from critique/confirmation labels."}
+{"id": "EVC_01305", "verdict": "neither", "rationale": "Addresses out-of-scope magnetic ordering for E(3)-equivariant networks generally without disputing the study's non-magnetic accuracy or data-efficiency claims."}
+{"id": "EVC_01313", "verdict": "neither", "rationale": "arXiv preprint evaluating a different model (FAIRChem UMA), excluded by preprint rule."}
+{"id": "EVC_01807", "verdict": "neither", "rationale": "Author reply about a different paper (Francoeur et al. 2025) that only briefly mentions this study."}
+{"id": "EVC_01204", "verdict": "neither", "rationale": "Empty Author Correction notice lacks text indicating any headline claim change."}
+{"id": "EVC_01716", "verdict": "neither", "rationale": "Empty candidate text provides insufficient information to assess the relationship."}
+{"id": "EVC_00921", "verdict": "neither", "rationale": "Case study on Ti-6Al-4V diffractograms supports simulated-data pretraining rather than disputing or reproducing the study's Sr-Li-Al-O phase-identification claim."}
+{"id": "EVC_01344", "verdict": "neither", "rationale": "General failure-mode discussion of GNN formation-energy models on metastable phases without testing or disputing the study's carbon phase-diagram workflow."}
+{"id": "EVC_00913", "verdict": "critique", "rationale": "Peer-reviewed Bioinformatics study by non-authors providing inter-family cross-validation evidence that many existing deep learning RNA secondary structure models fail to generalize."}
+{"id": "EVC_01798", "verdict": "neither", "rationale": "Empty Publisher Correction notice lacks text indicating any headline claim change."}
+{"id": "EVC_01785", "verdict": "neither", "rationale": "Empty Publisher Correction notice lacks text indicating any headline claim change."}
+{"id": "EVC_01456", "verdict": "neither", "rationale": "Empty Author Correction notice lacks text indicating any headline claim change."}
+{"id": "EVC_01067", "verdict": "neither", "rationale": "Comment explicitly targeting a different paper (van Gerwen et al. 2022) on reaction barrier heights."}
+{"id": "EVC_01324", "verdict": "neither", "rationale": "General failure-mode study of locality in ML potentials for charge-transfer materials without disputing the study's specific headline claims."}
+{"id": "EVC_01398", "verdict": "neither", "rationale": "Empty CommentIn text provides insufficient information to classify as critique or confirmation."}
+{"id": "EVC_01483", "verdict": "neither", "rationale": "Empty author reply concerning a different topic (graph neural networks for maximum independent set)."}
+{"id": "EVC_01983", "verdict": "neither", "rationale": "Empty Author Correction notice lacks text indicating any headline claim change."}
+{"id": "EVC_01761", "verdict": "neither", "rationale": "Research Square preprint, which is excluded from critique/confirmation labels."}
+{"id": "EVC_00768", "verdict": "neither", "rationale": "Editorial Comment targeting a different paper (Ota et al. 2018 on ghost cytometry)."}
+{"id": "EVC_02035", "verdict": "neither", "rationale": "Empty Author Correction notice lacks text indicating any headline claim change."}
+{"id": "EVC_01751", "verdict": "neither", "rationale": "Empty Author Correction notice lacks text indicating any headline claim change."}
+{"id": "EVC_01193", "verdict": "neither", "rationale": "Empty Author Correction notice lacks text indicating any headline claim change."}
+{"id": "EVC_01848", "verdict": "neither", "rationale": "Zenodo preprint, which is excluded from critique/confirmation labels."}
+{"id": "EVC_00756", "verdict": "neither", "rationale": "Author Correction only adds a missing funding acknowledgement."}
+{"id": "EVC_01773", "verdict": "neither", "rationale": "Empty Author Correction notice lacks text indicating any headline claim change."}
+{"id": "EVC_01485", "verdict": "neither", "rationale": "Empty Author Correction notice lacks text indicating any headline claim change."}
+{"id": "EVC_01147", "verdict": "neither", "rationale": "Bare correction link provides no text showing whether a headline claim changed."}
+{"id": "EVC_01350", "verdict": "neither", "rationale": "ChemRxiv preprint, which is excluded from critique/confirmation labels."}
+{"id": "EVC_01753", "verdict": "neither", "rationale": "Empty Author Correction notice lacks text indicating any headline claim change."}
+{"id": "EVC_01210", "verdict": "neither", "rationale": "Variational analysis of 2003-2018 deep ocean warming does not re-test or dispute the study's 1946-2019 ANN reconstruction or 1960-1990 cooling claim."}
+{"id": "EVC_01774", "verdict": "neither", "rationale": "Evaluates double-point mutation epistasis across models generally while acknowledging single-point advances, without disputing the study's headline claims."}
+{"id": "EVC_01256", "verdict": "neither", "rationale": "arXiv preprint, which is excluded from critique/confirmation labels."}
+{"id": "EVC_01481", "verdict": "neither", "rationale": "Tests ML-assisted Monte Carlo sampling on Potts/graph-coloring problems rather than the study's deep RL solver for Edwards-Anderson spin glass ground states."}
+{"id": "EVC_01588", "verdict": "neither", "rationale": "Empty candidate text provides insufficient information to determine whether this study's headline claims are disputed."}
+{"id": "EVC_02003", "verdict": "neither", "rationale": "arXiv preprint, which is excluded from critique/confirmation labels."}
+{"id": "EVC_01760", "verdict": "neither", "rationale": "ChemRxiv preprint, which is excluded from critique/confirmation labels."}
+{"id": "EVC_01206", "verdict": "neither", "rationale": "Author reply concerning a different paper on physics-based representations for chemical reactions."}
+{"id": "EVC_00912", "verdict": "neither", "rationale": "Synthetic-data study noting general caveats (such as quadratic base-pair scaling) for unspecified RNA ML models that still capture many properties."}
+{"id": "EVC_01784", "verdict": "neither", "rationale": "Empty Author Correction notice lacks text indicating any headline claim change."}
+{"id": "EVC_01151", "verdict": "neither", "rationale": "Empty Author Correction notice lacks text indicating any headline claim change."}
+{"id": "EVC_01699", "verdict": "neither", "rationale": "Empty Publisher Correction notice lacks text indicating any headline claim change."}
+{"id": "EVC_01843", "verdict": "neither", "rationale": "General critique of carbon-24, perov-5, MP-20 benchmarks and match-rate metrics not cited in the study's abstract."}
+{"id": "EVC_01311", "verdict": "neither", "rationale": "Evaluates DeePMD neural network potentials on water rather than the study's E(3)-equivariant GNN architecture."}
+{"id": "EVC_01153", "verdict": "neither", "rationale": "arXiv preprint, which is excluded from critique/confirmation labels."}
+{"id": "EVC_01829", "verdict": "neither", "rationale": "Empty Author Correction notice lacks text indicating any headline claim change."}
+{"id": "EVC_00766", "verdict": "neither", "rationale": "Empty Author Correction notice lacks text indicating any headline claim change."}
+{"id": "EVC_01412", "verdict": "neither", "rationale": "arXiv preprint, which is excluded from critique/confirmation labels."}
+{"id": "EVC_01300", "verdict": "neither", "rationale": "Uses early discharge-onset voltage on NASA/CALCE cells rather than the study's voltage-relaxation method or commercial cell datasets."}
+{"id": "EVC_00920", "verdict": "neither", "rationale": "Bare amendment notice provides no text showing whether a headline claim changed."}
+{"id": "EVC_00971", "verdict": "neither", "rationale": "General study of OOD uncertainty calibration in benchmark property prediction without disputing the study's autonomous active-learning synthesis platform."}
+{"id": "EVC_01242", "verdict": "neither", "rationale": "Conceptual discussion paper without empirical validation that does not dispute the study's specific transfer-learning results."}
+{"id": "EVC_01225", "verdict": "neither", "rationale": "Meta-analysis finding no protein-abundance to ubiquitination correlation does not dispute or reproduce the study's DIA-MS profiling workflow."}
+{"id": "EVC_00919", "verdict": "neither", "rationale": "Candidate is an EarthArXiv preprint, and preprints are excluded from critique and confirmation verdicts."}
+{"id": "EVC_01654", "verdict": "neither", "rationale": "Candidate is a Research Square preprint and does not include DeepECtransformer among the seven re-run published predictors."}
+{"id": "EVC_01732", "verdict": "critique", "rationale": "Peer-reviewed PLoS Computational Biology article finds PhageHostLearn-based models mainly capture host-range breadth (no-host ROC-AUC 0.701 vs 0.817), drop sharply on an independent collection, and show no evidence of novel receptor-level specificity prediction."}
+{"id": "EVC_01702", "verdict": "neither", "rationale": "Author Correction has empty candidate_text, leaving insufficient text to verify whether it changes a headline claim rather than a minor note."}
+{"id": "EVC_01762", "verdict": "neither", "rationale": "Candidate is a bioRxiv preprint, and preprints are excluded from critique verdicts."}
+{"id": "EVC_01504", "verdict": "neither", "rationale": "Author Correction has empty candidate_text, leaving insufficient text to verify whether it alters a headline claim."}
+{"id": "EVC_01824", "verdict": "neither", "rationale": "Candidate is a Research Square preprint and does not directly evaluate PRnet."}
+{"id": "EVC_00973", "verdict": "neither", "rationale": "Candidate is a broad critical review of self-driving laboratories and does not specifically dispute a headline claim of this study."}
+{"id": "EVC_00854", "verdict": "neither", "rationale": "Candidate evaluates sGDML, SchNet, GAP/SOAP, and Behler-Parrinello models on azobenzene rather than testing or disputing ANI-1ccx."}
+{"id": "EVC_00880", "verdict": "neither", "rationale": "Candidate is a CommentIn with empty candidate_text and an apparently positive title, providing no evidence of disputing a headline claim."}
+{"id": "EVC_01477", "verdict": "neither", "rationale": "Candidate is an arXiv preprint and does not directly evaluate Allegro's headline claims on QM9 or revMD17."}
+{"id": "EVC_01997", "verdict": "neither", "rationale": "Candidate letter critiques a different paper (Wang et al. on HybridSP) rather than the target co-folding study."}
+{"id": "EVC_01791", "verdict": "neither", "rationale": "Candidate Nature letter has empty candidate_text and its title does not establish that it targets or disputes this study's memorization claim."}
+{"id": "EVC_01808", "verdict": "neither", "rationale": "Candidate is an arXiv preprint proposing a general retrosynthesis benchmark rather than specifically testing or disputing this study."}
+{"id": "EVC_00876", "verdict": "neither", "rationale": "Candidate reports failed OSDA-guided synthesis of aluminosilicate STF and IFR zeolites using a different energy descriptor without disputing this study's claims."}
+{"id": "EVC_01124", "verdict": "neither", "rationale": "Candidate critiques 'many existing' RNA deep learning models for inter-family generalization without naming MXfold2 or showing its thermodynamic-integration approach fails."}
+{"id": "EVC_01720", "verdict": "neither", "rationale": "Candidate is a bioRxiv author-reply preprint defending a downstream DeepDive application rather than critiquing or confirming the original study."}
+{"id": "EVC_01767", "verdict": "neither", "rationale": "Publisher Correction has empty candidate_text, providing insufficient text to determine whether a headline claim changed."}
+{"id": "EVC_01209", "verdict": "neither", "rationale": "Candidate is a CommentIn with empty candidate_text and an encouraging, off-topic title disputing no headline claim."}
+{"id": "EVC_00855", "verdict": "neither", "rationale": "Candidate is an arXiv preprint and does not directly evaluate ANI-1ccx's headline transfer-learning claims."}
+{"id": "EVC_01482", "verdict": "neither", "rationale": "Candidate is an author reply to a Comment by Stefan Boettcher, and author replies are coded as neither."}
+{"id": "EVC_01658", "verdict": "neither", "rationale": "Candidate is a bioRxiv preprint introducing TIDEST generally rather than a peer-reviewed critique of SpatialScope."}
+{"id": "EVC_01114", "verdict": "neither", "rationale": "Candidate studies oxidized single-crystal Cu(111) foils in an ongoing field debate without naming or re-testing this study's NN-potential square-site motifs and scopes its grain-boundary claim to that circumstance."}
+{"id": "EVC_01029", "verdict": "neither", "rationale": "Candidate evaluates DeePMD-based water potentials trained on MB-pol rather than this study's fourth-generation charge-equilibration HDNNP."}
+{"id": "EVC_01434", "verdict": "neither", "rationale": "Candidate comments on a different paper (van Gerwen et al. 2022 on reaction barrier heights) rather than the target ACE-GCN study."}
+{"id": "EVC_01787", "verdict": "neither", "rationale": "Candidate is an author reply defending the authors' own prior study, and author replies are coded as neither."}
+{"id": "EVC_01750", "verdict": "neither", "rationale": "Candidate is a Zenodo software/data deposit rather than a peer-reviewed publication and states no evaluation findings."}
+{"id": "EVC_00908", "verdict": "neither", "rationale": "Candidate evaluates generic 8-22-year pre-trained brain age models on adolescents (ABCD) without naming or testing this study's adult model or GWAS claims."}
+{"id": "EVC_01414", "verdict": "neither", "rationale": "Candidate article has empty candidate_text, leaving insufficient text to tell whether it specifically disputes a headline claim of this study."}
+{"id": "EVC_01200", "verdict": "neither", "rationale": "Candidate is an author reply by Wardeh et al. responding to Rasmussen et al. about a separate coronavirus-host paper."}

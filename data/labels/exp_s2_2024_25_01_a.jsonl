@@ -1,0 +1,49 @@
+{"id": "ES2A_0061", "verdict": "neither", "rationale": "Zenodo dataset deposit containing raw AlphaFold 3 outputs rather than a peer-reviewed publication disputing headline claims."}
+{"id": "ES2A_0062", "verdict": "neither", "rationale": "PNAS commentary lacks text and shows no evidence of disputing the study's headline claims."}
+{"id": "ES2A_0063", "verdict": "neither", "rationale": "PNAS commentary lacks text and shows no evidence of disputing the study's headline claims."}
+{"id": "ES2A_0064", "verdict": "neither", "rationale": "Non-peer-reviewed ChemRxiv preprint benchmarking docking engines and RoseTTAFold-All-Atom rather than AlphaFold 3."}
+{"id": "ES2A_0065", "verdict": "neither", "rationale": "Non-peer-reviewed Zenodo preprint evaluating Chai-1, Boltz-2, and Protenix on covalent complexes."}
+{"id": "ES2A_0066", "verdict": "neither", "rationale": "Positive Science commentary summarizing the study without disputing or re-testing its claims."}
+{"id": "ES2A_0067", "verdict": "neither", "rationale": "Positive Cell Host & Microbe commentary summarizing the study without disputing or re-testing its claims."}
+{"id": "ES2A_0068", "verdict": "neither", "rationale": "Author correction lacks text, so it cannot be determined whether any headline claim was changed."}
+{"id": "ES2A_0069", "verdict": "neither", "rationale": "Reply by the original study authors defending their 2024 analysis against external criticism."}
+{"id": "ES2A_0070", "verdict": "neither", "rationale": "Descriptive Science commentary summarizing the study without disputing or re-testing its claims."}
+{"id": "ES2A_0071", "verdict": "neither", "rationale": "Non-peer-reviewed arXiv preprint evaluating AIMIP climate models."}
+{"id": "ES2A_0072", "verdict": "neither", "rationale": "NeurIPS paper critiquing general crystal structure prediction datasets and match-rate metrics without directly disputing MatterGen's headline claims."}
+{"id": "ES2A_0073", "verdict": "neither", "rationale": "Addendum lacks text, so it cannot be determined whether any headline claim was altered or re-scoped."}
+{"id": "ES2A_0074", "verdict": "neither", "rationale": "Letter comments on a different article and contains no text."}
+{"id": "ES2A_0075", "verdict": "neither", "rationale": "PNAS commentary lacks text and gives no evidence of disputing the study's headline claims."}
+{"id": "ES2A_0076", "verdict": "critique", "rationale": "Peer-reviewed Science Comment by non-authors arguing the study fails random-feature controls and cannot substantiate its yield-prediction claims."}
+{"id": "ES2A_0077", "verdict": "neither", "rationale": "Positive Science commentary summarizing the study without disputing or re-testing its claims."}
+{"id": "ES2A_0078", "verdict": "neither", "rationale": "Non-peer-reviewed ChemRxiv preprint benchmarking docking methods including RoseTTAFold-All-Atom."}
+{"id": "ES2A_0079", "verdict": "neither", "rationale": "Positive commentary title with no text and no evidence of disputing or re-testing claims."}
+{"id": "ES2A_0080", "verdict": "neither", "rationale": "Non-peer-reviewed bioRxiv preprint benchmarking Chai-1, Boltz-1, and Protenix."}
+{"id": "ES2A_0081", "verdict": "neither", "rationale": "Author reply to a comment, with no text provided."}
+{"id": "ES2A_0082", "verdict": "neither", "rationale": "Positive PNAS commentary title with no text and no evidence of disputing or re-testing claims."}
+{"id": "ES2A_0083", "verdict": "neither", "rationale": "Non-peer-reviewed ChemRxiv preprint auditing a co-folding virtual screening cascade."}
+{"id": "ES2A_0084", "verdict": "neither", "rationale": "Non-peer-reviewed bioRxiv preprint examining model-selection stability in connectome-constrained circuit models."}
+{"id": "ES2A_0085", "verdict": "critique", "rationale": "Peer-reviewed JCIM study finds AlphaFold 3 achieves under 10% hit rate at 2 A RMSD and fails to outperform AutoDock Vina on physically plausible enzyme-substrate complexes, disputing its protein-ligand accuracy claim."}
+{"id": "ES2A_0086", "verdict": "neither", "rationale": "Positive commentary title with no text and no evidence of disputing or re-testing claims."}
+{"id": "ES2A_0087", "verdict": "neither", "rationale": "NeurIPS paper evaluating standard PLM embeddings on phylogenetic reconstruction to introduce Phyla rather than testing or disputing ESM3's generative design claims."}
+{"id": "ES2A_0088", "verdict": "neither", "rationale": "Protein Science article extends ThermoMPNN to double mutants and notes poor epistasis prediction without disputing the study's single-point mutation claims."}
+{"id": "ES2A_0089", "verdict": "neither", "rationale": "Crystals article reports a separate space-group-resolved band gap error analysis using Crystal-X without disputing or re-testing the target study's claims."}
+{"id": "ES2A_0090", "verdict": "neither", "rationale": "Chemical Science article analyzes one-step retrosynthesis failure modes rather than disputing or re-testing the target study's atom-mapping claims."}
+{"id": "ES2A_0091", "verdict": "neither", "rationale": "Author correction lacks text, so it cannot be determined whether any headline claim was changed."}
+{"id": "ES2A_0092", "verdict": "neither", "rationale": "Non-peer-reviewed arXiv preprint; preprints are excluded from critique."}
+{"id": "ES2A_0093", "verdict": "neither", "rationale": "Unrelated clinical letter about monkeypox treatment with no text."}
+{"id": "ES2A_0094", "verdict": "neither", "rationale": "Correction lacks text, so it cannot be determined whether any headline claim was changed."}
+{"id": "ES2A_0095", "verdict": "neither", "rationale": "Erratum lacks text, so it cannot be determined whether any headline claim was changed."}
+{"id": "ES2A_0096", "verdict": "neither", "rationale": "Positive Science commentary summarizing the study without disputing or re-testing its claims."}
+{"id": "ES2A_0097", "verdict": "neither", "rationale": "Non-peer-reviewed bioRxiv preprint benchmarking single-site mutation-induced structural change prediction."}
+{"id": "ES2A_0098", "verdict": "neither", "rationale": "Non-peer-reviewed SSRN preprint with no text."}
+{"id": "ES2A_0099", "verdict": "neither", "rationale": "Author reply to a comment, with no text provided."}
+{"id": "ES2A_0100", "verdict": "correction", "rationale": "Substantive Nature Author Correction revising main text, Fig. 5, and Extended Data Fig. 2 due to misidentification of compound 22 in a reactivity-discovery study."}
+{"id": "ES2A_0101", "verdict": "neither", "rationale": "Erratum lacks text, so it cannot be determined whether any headline claim was changed."}
+{"id": "ES2A_0102", "verdict": "neither", "rationale": "Non-peer-reviewed Research Square preprint analyzing memorization in XenoFold rather than RFdiffusion."}
+{"id": "ES2A_0103", "verdict": "neither", "rationale": "Letter comments on a different pulmonary fibrosis study rather than disputing or re-testing Geneformer."}
+{"id": "ES2A_0104", "verdict": "neither", "rationale": "Article lacks text, so it cannot be determined whether MatterGen or its headline claims were tested or disputed."}
+{"id": "ES2A_0105", "verdict": "neither", "rationale": "Letter lacks text and targets AlphaFold2 rather than AlphaFold 3's headline claims."}
+{"id": "ES2A_0106", "verdict": "neither", "rationale": "Positive commentary title with no text and no evidence of disputing or re-testing claims."}
+{"id": "ES2A_0107", "verdict": "neither", "rationale": "Non-peer-reviewed Zenodo preprint; preprints are excluded from critique."}
+{"id": "ES2A_0108", "verdict": "neither", "rationale": "Author correction lacks text, so it cannot be determined whether any headline claim was changed."}
+{"id": "ES2A_0109", "verdict": "neither", "rationale": "Rejoinder broadly reflecting on responsible AI and evaluation standards without presenting evidence or specifying a disputed headline claim in its text."}

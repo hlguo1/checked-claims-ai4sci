@@ -1,0 +1,38 @@
+{
+  "total_indep_pairs": 457,
+  "batch2_ids": [
+    "IND_0009",
+    "IND_0010",
+    "IND_0011",
+    "IND_0015",
+    "IND_0016",
+    "IND_0024"
+  ],
+  "enriched_total_count": 17,
+  "by_source": {
+    "pmc_fulltext": 3,
+    "collision_cleared": 3,
+    "web_snippet": 8,
+    "unpaywall_pdf": 1,
+    "pubmed": 2
+  },
+  "enriched_ids": [
+    "IND_0009",
+    "IND_0010",
+    "IND_0011",
+    "IND_0012",
+    "IND_0013",
+    "IND_0014",
+    "IND_0015",
+    "IND_0016",
+    "IND_0018",
+    "IND_0019",
+    "IND_0021",
+    "IND_0023",
+    "IND_0024",
+    "IND_0025",
+    "IND_0026",
+    "IND_0027",
+    "IND_0029"
+  ]
+}

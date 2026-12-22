@@ -1,0 +1,60 @@
+{"id":"ES2B_0001","verdict":"neither","rationale":"Publisher correction notice has empty candidate text, so text is insufficient to establish a substantive change to a headline claim."}
+{"id":"ES2B_0002","verdict":"neither","rationale":"Author correction notice gives only a boilerplate amendment link with insufficient text to determine whether a headline claim changed."}
+{"id":"ES2B_0003","verdict":"neither","rationale":"Author correction notice has empty candidate text, so text is insufficient to assess whether it is substantive."}
+{"id":"ES2B_0004","verdict":"neither","rationale":"Introduces the READRetro web platform without referring to, disputing, or re-testing BioNavi-NP."}
+{"id":"ES2B_0005","verdict":"neither","rationale":"Preprint (not peer-reviewed) that benchmarks GPT-5.1 on colloidal catalysis without referring to or re-testing LLM-RDF."}
+{"id":"ES2B_0006","verdict":"neither","rationale":"General conceptual analysis of diffusion-model failure modes that does not clearly refer to or specifically dispute Chemeleon."}
+{"id":"ES2B_0007","verdict":"neither","rationale":"Preprint (not peer-reviewed) that audits a separate preprint's composite score rather than the target study's headline claim."}
+{"id":"ES2B_0008","verdict":"neither","rationale":"Evaluates one-step retrosynthesis models broadly and does not refer to the target study's unsupervised atom-mapping claim."}
+{"id":"ES2B_0009","verdict":"neither","rationale":"Letter has empty candidate text and its generic title does not clearly refer to CRISPRon, so text is insufficient."}
+{"id":"ES2B_0010","verdict":"neither","rationale":"Author correction notice provides only a DOI link with insufficient text to verify a substantive change to a headline claim."}
+{"id":"ES2B_0011","verdict":"neither","rationale":"Reusability report evaluates RXNGraphormer rather than the target study RetroExplainer."}
+{"id":"ES2B_0012","verdict":"neither","rationale":"Has empty candidate text and a broad MLIP review title that does not clearly refer to GDML."}
+{"id":"ES2B_0013","verdict":"neither","rationale":"Author correction notice has empty candidate text, so text is insufficient to determine whether a headline claim changed."}
+{"id":"ES2B_0014","verdict":"neither","rationale":"Publisher correction notice has empty candidate text, so text is insufficient to verify a substantive change."}
+{"id":"ES2B_0015","verdict":"neither","rationale":"Letter has empty candidate text and its title does not clearly refer to the target study."}
+{"id":"ES2B_0016","verdict":"neither","rationale":"Empty candidate text with an apparently positive commentary title, so insufficient evidence of a critique or re-test."}
+{"id":"ES2B_0017","verdict":"neither","rationale":"Preprint (not peer-reviewed) testing NRI on non-protein tasks without referring to the target study's allostery claim."}
+{"id":"ES2B_0018","verdict":"neither","rationale":"Author correction notice has empty candidate text, so text is insufficient to establish a substantive change."}
+{"id":"ES2B_0019","verdict":"neither","rationale":"Simulates a modified memristor bridge synapse and does not refer to, dispute, or re-test the target HfO2 array study."}
+{"id":"ES2B_0020","verdict":"neither","rationale":"Preprint (not peer-reviewed) that benchmarks seven other EC predictors and does not mention GraphEC."}
+{"id":"ES2B_0021","verdict":"neither","rationale":"Author correction notice has empty candidate text, so text is insufficient to determine whether a headline claim changed."}
+{"id":"ES2B_0022","verdict":"neither","rationale":"Author correction notice has empty candidate text, so text is insufficient to establish a substantive change."}
+{"id":"ES2B_0023","verdict":"neither","rationale":"Author correction notice has empty candidate text, so text is insufficient to establish a substantive change."}
+{"id":"ES2B_0024","verdict":"neither","rationale":"Author correction notice has empty candidate text, so text is insufficient to establish a substantive change."}
+{"id":"ES2B_0025","verdict":"neither","rationale":"Letter has empty candidate text and a generic title that does not clearly refer to DeepHF."}
+{"id":"ES2B_0026","verdict":"neither","rationale":"Preprint (not peer-reviewed) evaluating L1000 models generally without explicitly naming PRnet."}
+{"id":"ES2B_0027","verdict":"neither","rationale":"Comment explicitly addresses van Gerwen et al. (2022) rather than the target ANI-1ccx study."}
+{"id":"ES2B_0028","verdict":"neither","rationale":"Introduces the READRetro web platform without referring to, disputing, or re-testing the target study."}
+{"id":"ES2B_0029","verdict":"neither","rationale":"Publisher correction notice has empty candidate text, so text is insufficient to establish a substantive change."}
+{"id":"ES2B_0030","verdict":"neither","rationale":"Author correction notice has empty candidate text, so text is insufficient to establish a substantive change."}
+{"id":"ES2B_0031","verdict":"neither","rationale":"Although it reappraises CMRT under leave-one-paper-out splits, it is a ChemRxiv preprint rather than a peer-reviewed critique."}
+{"id":"ES2B_0032","verdict":"critique","rationale":"Peer-reviewed PNAS Comment directly names Xiao et al. and disputes their domestication-history interpretation of introgression due to highly admixed genotypes."}
+{"id":"ES2B_0033","verdict":"neither","rationale":"TarPass benchmark evaluates 15 unnamed models broadly and does not clearly refer to or specifically dispute the target study."}
+{"id":"ES2B_0034","verdict":"neither","rationale":"Studies decreasing inner-core tropical cyclone precipitation without referring to the target study or its DIST30 expansion claim."}
+{"id":"ES2B_0035","verdict":"neither","rationale":"Has empty candidate text and concerns a 1D Hubbard model rather than clearly referring to the target study."}
+{"id":"ES2B_0036","verdict":"neither","rationale":"Author correction notice has empty candidate text, so text is insufficient to establish a substantive change."}
+{"id":"ES2B_0037","verdict":"neither","rationale":"Compares ML methods for aqueous solubility generally without clearly referring to or re-testing the target study."}
+{"id":"ES2B_0038","verdict":"neither","rationale":"Author correction notice has empty candidate text, so text is insufficient to establish a substantive change."}
+{"id":"ES2B_0039","verdict":"neither","rationale":"Studies drought propagation timing globally and does not clearly refer to or dispute the target study's soil-moisture sensitivity claim."}
+{"id":"ES2B_0040","verdict":"neither","rationale":"TarPass benchmark evaluates 15 unnamed models broadly and does not clearly refer to or specifically dispute TamGen."}
+{"id":"ES2B_0041","verdict":"neither","rationale":"Author correction notice has empty candidate text, so text is insufficient to establish a substantive change."}
+{"id":"ES2B_0042","verdict":"neither","rationale":"Author correction notice has empty candidate text, so text is insufficient to establish a substantive change."}
+{"id":"ES2B_0043","verdict":"neither","rationale":"Critiques CSP benchmark datasets and match rate metrics without referring to the target GNoME materials-discovery study."}
+{"id":"ES2B_0044","verdict":"neither","rationale":"Empty candidate text about clinical monkeypox treatment, unrelated to AlphaFold."}
+{"id":"ES2B_0045","verdict":"neither","rationale":"Letter has empty candidate text and does not clearly dispute or re-test the target study."}
+{"id":"ES2B_0046","verdict":"neither","rationale":"Preprint (not peer-reviewed) on epistatic rescue across protein segments without referring to ALDE."}
+{"id":"ES2B_0047","verdict":"neither","rationale":"Field-wide audit of 532 groundwater ML studies that does not clearly refer to or specifically re-test the target German RCP projection study."}
+{"id":"ES2B_0048","verdict":"neither","rationale":"Preprint (not peer-reviewed) benchmarking Chai-1, Boltz-1, and Protenix without mentioning IgFold."}
+{"id":"ES2B_0049","verdict":"neither","rationale":"Author correction notice has empty candidate text, so text is insufficient to establish a substantive change."}
+{"id":"ES2B_0050","verdict":"critique","rationale":"Peer-reviewed Chemistry of Materials Perspective explicitly examines the target study's claims and reports scant evidence of novelty, credibility, and utility."}
+{"id":"ES2B_0051","verdict":"neither","rationale":"Preprint (not peer-reviewed) examining uncertainty propagation in hybrid hydrological models without referring to dPL."}
+{"id":"ES2B_0052","verdict":"correction","rationale":"Author correction to the exact target study reporting a substantive chemical error (misidentification of compound 22) requiring changes to Fig. 5, Extended Data Fig. 2, and the main text."}
+{"id":"ES2B_0053","verdict":"neither","rationale":"Author correction notice gives only a boilerplate amendment link with insufficient text to determine whether a headline claim changed."}
+{"id":"ES2B_0054","verdict":"neither","rationale":"Author correction notice has empty candidate text, so text is insufficient to establish a substantive change."}
+{"id":"ES2B_0055","verdict":"neither","rationale":"Benchmarks local MACE NNPs on aqueous MgCl2 and does not refer to, dispute, or re-test the target 4G-HDNNP study."}
+{"id":"ES2B_0056","verdict":"neither","rationale":"Preprint (not peer-reviewed) reporting an anomaly in MACE-MPA-0 rather than PFP."}
+{"id":"ES2B_0057","verdict":"neither","rationale":"General critique of random splitting on Materials Project that does not clearly refer to the target deep transfer learning study."}
+{"id":"ES2B_0058","verdict":"neither","rationale":"Preprint (not peer-reviewed) studying revPBE-D3 reproducibility rather than directly disputing the target study's vdW anomaly claim."}
+{"id":"ES2B_0059","verdict":"neither","rationale":"Author correction notice gives only a boilerplate amendment link with insufficient text to determine whether a headline claim changed."}
+{"id":"ES2B_0060","verdict":"neither","rationale":"TarPass benchmark evaluates 15 unnamed models broadly and does not clearly refer to or specifically dispute PMDM."}

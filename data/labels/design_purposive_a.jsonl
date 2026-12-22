@@ -1,0 +1,36 @@
+{"id": "Brunton2016", "scope": "in", "reason": "Sparse regression ML discovers governing equations for dynamical/fluid systems from noisy data.", "c1": 2, "c2d": 0, "c3a": 0, "c3i": 0, "c4": 0}
+{"id": "Moller2016", "scope": "in", "reason": "RF/BDT classify SNe Ia using tabular photometric features in archival SNLS data and simulations.", "c1": 0, "c2d": 0, "c3a": 1, "c3i": 0, "c4": 0}
+{"id": "Raccuglia2016", "scope": "in", "reason": "ML-assisted hybrid materials discovery from failed experiments; abstract truncated before results.", "c1": 0, "c2d": 1, "c3a": 1, "c3i": 0, "c4": 0}
+{"id": "Weimer2016", "scope": "in", "reason": "CNN architecture design for industrial inspection; empty abstract, no new measurements stated.", "c1": 0, "c2d": 0, "c3a": 1, "c3i": 0, "c4": 0}
+{"id": "Gobert2018", "scope": "in", "reason": "Supervised ML defect detection from PBF imaging; empty abstract, no new acquisition stated.", "c1": 0, "c2d": 0, "c3a": 1, "c3i": 0, "c4": 0}
+{"id": "Granda2018", "scope": "in", "reason": "ML synthesis robot uses binary inputs and real-time NMR/IR spectra to discover new reactivity.", "c1": 0, "c2d": 2, "c3a": 2, "c3i": 2, "c4": 0}
+{"id": "Perol2018", "scope": "in", "reason": "CNN detects and locates earthquakes from raw waveforms in archival Oklahoma seismic records.", "c1": 0, "c2d": 0, "c3a": 1, "c3i": 0, "c4": 0}
+{"id": "Rasp2018", "scope": "in", "reason": "DNN emulates subgrid processes from cloud-resolving simulation in GCM; energy unconstrained.", "c1": 1, "c2d": 0, "c3a": 0, "c3i": 0, "c4": 0}
+{"id": "Scime2018", "scope": "in", "reason": "Multi-scale CNN classifies LPBF powder-bed anomalies from images; no new acquisition stated.", "c1": 0, "c2d": 0, "c3a": 1, "c3i": 0, "c4": 0}
+{"id": "Shallue2018", "scope": "in", "reason": "CNN ranks Kepler light-curve signals and statistically validates two new exoplanets in archive.", "c1": 0, "c2d": 1, "c3a": 1, "c3i": 0, "c4": 0}
+{"id": "Zhavoronkov2019", "scope": "in", "reason": "GENTRL designs DDR1 inhibitors with synthetic-feasibility reward; new biochemical/cell/mouse assays.", "c1": 1, "c2d": 2, "c3a": 2, "c3i": 0, "c4": 1}
+{"id": "Burger2020", "scope": "in", "reason": "Mobile robot runs 688 closed-loop batched BO experiments on 10-variable photocatalyst space.", "c1": 0, "c2d": 2, "c3a": 2, "c3i": 1, "c4": 0}
+{"id": "Cranmer2020", "scope": "in", "reason": "GNN distilled via symbolic regression recovers force laws and dark matter formula from simulation.", "c1": 2, "c2d": 0, "c3a": 0, "c3i": 0, "c4": 0}
+{"id": "Fioretto2020", "scope": "in", "reason": "DL with Lagrangian dual penalty predicts AC-OPF power/voltage setpoints on simulated grids.", "c1": 1, "c2d": 0, "c3a": 0, "c3i": 0, "c4": 1}
+{"id": "Stokes2020a", "scope": "in", "reason": "DNN screens libraries for antibiotics; halicin and 8 hits validated in new lab and murine assays.", "c1": 1, "c2d": 2, "c3a": 2, "c3i": 0, "c4": 0}
+{"id": "Zhong2020", "scope": "in", "reason": "DFT with active ML finds Cu-Al CO2 electrocatalysts validated by new Faradaic-efficiency measurements.", "c1": 1, "c2d": 2, "c3a": 2, "c3i": 0, "c4": 0}
+{"id": "Beucler2021", "scope": "in", "reason": "Architectural analytic constraints enforce conservation laws to machine precision in convection NN.", "c1": 2, "c2d": 0, "c3a": 0, "c3i": 0, "c4": 2}
+{"id": "Chanussot2021a", "scope": "out", "reason": "Pure DFT dataset and benchmark challenge paper (OC20), not a physical-system scientific claim.", "c1": 2, "c2d": 0, "c3a": 0, "c3i": 0, "c4": 0}
+{"id": "Jumper2021", "scope": "in", "reason": "NN predicts 3D atomic protein structures from sequence; truncated before architecture details.", "c1": 1, "c2d": 0, "c3a": 1, "c3i": 0, "c4": 0}
+{"id": "Rambach2021", "scope": "out", "reason": "No ML/AI mentioned in title/abstract; experimental self-guided high-D quantum state tomography.", "c1": 2, "c2d": 2, "c3a": 2, "c3i": 1, "c4": 0}
+{"id": "Shields2021", "scope": "in", "reason": "BO framework for chemical reaction optimization; collects new dataset, truncated before results.", "c1": 0, "c2d": 1, "c3a": 2, "c3i": 1, "c4": 0}
+{"id": "Bi2023a", "scope": "in", "reason": "Pangu-Weather 3D DNN with Earth-specific priors beats NWP on reanalysis weather forecasting.", "c1": 2, "c2d": 0, "c3a": 1, "c3i": 0, "c4": 0}
+{"id": "Boiko2023", "scope": "in", "reason": "GPT-4 agent with tools runs autonomous Pd cross-coupling reaction optimization experiments.", "c1": 0, "c2d": 2, "c3a": 2, "c3i": 1, "c4": 0}
+{"id": "Lam2023", "scope": "in", "reason": "GraphCast ML on reanalysis forecasts 10-day global weather; no priors/constraints stated in text.", "c1": 1, "c2d": 0, "c3a": 1, "c3i": 0, "c4": 0}
+{"id": "Madani2023", "scope": "in", "reason": "ProGen sequence LLM generates artificial lysozymes validated by new catalytic-efficiency assays.", "c1": 0, "c2d": 2, "c3a": 2, "c3i": 0, "c4": 0}
+{"id": "Merchant2023", "scope": "in", "reason": "GNNs discover 2.2M crystal candidates screened by convex hull; 736 match prior experiments.", "c1": 2, "c2d": 1, "c3a": 1, "c3i": 0, "c4": 1}
+{"id": "Nguyen2023", "scope": "in", "reason": "ClimaX Transformer handles heterogeneous climate variables/resolutions; no solver/constraints stated.", "c1": 1, "c2d": 0, "c3a": 1, "c3i": 0, "c4": 0}
+{"id": "Szymanski2023", "scope": "in", "reason": "A-Lab combines NLP recipes, thermo-grounded AL, and ML outcome interpretation to make 41/58 solids.", "c1": 1, "c2d": 2, "c3a": 2, "c3i": 2, "c4": 1}
+{"id": "Bran2024", "scope": "in", "reason": "ChemCrow (GPT-4 + 18 tools) executes syntheses of 4 compounds and guides chromophore discovery.", "c1": 0, "c2d": 2, "c3a": 2, "c3i": 0, "c4": 0}
+{"id": "Kochkov2024", "scope": "in", "reason": "NeuralGCM embeds differentiable atmospheric-dynamics solver with ML for weather/climate forecasts.", "c1": 2, "c2d": 0, "c3a": 1, "c3i": 0, "c4": 2}
+{"id": "Shevchik2024", "scope": "in", "reason": "Unsupervised kernel-Bayes/ART clusters LPBF acoustic emissions into regimes; no new data stated.", "c1": 0, "c2d": 0, "c3a": 1, "c3i": 0, "c4": 0}
+{"id": "Wong2024", "scope": "in", "reason": "GNN ensembles with explainable graph rationales screen 12M compounds; 39k profiled, 283 newly assayed.", "c1": 2, "c2d": 2, "c3a": 2, "c3i": 0, "c4": 0}
+{"id": "Johnson2025", "scope": "in", "reason": "GP-based BO active learning tunes projection 3D printing parameters for measured geometric accuracy.", "c1": 0, "c2d": 2, "c3a": 2, "c3i": 1, "c4": 0}
+{"id": "Price2025", "scope": "in", "reason": "GenCast probabilistic ML on reanalysis beats ECMWF ENS; no priors/constraints stated in abstract.", "c1": 1, "c2d": 0, "c3a": 1, "c3i": 0, "c4": 0}
+{"id": "Savit2025", "scope": "in", "reason": "polyBART PSELFIES string LLM designs novel polymer validated by new laboratory synthesis.", "c1": 0, "c2d": 2, "c3a": 2, "c3i": 0, "c4": 0}
+{"id": "Zeni2025", "scope": "in", "reason": "MatterGen steers crystal generation via fine-tuning to constraints; 1 material synthesized/measured.", "c1": 1, "c2d": 2, "c3a": 2, "c3i": 0, "c4": 1}

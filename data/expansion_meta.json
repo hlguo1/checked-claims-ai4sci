@@ -1,0 +1,52 @@
+{
+  "query_date": "2026-12-21",
+  "groups": {
+    "2024_25": {
+      "meta_count": 1196,
+      "unique_works": 1196,
+      "duplicates_dropped": 0,
+      "venue_counts": {
+        "PNAS": 400,
+        "Nature": 347,
+        "Science Advances": 314,
+        "Cell": 42,
+        "Science": 93
+      },
+      "missing_oa_abstract": 244,
+      "openalex_cost_usd": 0.006,
+      "ids_sha256": "bd277def00867270e3d7d554546866df16d78095a64bb7b75ff6cceef1310817",
+      "abstract_recovery": {
+        "total": 1196,
+        "missing_oa_abstract": 244,
+        "recovered_pubmed": 65,
+        "recovered_semanticscholar": 4,
+        "still_no_abstract": 175,
+        "auto_out_no_abstract": 175,
+        "to_code": 1021
+      }
+    },
+    "ncomms": {
+      "meta_count": 3117,
+      "unique_works": 3117,
+      "duplicates_dropped": 0,
+      "venue_counts": {
+        "Nature Communications": 3117
+      },
+      "missing_oa_abstract": 0,
+      "openalex_cost_usd": 0.016,
+      "ids_sha256": "3dbdcae217cddffffcebce9188064c5076af4a0b1badf3fce489029fd9bd8bbd",
+      "abstract_recovery": {
+        "total": 3117,
+        "missing_oa_abstract": 0,
+        "recovered_pubmed": 0,
+        "recovered_semanticscholar": 0,
+        "still_no_abstract": 0,
+        "auto_out_no_abstract": 0,
+        "to_code": 3117
+      }
+    }
+  },
+  "total_works": 4313,
+  "total_recovered_pubmed": 65,
+  "total_recovered_s2": 4
+}

@@ -1,0 +1,49 @@
+{"id":"ES2A_0061","verdict":"neither","rationale":"Zenodo dataset deposit lacking peer review and providing no substantive text disputing AlphaFold 3's headline claims."}
+{"id":"ES2A_0062","verdict":"neither","rationale":"Empty candidate text provides insufficient evidence of a critique, correction, or re-test."}
+{"id":"ES2A_0063","verdict":"neither","rationale":"Empty candidate text provides insufficient evidence of a critique, correction, or re-test."}
+{"id":"ES2A_0064","verdict":"neither","rationale":"ChemRxiv preprint (not peer-reviewed) benchmarking RoseTTAFold All-Atom and docking tools without mentioning or testing AlphaFold 3."}
+{"id":"ES2A_0065","verdict":"neither","rationale":"Unreviewed Zenodo preprint evaluating Chai-1, Boltz-2, and Protenix without mentioning or testing AlphaFold 3."}
+{"id":"ES2A_0066","verdict":"neither","rationale":"Descriptive Science commentary summarizing Evo positively rather than disputing or re-testing its claims."}
+{"id":"ES2A_0067","verdict":"neither","rationale":"Positive commentary summarizing the target study's findings without critiquing or re-testing them."}
+{"id":"ES2A_0068","verdict":"neither","rationale":"Author Correction notice has empty text, providing insufficient evidence of any substantive change to a headline claim."}
+{"id":"ES2A_0069","verdict":"neither","rationale":"Author reply defending the original 2024 study against Li et al. (2026), not a non-author critique or substantive correction."}
+{"id":"ES2A_0070","verdict":"neither","rationale":"Descriptive Science commentary summarizing the finding rather than critiquing, correcting, or re-testing it."}
+{"id":"ES2A_0071","verdict":"neither","rationale":"arXiv preprint (not peer-reviewed) benchmarking AIMIP models without naming or directly re-testing NeuralGCM."}
+{"id":"ES2A_0072","verdict":"neither","rationale":"Critiques general crystal-structure-prediction datasets and match-rate metrics without mentioning or directly disputing MatterGen's headline claims."}
+{"id":"ES2A_0073","verdict":"neither","rationale":"Addendum notice has empty text, providing insufficient evidence of a substantive change to a headline claim."}
+{"id":"ES2A_0074","verdict":"neither","rationale":"Letter title targets a different paper and candidate text is empty."}
+{"id":"ES2A_0075","verdict":"neither","rationale":"Empty candidate text provides insufficient evidence of a critique, correction, or re-test."}
+{"id":"ES2A_0076","verdict":"critique","rationale":"Peer-reviewed Science Technical Comment directly disputing the target study's headline claim by showing its design fails to distinguish chemical descriptors from random features."}
+{"id":"ES2A_0077","verdict":"neither","rationale":"Positive Science commentary summarizing the advance rather than critiquing, correcting, or re-testing it."}
+{"id":"ES2A_0078","verdict":"neither","rationale":"ChemRxiv preprint (not peer-reviewed) applying RoseTTAFold All-Atom in a CYP450 docking benchmark with mixed results rather than re-testing its original headline claims."}
+{"id":"ES2A_0079","verdict":"neither","rationale":"Empty candidate text provides insufficient evidence of a critique, correction, or re-test."}
+{"id":"ES2A_0080","verdict":"neither","rationale":"bioRxiv preprint (not peer-reviewed) benchmarking Chai-1, Boltz-1, and Protenix without mentioning or testing AlphaFold 3."}
+{"id":"ES2A_0081","verdict":"neither","rationale":"Author reply with empty text, not a non-author critique, retraction, or substantive correction."}
+{"id":"ES2A_0082","verdict":"neither","rationale":"Empty candidate text provides insufficient evidence of a critique, correction, or re-test."}
+{"id":"ES2A_0083","verdict":"neither","rationale":"ChemRxiv preprint (not peer-reviewed) auditing a Keap1-Nrf2 virtual-screening cascade without naming or directly re-testing AlphaFold 3."}
+{"id":"ES2A_0084","verdict":"neither","rationale":"bioRxiv preprint, which is excluded under the peer-reviewed requirement for critiques."}
+{"id":"ES2A_0085","verdict":"critique","rationale":"Peer-reviewed JCIM benchmark testing AlphaFold 3 on 210 enzyme-substrate complexes directly disputes its headline protein-ligand accuracy claim, finding under 10% hit rate at 2 A and no improvement over AutoDock Vina for physically plausible complexes."}
+{"id":"ES2A_0086","verdict":"neither","rationale":"Empty candidate text provides insufficient evidence of a critique, correction, or re-test."}
+{"id":"ES2A_0087","verdict":"neither","rationale":"NeurIPS paper evaluates general PLMs on phylogenetic reasoning without mentioning ESM3 or testing its headline protein-generation claim."}
+{"id":"ES2A_0088","verdict":"neither","rationale":"Extends ThermoMPNN to double-mutant epistasis without disputing or re-testing its headline claim on single-point mutation stability."}
+{"id":"ES2A_0089","verdict":"neither","rationale":"Error analysis of a new simple GNN (Crystal-X) on band-gap prediction without referencing, disputing, or re-testing the target study's claims."}
+{"id":"ES2A_0090","verdict":"neither","rationale":"Analyzes failure modes of one-step retrosynthesis models without mentioning or testing the target study's unsupervised atom-mapping claim."}
+{"id":"ES2A_0091","verdict":"neither","rationale":"Author Correction notice has empty text, providing insufficient evidence of any substantive change to a headline claim."}
+{"id":"ES2A_0092","verdict":"neither","rationale":"arXiv preprint, which is excluded under the peer-reviewed requirement for critiques."}
+{"id":"ES2A_0093","verdict":"neither","rationale":"Unrelated clinical letter on monkeypox treatment that does not refer to AlphaFold."}
+{"id":"ES2A_0094","verdict":"neither","rationale":"Correction notice has empty text, providing insufficient evidence of any substantive change to a headline claim."}
+{"id":"ES2A_0095","verdict":"neither","rationale":"Erratum notice has empty text, providing insufficient evidence of any substantive change to a headline claim."}
+{"id":"ES2A_0096","verdict":"neither","rationale":"Descriptive Science commentary summarizing the finding rather than critiquing, correcting, or re-testing it."}
+{"id":"ES2A_0097","verdict":"neither","rationale":"bioRxiv preprint (not peer-reviewed) evaluating single-site mutation structure benchmarks without mentioning or testing AlphaFold 3."}
+{"id":"ES2A_0098","verdict":"neither","rationale":"SSRN preprint with empty text, lacking both peer review and evidence of disputing or re-testing the target study."}
+{"id":"ES2A_0099","verdict":"neither","rationale":"Author reply with empty text defending the target study, not a non-author critique or substantive correction."}
+{"id":"ES2A_0100","verdict":"correction","rationale":"Nature Author Correction reporting a substantive scientific error—misidentification of compound 22—requiring changes to Fig. 5, Extended Data Fig. 2, and the main text with an accompanying Amendment."}
+{"id":"ES2A_0101","verdict":"neither","rationale":"Erratum notice has empty text, providing insufficient evidence of any substantive change to a headline claim."}
+{"id":"ES2A_0102","verdict":"neither","rationale":"Research Square preprint (not peer-reviewed) evaluating XenoFold memorization without mentioning or testing RFdiffusion."}
+{"id":"ES2A_0103","verdict":"neither","rationale":"Letter discusses a pulmonary fibrosis study and does not refer to, dispute, or re-test Geneformer."}
+{"id":"ES2A_0104","verdict":"neither","rationale":"Empty candidate text provides insufficient evidence that the article specifically disputes or re-tests MatterGen's headline claims."}
+{"id":"ES2A_0105","verdict":"neither","rationale":"Letter title targets AlphaFold2 rather than AlphaFold 3, and candidate text is empty."}
+{"id":"ES2A_0106","verdict":"neither","rationale":"Empty candidate text provides insufficient evidence of a critique, correction, or re-test."}
+{"id":"ES2A_0107","verdict":"neither","rationale":"Unreviewed Zenodo preprint analyzing stopping decisions in cancer cell-line screens without naming or directly re-testing the target study."}
+{"id":"ES2A_0108","verdict":"neither","rationale":"Author Correction notice has empty text, providing insufficient evidence of any substantive change to a headline claim."}
+{"id":"ES2A_0109","verdict":"neither","rationale":"Reflective response to comment on evaluation standards that states disagreements remain without presenting specific evidence or specifying a disputed headline claim."}

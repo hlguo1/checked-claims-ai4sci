@@ -1,0 +1,10 @@
+{
+  "total_pairs": 85,
+  "dispute_hits_raw_in_scope": 40,
+  "dispute_hits_kept": 40,
+  "crossref_only_pairs": 46,
+  "by_group": {
+    "2024_25": 17,
+    "ncomms": 68
+  }
+}

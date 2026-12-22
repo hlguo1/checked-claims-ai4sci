@@ -1,0 +1,90 @@
+{"id": "EVC_00003", "verdict": "neither", "rationale": "Author correction only adds a middle initial and fixes a minor subscript typo (Lmatch to Linside) without altering headline claims."}
+{"id": "EVC_00077", "verdict": "neither", "rationale": "Addendum only announces release of the AlphaFold 3 inference code without changing any headline claim."}
+{"id": "EVC_00391", "verdict": "neither", "rationale": "Candidate text is a bioRxiv preprint critiquing Wayment-Steele et al.'s AF-cluster/AlphaFold2 rather than the target AlphaFold 3 study."}
+{"id": "EVC_00393", "verdict": "neither", "rationale": "Unrelated correspondence replying to an editorial on biliary tract cancer treatment."}
+{"id": "EVC_00413", "verdict": "neither", "rationale": "Author correction fixes a spike-dropout bug and increases neuron counts N and updated figures, but states findings, conclusions, and effect sizes remain unchanged."}
+{"id": "EVC_00418", "verdict": "neither", "rationale": "Positive PNAS commentary introducing and praising the target analog learning study without disputing any claim."}
+{"id": "EVC_00452", "verdict": "neither", "rationale": "Positive PNAS commentary praising Deepbiosphere without disputing headline claims."}
+{"id": "EVC_00459", "verdict": "neither", "rationale": "Correction only replaces an incorrectly rendered Fig. 2 and its legend with no stated change to headline claims."}
+{"id": "EVC_00476", "verdict": "neither", "rationale": "Positive PNAS commentary summarizing the EBV/HLA-DR15 study without disputing any claim."}
+{"id": "EVC_00482", "verdict": "neither", "rationale": "Positive PNAS commentary introducing Adaptive CVgen without disputing headline claims."}
+{"id": "EVC_00484", "verdict": "neither", "rationale": "Author correction only adds a missing software reference (Tinker 8)."}
+{"id": "EVC_00514", "verdict": "neither", "rationale": "Erratum replaces mislabeled entries in Data S1 sheet 1 and states the authors' conclusions are unaffected."}
+{"id": "EVC_00542", "verdict": "neither", "rationale": "Positive PNAS commentary highlighting the mBART codon usage study without disputing claims."}
+{"id": "EVC_00563", "verdict": "neither", "rationale": "Correction only fixes a bacterial strain designation typo (removes ΔRD1) in the text."}
+{"id": "EVC_00572", "verdict": "neither", "rationale": "Correction only replaces an incorrectly displayed Fig. 6 and its legend without stating any change to headline claims."}
+{"id": "EVC_00573", "verdict": "neither", "rationale": "Supportive PNAS commentary highlighting LogiRx and discussing general modeling complexity without disputing the study's claims."}
+{"id": "EVC_00595", "verdict": "neither", "rationale": "Author correction clarifies architectural documentation in Methods and fixes equation typos while stating results and conclusions are unaffected."}
+{"id": "EVC_00643", "verdict": "neither", "rationale": "Positive PNAS commentary explaining PlantCaduceus without disputing headline claims."}
+{"id": "EVC_00647", "verdict": "neither", "rationale": "Positive PNAS commentary endorsing the combined ML and mechanistic VIRAL framework."}
+{"id": "EVC_00689", "verdict": "neither", "rationale": "Positive research highlight summarizing the super-adhesive hydrogel study without disputing claims."}
+{"id": "EVC_00709", "verdict": "neither", "rationale": "Positive PNAS commentary summarizing protein language model detection of convergent evolution."}
+{"id": "EVC_00746", "verdict": "neither", "rationale": "Correction only adds omitted financial support acknowledgements."}
+{"id": "EVC_00756", "verdict": "neither", "rationale": "Author correction only adds omitted funding acknowledgement."}
+{"id": "EVC_00766", "verdict": "neither", "rationale": "Author correction only fixes an axis label typo (N to S) in Fig. 3."}
+{"id": "EVC_00822", "verdict": "neither", "rationale": "Citing article investigates Out-of-Africa dispersal timing rather than testing or disputing the target study's third archaic introgression claim."}
+{"id": "EVC_00862", "verdict": "neither", "rationale": "Letter is written by the target study's authors defending their Xist B/C-repeat finding while critiquing a different paper (Colognori et al., 2020)."}
+{"id": "EVC_00880", "verdict": "neither", "rationale": "Positive spotlight commentary introducing NucleicNet without disputing headline claims."}
+{"id": "EVC_00882", "verdict": "correction", "rationale": "Author correction fixes a code error that changes headline Abstract exposure estimates (250 M to 230 M below 1 m) and key national Results figures."}
+{"id": "EVC_00904", "verdict": "correction", "rationale": "Author correction removes duplicate experimental entries that overestimated accuracy, changing the Abstract dataset size (1,963 to 1,643) and headline MAE (0.06 to 0.07 eV/atom)."}
+{"id": "EVC_00920", "verdict": "neither", "rationale": "Publisher correction only removes duplicate words and fixes a minor typo (bending to blending)."}
+{"id": "EVC_00944", "verdict": "neither", "rationale": "Author correction only replaces a duplicated panel in Fig. 2a with no stated change to headline claims."}
+{"id": "EVC_00958", "verdict": "neither", "rationale": "Publisher correction only fixes displaced atoms in four chemical structure drawings in Fig. 7."}
+{"id": "EVC_00982", "verdict": "neither", "rationale": "Author correction only restores missing panel labels in the legends of Figs. 5 and 6."}
+{"id": "EVC_01019", "verdict": "neither", "rationale": "Author correction fixes a single partition coefficient entry in Fig. 4a (0 to 2.9) without altering headline claims."}
+{"id": "EVC_01024", "verdict": "neither", "rationale": "Publisher correction only fixes author initials in the competing interest statement."}
+{"id": "EVC_01044", "verdict": "neither", "rationale": "Author correction only corrects swapped MC and BS cell-type labels in Fig. 5e."}
+{"id": "EVC_01132", "verdict": "neither", "rationale": "Author correction only fixes the spelling of an author's name."}
+{"id": "EVC_01147", "verdict": "neither", "rationale": "Author correction only adds omitted funding information and one missing database reference."}
+{"id": "EVC_01151", "verdict": "neither", "rationale": "Author correction only updates authorship, affiliation, funding, contributions, and a data-collection year typo in Supplementary Table 2."}
+{"id": "EVC_01152", "verdict": "neither", "rationale": "Author correction only fixes swapped panels (a) and (b) in Fig. 2."}
+{"id": "EVC_01193", "verdict": "neither", "rationale": "Author correction only updates a consortium membership note."}
+{"id": "EVC_01197", "verdict": "neither", "rationale": "Author correction only fixes figure cross-reference typos (Fig. 5 to Fig. 4)."}
+{"id": "EVC_01204", "verdict": "neither", "rationale": "Author correction only adds an omitted prior reference."}
+{"id": "EVC_01219", "verdict": "neither", "rationale": "Publisher correction only fixes broken hyperlinks to Figs. 3 and 4."}
+{"id": "EVC_01220", "verdict": "neither", "rationale": "Publisher correction only inserts a missing space in a code snippet in Methods."}
+{"id": "EVC_01237", "verdict": "neither", "rationale": "Citing study reports fibroblast morphometry fails to predict ALS rather than testing or disputing the target study's Parkinson's disease findings."}
+{"id": "EVC_01291", "verdict": "neither", "rationale": "Author correction only fixes an author's name spelling and adds omitted funding."}
+{"id": "EVC_01435", "verdict": "neither", "rationale": "Author correction only fixes a digit typo in a grant number."}
+{"id": "EVC_01456", "verdict": "neither", "rationale": "Author correction only adds missing page numbers in the reference list."}
+{"id": "EVC_01471", "verdict": "neither", "rationale": "Publisher correction only fixes misaligned heatmap captions in Fig. 2."}
+{"id": "EVC_01483", "verdict": "neither", "rationale": "Candidate text is an arXiv author reply regarding a separate MIS/MaxCut GNN paper rather than the target DIRAC spin-glass study."}
+{"id": "EVC_01485", "verdict": "neither", "rationale": "Author correction only adds an omitted U.S. DOE acknowledgement."}
+{"id": "EVC_01504", "verdict": "neither", "rationale": "Author correction only replaces Fig. 2, which had been duplicated from Fig. 5."}
+{"id": "EVC_01553", "verdict": "neither", "rationale": "Publisher correction only fixes datapoint labels in Figs. 3e and 3f."}
+{"id": "EVC_01565", "verdict": "neither", "rationale": "Author correction only adds omitted grant numbers to the Acknowledgements."}
+{"id": "EVC_01574", "verdict": "neither", "rationale": "Author correction only fixes duplicate row numbering and cross-references to Table 1."}
+{"id": "EVC_01606", "verdict": "neither", "rationale": "Author correction only fixes an author's affiliation."}
+{"id": "EVC_01637", "verdict": "neither", "rationale": "Author correction only fixes the spelling of an author's name."}
+{"id": "EVC_01661", "verdict": "neither", "rationale": "Author correction only adds an omitted reference and updates two node labels in the Fig. 2c example diagram."}
+{"id": "EVC_01669", "verdict": "neither", "rationale": "Author correction only changes the designated corresponding author."}
+{"id":"EVC_01695","verdict":"neither","rationale":"Publisher correction text contains only author notes and affiliations, with no stated change to any headline claim."}
+{"id":"EVC_01699","verdict":"neither","rationale":"Correction only updates the copyright holder statement and does not affect any scientific claim."}
+{"id":"EVC_01702","verdict":"neither","rationale":"Correction only fixes a grant number in the Acknowledgements section."}
+{"id":"EVC_01703","verdict":"neither","rationale":"Correction only fixes a mislabeled compound number (6 to 9) and clarifies the legend ordering in Fig. 3b."}
+{"id":"EVC_01738","verdict":"neither","rationale":"Correction only replaces an incorrectly uploaded supplementary Peer Review file."}
+{"id":"EVC_01751","verdict":"neither","rationale":"Correction replaces an incomplete source data file and clarifies how existing Table 3/Fig. 6d statistics were calculated without changing reported claims."}
+{"id":"EVC_01753","verdict":"neither","rationale":"Correction only updates affiliation details for two authors."}
+{"id":"EVC_01759","verdict":"neither","rationale":"Correction only fixes a reversed inequality sign label typo in Fig. 4a without altering results or headline claims."}
+{"id":"EVC_01767","verdict":"neither","rationale":"Correction only adds two omitted corresponding authors."}
+{"id":"EVC_01769","verdict":"correction","rationale":"Reanalysis fixing a flipped stimulus x-axis substantially alters reported FEV values, reduces the reported gain (29% to 19%), and reverses an ablation finding (p=0.07 comparable to p=3e-7 lower)."}
+{"id":"EVC_01773","verdict":"neither","rationale":"Correction only updates one author's affiliation details."}
+{"id":"EVC_01784","verdict":"neither","rationale":"Correction only adds an omitted scale bar to Fig. 4."}
+{"id":"EVC_01785","verdict":"neither","rationale":"Correction only restores missing symbols in the HTML version of Eq. (4)."}
+{"id":"EVC_01786","verdict":"neither","rationale":"Correction only corrects swapped affiliation details for two authors."}
+{"id":"EVC_01791","verdict":"neither","rationale":"Provided text is a non-peer-reviewed bioRxiv preprint critiquing Wayment-Steele et al.'s AF-cluster rather than disputing or confirming this study's headline claims."}
+{"id":"EVC_01798","verdict":"neither","rationale":"Correction only inserts an omitted bibliography reference and renumbers citations."}
+{"id":"EVC_01804","verdict":"neither","rationale":"Correction only notes an omitted funding acknowledgement."}
+{"id":"EVC_01829","verdict":"neither","rationale":"Correction only adds a missing author affiliation."}
+{"id":"EVC_01831","verdict":"neither","rationale":"Correction only updates one author's affiliation details."}
+{"id":"EVC_01836","verdict":"neither","rationale":"Correction only replaces a duplicated panel image in Fig. 3f without changing reported metrics or headline claims."}
+{"id":"EVC_01841","verdict":"neither","rationale":"Correction only fixes a typo in the Fig. 2a y-axis label (MOVE to MOSA)."}
+{"id":"EVC_01869","verdict":"neither","rationale":"Correction only restores a missing table in the lower half of Fig. 7 with no stated claim change."}
+{"id":"EVC_01889","verdict":"neither","rationale":"Correction only adds omitted funding and Acknowledgement text."}
+{"id":"EVC_01934","verdict":"neither","rationale":"Correction only adds a missing 'z = 0 μm' label to Figure 5."}
+{"id":"EVC_01948","verdict":"neither","rationale":"Correction only fixes the spelling of an author's first name."}
+{"id":"EVC_01983","verdict":"neither","rationale":"Correction only fixes a PDB structure ID typo in the Methods text without altering results or claims."}
+{"id":"EVC_01986","verdict":"neither","rationale":"Correction only fixes incorrectly rendered text characters in Figure 5."}
+{"id":"EVC_02012","verdict":"neither","rationale":"Correction only replaces an uncorrected proof PDF with the corrected typeset version."}
+{"id":"EVC_02017","verdict":"neither","rationale":"Correction fixes typos, formatting, equipment/reference descriptions, and clarifies existing rate calculations while explicitly stating results and conclusions are unaffected."}
+{"id":"EVC_02035","verdict":"neither","rationale":"Correction only replaces an older uploaded version of Figure 5 and its Source Data with no stated change to headline claims."}

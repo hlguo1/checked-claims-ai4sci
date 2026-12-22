@@ -1,0 +1,31 @@
+{"id":"ES2B_0181","verdict":"neither","rationale":"Candidate is an EarthArXiv preprint, and preprints are excluded from critique and confirmation verdicts."}
+{"id":"ES2B_0182","verdict":"neither","rationale":"Candidate is a Research Square preprint and does not include DeepECtransformer among the seven re-run published predictors."}
+{"id":"ES2B_0183","verdict":"critique","rationale":"Peer-reviewed PLoS Computational Biology article finds PhageHostLearn-based models mainly capture host-range breadth (no-host ROC-AUC 0.701 vs 0.817), drop sharply on an independent collection, and show no evidence of novel receptor-level specificity prediction."}
+{"id":"ES2B_0184","verdict":"neither","rationale":"Author Correction has empty candidate_text, leaving insufficient text to verify whether it changes a headline claim rather than a minor note."}
+{"id":"ES2B_0185","verdict":"neither","rationale":"Candidate is a bioRxiv preprint, and preprints are excluded from critique verdicts."}
+{"id":"ES2B_0186","verdict":"neither","rationale":"Author Correction has empty candidate_text, leaving insufficient text to verify whether it alters a headline claim."}
+{"id":"ES2B_0187","verdict":"neither","rationale":"Candidate is a Research Square preprint and does not directly evaluate PRnet."}
+{"id":"ES2B_0188","verdict":"neither","rationale":"Candidate is a broad critical review of self-driving laboratories and does not specifically dispute a headline claim of this study."}
+{"id":"ES2B_0189","verdict":"neither","rationale":"Candidate evaluates sGDML, SchNet, GAP/SOAP, and Behler-Parrinello models on azobenzene rather than testing or disputing ANI-1ccx."}
+{"id":"ES2B_0190","verdict":"neither","rationale":"Candidate is a CommentIn with empty candidate_text and an apparently positive title, providing no evidence of disputing a headline claim."}
+{"id":"ES2B_0191","verdict":"neither","rationale":"Candidate is an arXiv preprint and does not directly evaluate Allegro's headline claims on QM9 or revMD17."}
+{"id":"ES2B_0192","verdict":"neither","rationale":"Candidate letter critiques a different paper (Wang et al. on HybridSP) rather than the target co-folding study."}
+{"id":"ES2B_0193","verdict":"neither","rationale":"Candidate Nature letter has empty candidate_text and its title does not establish that it targets or disputes this study's memorization claim."}
+{"id":"ES2B_0194","verdict":"neither","rationale":"Candidate is an arXiv preprint proposing a general retrosynthesis benchmark rather than specifically testing or disputing this study."}
+{"id":"ES2B_0195","verdict":"neither","rationale":"Candidate reports failed OSDA-guided synthesis of aluminosilicate STF and IFR zeolites using a different energy descriptor without disputing this study's claims."}
+{"id":"ES2B_0196","verdict":"neither","rationale":"Candidate critiques 'many existing' RNA deep learning models for inter-family generalization without naming MXfold2 or showing its thermodynamic-integration approach fails."}
+{"id":"ES2B_0197","verdict":"neither","rationale":"Candidate is a bioRxiv author-reply preprint defending a downstream DeepDive application rather than critiquing or confirming the original study."}
+{"id":"ES2B_0198","verdict":"neither","rationale":"Publisher Correction has empty candidate_text, providing insufficient text to determine whether a headline claim changed."}
+{"id":"ES2B_0199","verdict":"neither","rationale":"Candidate is a CommentIn with empty candidate_text and an encouraging, off-topic title disputing no headline claim."}
+{"id":"ES2B_0200","verdict":"neither","rationale":"Candidate is an arXiv preprint and does not directly evaluate ANI-1ccx's headline transfer-learning claims."}
+{"id":"ES2B_0201","verdict":"neither","rationale":"Candidate is an author reply to a Comment by Stefan Boettcher, and author replies are coded as neither."}
+{"id":"ES2B_0202","verdict":"neither","rationale":"Candidate is a Zenodo preprint, and preprints are excluded from critique and confirmation verdicts."}
+{"id":"ES2B_0203","verdict":"neither","rationale":"Candidate is a bioRxiv preprint introducing TIDEST generally rather than a peer-reviewed critique of SpatialScope."}
+{"id":"ES2B_0204","verdict":"neither","rationale":"Candidate studies oxidized single-crystal Cu(111) foils in an ongoing field debate without naming or re-testing this study's NN-potential square-site motifs and scopes its grain-boundary claim to that circumstance."}
+{"id":"ES2B_0205","verdict":"neither","rationale":"Candidate evaluates DeePMD-based water potentials trained on MB-pol rather than this study's fourth-generation charge-equilibration HDNNP."}
+{"id":"ES2B_0206","verdict":"neither","rationale":"Candidate comments on a different paper (van Gerwen et al. 2022 on reaction barrier heights) rather than the target ACE-GCN study."}
+{"id":"ES2B_0207","verdict":"neither","rationale":"Candidate is an author reply defending the authors' own prior study, and author replies are coded as neither."}
+{"id":"ES2B_0208","verdict":"neither","rationale":"Candidate is a Zenodo software/data deposit rather than a peer-reviewed publication and states no evaluation findings."}
+{"id":"ES2B_0209","verdict":"neither","rationale":"Candidate evaluates generic 8-22-year pre-trained brain age models on adolescents (ABCD) without naming or testing this study's adult model or GWAS claims."}
+{"id":"ES2B_0210","verdict":"neither","rationale":"Candidate article has empty candidate_text, leaving insufficient text to tell whether it specifically disputes a headline claim of this study."}
+{"id":"ES2B_0211","verdict":"neither","rationale":"Candidate is an author reply by Wardeh et al. responding to Rasmussen et al. about a separate coronavirus-host paper."}

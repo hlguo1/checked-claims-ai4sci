@@ -1,0 +1,486 @@
+{"id": "KE_0001", "verdict": "neither", "rationale": "Positive Neurosurgery commentary summarizing the AlphaGo study without disputing or re-testing its claims."}
+{"id": "KE_0002", "verdict": "neither", "rationale": "Nature comment with empty candidate text discussing fairness to farming, providing insufficient text to judge any claim outcome."}
+{"id": "KE_0003", "verdict": "neither", "rationale": "Positive PNAS commentary summarizing how the study successfully uses statistical physics to analyze SDP relaxations."}
+{"id": "KE_0004", "verdict": "neither", "rationale": "Positive Neurosurgery commentary summarizing the neural bypass study without disputing or independently replicating it."}
+{"id": "KE_0005", "verdict": "neither", "rationale": "Both study abstract and candidate text are empty, providing insufficient text to determine any claim outcome."}
+{"id": "KE_0006", "verdict": "neither", "rationale": "World Neurosurgery commentary with empty candidate text, insufficient to indicate any dispute or replication."}
+{"id": "KE_0007", "verdict": "neither", "rationale": "Nature correction notice with empty candidate text and empty study abstract, insufficient to show any headline claim changed."}
+{"id": "KE_0008", "verdict": "neither", "rationale": "Nature correction notice with empty candidate text and empty study abstract, insufficient to show any headline claim changed."}
+{"id": "KE_0009", "verdict": "neither", "rationale": "Nature correction notice with empty candidate text and empty study abstract, insufficient to show any headline claim changed."}
+{"id": "KE_0010", "verdict": "neither", "rationale": "PNAS commentary providing background on visual word recognition and pure alexia without disputing or re-testing the study."}
+{"id": "KE_0011", "verdict": "neither", "rationale": "Brief Cell preview summarizing the cancer cell-line biomarker study without disputing or replicating it."}
+{"id": "KE_0012", "verdict": "neither", "rationale": "Nature News & Views-style commentary with empty candidate text, insufficient to indicate any dispute or replication."}
+{"id": "KE_0013", "verdict": "neither", "rationale": "Neurosurgery commentary summarizing the multimodal cortical parcellation map without disputing or re-testing it."}
+{"id": "KE_0014", "verdict": "neither", "rationale": "One-line Science highlight summarizing the study without disputing or independently testing its claims."}
+{"id": "KE_0015", "verdict": "neither", "rationale": "Positive Trends in Cognitive Sciences spotlight highlighting the study's contribution to social learning."}
+{"id": "KE_0016", "verdict": "neither", "rationale": "Brief Trends in Microbiology spotlight summarizing the machine-learning prediction of bovine E. coli zoonotic potential."}
+{"id": "KE_0017", "verdict": "neither", "rationale": "Positive PNAS commentary praising the neuromorphic chip study without disputing or re-testing its claims."}
+{"id": "KE_0018", "verdict": "neither", "rationale": "Nature News & Views-style commentary with empty candidate text, insufficient to indicate any dispute or replication."}
+{"id": "KE_0019", "verdict": "neither", "rationale": "Entry lacks venue and year and contains text about a separate OAM quantum entanglement experiment rather than testing or disputing the 143 km transmission claim."}
+{"id": "KE_0020", "verdict": "neither", "rationale": "Brief Cell Metabolism preview summarizing the microbiome post-dieting weight-regain findings."}
+{"id": "KE_0021", "verdict": "neither", "rationale": "Corrigendum only adds a missing funding acknowledgement and does not affect any headline claim."}
+{"id": "KE_0022", "verdict": "neither", "rationale": "Brief Cell preview summarizing the study's two central amygdala circuits for predatory hunting."}
+{"id": "KE_0023", "verdict": "neither", "rationale": "Nature commentary blurb summarizing the skin-cancer classification result and asking about clinical implications."}
+{"id": "KE_0024", "verdict": "neither", "rationale": "Nature Reviews Cancer highlight title with empty candidate text, insufficient to indicate any dispute or replication."}
+{"id": "KE_0025", "verdict": "neither", "rationale": "One-line Science Translational Medicine highlight positively summarizing dermatologist-level performance."}
+{"id": "KE_0026", "verdict": "neither", "rationale": "Oral Diseases commentary with empty candidate text, insufficient to indicate any dispute or replication."}
+{"id": "KE_0027", "verdict": "neither", "rationale": "Nature Reviews Clinical Oncology highlight title with empty candidate text, insufficient to indicate any dispute or replication."}
+{"id": "KE_0028", "verdict": "neither", "rationale": "Corrigendum text only says it corrects the article DOI, providing insufficient text to tell whether a headline claim changed."}
+{"id": "KE_0029", "verdict": "neither", "rationale": "Candidate entry contains only '1745' with no venue, year, or text, providing insufficient information."}
+{"id": "KE_0030", "verdict": "neither", "rationale": "One-line Science highlight summarizing the neural-network quantum ground-state finding."}
+{"id": "KE_0031", "verdict": "neither", "rationale": "Nature news-style commentary title with empty candidate text, insufficient to indicate any dispute or replication."}
+{"id": "KE_0032", "verdict": "neither", "rationale": "Brief Trends in Cognitive Sciences spotlight summarizing the elastic weight consolidation algorithm."}
+{"id": "KE_0033", "verdict": "neither", "rationale": "Author reply defending elastic weight consolidation against Huszár's comment."}
+{"id": "KE_0034", "verdict": "critique", "rationale": "Non-author PNAS note disputes the core EWC method by showing its quadratic penalties are inconsistent with Laplace propagation for more than two tasks and may double-count earlier data."}
+{"id": "KE_0035", "verdict": "neither", "rationale": "One-line Science highlight summarizing the study's bias-detection finding."}
+{"id": "KE_0036", "verdict": "neither", "rationale": "PNAS commentary giving background on circadian rhythms without disputing or re-testing the study's claims."}
+{"id": "KE_0037", "verdict": "neither", "rationale": "One-line Science Translational Medicine highlight summarizing circadian gene-expression reconstruction."}
+{"id": "KE_0038", "verdict": "neither", "rationale": "Positive Trends in Neurosciences spotlight summarizing the cholinergic neural-correlation findings."}
+{"id": "KE_0039", "verdict": "neither", "rationale": "Publisher Correction text only points to a link for an amendment, giving insufficient text to tell whether a headline claim changed."}
+{"id": "KE_0040", "verdict": "neither", "rationale": "Nature News & Views-style title with empty candidate text, insufficient to indicate any dispute or replication."}
+{"id": "KE_0041", "verdict": "neither", "rationale": "Nature Reviews Cancer highlight title with empty candidate text, insufficient to indicate any dispute or replication."}
+{"id": "KE_0042", "verdict": "neither", "rationale": "Positive Immunity preview summarizing the phase I neoantigen vaccine studies."}
+{"id": "KE_0043", "verdict": "neither", "rationale": "Positive Trends in Molecular Medicine spotlight summarizing neoantigen vaccine reports."}
+{"id": "KE_0044", "verdict": "neither", "rationale": "Corrigendum text only states it corrects the article DOI, providing insufficient text to tell whether a headline claim changed."}
+{"id": "KE_0045", "verdict": "neither", "rationale": "Positive Trends in Neurosciences spotlight summarizing the self-inactivating rabies virus tool."}
+{"id": "KE_0046", "verdict": "neither", "rationale": "Nature News & Views-style title with empty candidate text, insufficient to indicate any dispute or replication."}
+{"id": "KE_0047", "verdict": "neither", "rationale": "PNAS correction notice with empty candidate text, insufficient to tell whether a headline claim changed."}
+{"id": "KE_0048", "verdict": "neither", "rationale": "PNAS correction notice contains mismatched abstract text about bodily maps of emotions, giving insufficient text on what was corrected."}
+{"id": "KE_0049", "verdict": "neither", "rationale": "Nature News & Views blurb summarizing mouse studies linking maternal gut bacteria and offspring brain circuits."}
+{"id": "KE_0050", "verdict": "neither", "rationale": "Nature news-style title with empty candidate text, insufficient to indicate any dispute or replication."}
+{"id": "KE_0051", "verdict": "neither", "rationale": "Positive Immunity preview summarizing two studies linking pregnancy, gut bacteria, immunity, and autism-like phenotypes."}
+{"id": "KE_0052", "verdict": "neither", "rationale": "Nature News & Views-style title with empty candidate text, insufficient to indicate any dispute or replication."}
+{"id": "KE_0053", "verdict": "neither", "rationale": "Nature News & Views-style title with empty candidate text, insufficient to indicate any dispute or replication."}
+{"id": "KE_0054", "verdict": "neither", "rationale": "Nature commentary title with empty candidate text and minimal study abstract, insufficient to indicate any dispute or replication."}
+{"id": "KE_0055", "verdict": "neither", "rationale": "Author Correction fixes only an N/S axis-label typo in Fig. 3 and does not alter any headline claim."}
+{"id": "KE_0056", "verdict": "neither", "rationale": "Author Correction only adds missing funding acknowledgement and does not affect any headline claim."}
+{"id": "KE_0057", "verdict": "neither", "rationale": "Positive PNAS commentary praising iterative random forests for improving robustness and detecting feature interactions."}
+{"id": "KE_0058", "verdict": "neither", "rationale": "PNAS Supporting Information correction contains mismatched text about visual scene analysis, giving insufficient text on what changed."}
+{"id": "KE_0059", "verdict": "neither", "rationale": "PNAS correction notice with empty candidate text, insufficient to tell whether a headline claim changed."}
+{"id": "KE_0060", "verdict": "neither", "rationale": "Science erratum notice with empty candidate text, insufficient to tell whether a headline claim changed."}
+{"id": "KE_0061", "verdict": "critique", "rationale": "Non-author Science Technical Comment argues the study fails to distinguish chemical-feature models from random-feature controls in retrospective and prospective tests."}
+{"id": "KE_0062", "verdict": "neither", "rationale": "Brief Cell Metabolism preview summarizing the Drosophila circadian temperature-sensing study."}
+{"id": "KE_0063", "verdict": "neither", "rationale": "Nature correction notice with empty candidate text and empty study abstract, insufficient to tell whether a headline claim changed."}
+{"id": "KE_0064", "verdict": "neither", "rationale": "Positive Cell preview summarizing the transfer-learning retinal disease diagnosis study."}
+{"id": "KE_0065", "verdict": "neither", "rationale": "Nature News & Views-style title with empty candidate text, insufficient to indicate any dispute or replication."}
+{"id": "KE_0066", "verdict": "neither", "rationale": "Positive Cancer Discovery research highlight summarizing the DNA-methylation CNS tumor classifier."}
+{"id": "KE_0067", "verdict": "neither", "rationale": "Entry lacks venue and year and contains text describing a different modeling paper (NRLB) rather than critiquing or re-testing BET-seq."}
+{"id": "KE_0068", "verdict": "neither", "rationale": "Nature News & Views-style title with empty candidate text, insufficient to indicate any dispute or replication."}
+{"id": "KE_0069", "verdict": "neither", "rationale": "Positive Cell preview summarizing the in silico labeling deep-learning microscopy framework."}
+{"id": "KE_0070", "verdict": "neither", "rationale": "Nature News & Views-style title with empty candidate text, insufficient to indicate any dispute or replication."}
+{"id": "KE_0071", "verdict": "neither", "rationale": "Positive Learning & Behavior highlight summarizing the grid-like navigation network findings."}
+{"id": "KE_0072", "verdict": "neither", "rationale": "Positive Trends in Microbiology spotlight summarizing direct in vivo microbial transcriptomics approaches."}
+{"id": "KE_0073", "verdict": "neither", "rationale": "Positive PNAS commentary praising the time-based gene regulatory network approach."}
+{"id": "KE_0074", "verdict": "neither", "rationale": "Nature Human Behaviour highlight title with empty candidate text, insufficient to indicate any dispute or replication."}
+{"id": "KE_0075", "verdict": "neither", "rationale": "Nature commentary title with empty candidate text and empty study abstract, insufficient to judge any claim outcome."}
+{"id": "KE_0076", "verdict": "neither", "rationale": "Author reply thanking Paraskevaidi et al. and responding to their comments on the pathology study."}
+{"id": "KE_0077", "verdict": "neither", "rationale": "Congratulatory PNAS letter praising the study and offering perspective on earlier, minimally invasive diagnostics without disputing headline claims."}
+{"id": "KE_0078", "verdict": "neither", "rationale": "Nature News & Views-style title with empty candidate text, insufficient to indicate any dispute or replication."}
+{"id": "KE_0079", "verdict": "neither", "rationale": "One-line Science highlight summarizing the Generative Query Network finding."}
+{"id": "KE_0080", "verdict": "critique", "rationale": "Non-author Science Comment argues the study's experiments and results are insufficient to support its imaging and cell-sorting rate claims."}
+{"id": "KE_0081", "verdict": "neither", "rationale": "Publisher Correction addresses only chemical structure formatting in Fig. 5 and does not affect any headline claim."}
+{"id": "KE_0082", "verdict": "correction", "rationale": "Author Correction with accompanying Amendment reports misidentification of compound 22 in the original Letter, requiring changes to the main text, Fig. 5, and Extended Data Fig. 2 in a study discovering new reactivity."}
+{"id": "KE_0083", "verdict": "neither", "rationale": "Nature entry titled 'Reinvestigation of a robotically revealed reaction' has empty candidate text, giving insufficient text to tell whether it disputes or confirms a headline claim."}
+{"id": "KE_0084", "verdict": "neither", "rationale": "Nature News & Views-style title with empty candidate text, insufficient to indicate any dispute or replication."}
+{"id": "KE_0085", "verdict": "neither", "rationale": "Nature entry comparing one neuron versus deep learning has empty candidate text, giving insufficient text to tell whether it disputes or confirms a headline claim."}
+{"id": "KE_0086", "verdict": "neither", "rationale": "Nature Reviews Neurology highlight title with empty candidate text, insufficient to indicate any dispute or replication."}
+{"id": "KE_0087", "verdict": "neither", "rationale": "Nature Methods highlight title with empty candidate text, insufficient to indicate any dispute or replication."}
+{"id": "KE_0088", "verdict": "neither", "rationale": "Nature Reviews Cancer highlight title with empty candidate text, insufficient to indicate any dispute or replication."}
+{"id": "KE_0089", "verdict": "neither", "rationale": "Nature Reviews Cancer highlight title with empty candidate text, insufficient to indicate any dispute or replication."}
+{"id": "KE_0090", "verdict": "neither", "rationale": "Nature News & Views-style title with empty candidate text, insufficient to indicate any dispute or replication."}
+{"id": "KE_0091", "verdict": "critique", "rationale": "Non-author PNAS letter disputes the claim to detect internal circadian phase, arguing TimeSignature was validated against clock time rather than a gold-standard marker like melatonin rhythm."}
+{"id": "KE_0092", "verdict": "neither", "rationale": "Author reply defending TimeSignature's use of blood draw time against Laing et al.'s criticism."}
+{"id": "KE_0093", "verdict": "neither", "rationale": "PNAS Supporting Information correction notice with empty candidate text, insufficient to tell whether a headline claim changed."}
+{"id": "KE_0094", "verdict": "neither", "rationale": "Nature News & Views-style title with empty candidate text, insufficient to indicate any dispute or replication."}
+{"id": "KE_0095", "verdict": "neither", "rationale": "Nature Reviews Neurology highlight title with empty candidate text, insufficient to indicate any dispute or replication."}
+{"id": "KE_0096", "verdict": "neither", "rationale": "Author reply responding to Katzhendler and Weinshall's critique of the paper's computational simulations."}
+{"id": "KE_0097", "verdict": "critique", "rationale": "Non-author PNAS letter disputes the headline computational argument, concluding it cannot show initial low-resolution exposure is beneficial and failing to confirm the claimed ANN generalization improvement."}
+{"id": "KE_0098", "verdict": "neither", "rationale": "Nature Medicine highlight title with empty candidate text, insufficient to indicate any dispute or replication."}
+{"id": "KE_0099", "verdict": "neither", "rationale": "Nature entry has empty candidate text and its title challenges policymaking use rather than providing text from a peer-reviewed dispute of headline claims."}
+{"id": "KE_0100", "verdict": "critique", "rationale": "Non-author peer-reviewed ethics paper argues the Moral Machine study makes reckless assumptions and fails on all four steps of using public preferences to guide autonomous-vehicle programming."}
+{"id": "KE_0101", "verdict": "neither", "rationale": "Commentary title in Nature with empty candidate text provides insufficient evidence of a dispute or re-test."}
+{"id": "KE_0102", "verdict": "neither", "rationale": "Brief Science highlight summarizing the study's main prediction finding without disputing or re-testing it."}
+{"id": "KE_0103", "verdict": "neither", "rationale": "Nat Rev Genet highlight title with empty candidate text provides insufficient evidence of a dispute or re-test."}
+{"id": "KE_0104", "verdict": "neither", "rationale": "Author correction mentions a data processing error in Fig. 3e and Extended Data Table 2 but gives no content showing any headline claim changed or was withdrawn."}
+{"id": "KE_0105", "verdict": "neither", "rationale": "Nat Biomed Eng highlight title with empty candidate text provides insufficient evidence of a dispute or re-test."}
+{"id": "KE_0106", "verdict": "neither", "rationale": "Brief Science highlight summarizing AlphaZero's result across three games without disputing or re-testing it."}
+{"id": "KE_0107", "verdict": "neither", "rationale": "Cell preview commentary highlighting two concurrent splicing studies without disputing or independently re-testing the claim."}
+{"id": "KE_0108", "verdict": "neither", "rationale": "Nat Rev Genet highlight title with empty candidate text provides insufficient evidence of a dispute or re-test."}
+{"id": "KE_0109", "verdict": "neither", "rationale": "PNAS correction notice has empty candidate text, so there is insufficient information to tell if a headline claim changed."}
+{"id": "KE_0110", "verdict": "neither", "rationale": "Nature highlight title with empty candidate text provides insufficient evidence of a dispute or re-test."}
+{"id": "KE_0111", "verdict": "neither", "rationale": "PNAS correction notice has empty candidate text, so there is insufficient information to tell if a headline claim changed."}
+{"id": "KE_0112", "verdict": "critique", "rationale": "Non-author PNAS letter questions the study's main conclusion that female brains are persistently younger metabolically and urges revisiting it."}
+{"id": "KE_0113", "verdict": "critique", "rationale": "Non-author PNAS letter explicitly argues against the study's developmental-origin claim and cites evidence suggesting the opposite in childhood and adolescence."}
+{"id": "KE_0114", "verdict": "neither", "rationale": "Author reply responding to Biskup et al. and Tu et al., which is excluded under the rubric."}
+{"id": "KE_0115", "verdict": "neither", "rationale": "PNAS correction notice has empty candidate text, so there is insufficient information to tell if a headline claim changed."}
+{"id": "KE_0116", "verdict": "neither", "rationale": "Nature commentary title has empty candidate text, leaving insufficient information to verify whether it disputes a headline claim."}
+{"id": "KE_0117", "verdict": "neither", "rationale": "PNAS correction notice has empty candidate text, so there is insufficient information to tell if a headline claim changed."}
+{"id": "KE_0118", "verdict": "neither", "rationale": "Non-author PNAS letter criticizes omission of atomic coordinates and MD trajectories for scrutiny rather than disputing a headline mechanistic claim."}
+{"id": "KE_0119", "verdict": "neither", "rationale": "Author reply to Graham et al. regarding coordinate sharing, which is excluded under the rubric."}
+{"id": "KE_0120", "verdict": "neither", "rationale": "Nature highlight title with empty candidate text provides insufficient evidence of a dispute or re-test."}
+{"id": "KE_0121", "verdict": "neither", "rationale": "Trends Neurosci commentary positively summarizing Krotov and Hopfield's biologically plausible learning rule."}
+{"id": "KE_0122", "verdict": "neither", "rationale": "Nat Methods highlight title with empty candidate text provides insufficient evidence of a dispute or re-test."}
+{"id": "KE_0123", "verdict": "neither", "rationale": "PNAS commentary introducing and highlighting the study's modeling of the chain-melted phase without disputing it."}
+{"id": "KE_0124", "verdict": "neither", "rationale": "PNAS correction entry contains unrelated text about social anxiety disorder and gut microbiota, leaving no usable correction content."}
+{"id": "KE_0125", "verdict": "neither", "rationale": "Nature highlight title with empty candidate text provides insufficient evidence of a dispute or re-test."}
+{"id": "KE_0126", "verdict": "neither", "rationale": "Nature highlight title with empty candidate text provides insufficient evidence of a dispute or re-test."}
+{"id": "KE_0127", "verdict": "neither", "rationale": "Nat Med highlight title with empty candidate text provides insufficient evidence of a dispute or re-test."}
+{"id": "KE_0128", "verdict": "neither", "rationale": "Although the Nature title sounds skeptical of novelty, empty candidate text provides insufficient information to verify a peer-reviewed dispute of a headline claim."}
+{"id": "KE_0129", "verdict": "neither", "rationale": "Neuron preview positively summarizing the study's finding on habenula neurons in zebrafish coping transitions."}
+{"id": "KE_0130", "verdict": "neither", "rationale": "Current Biology dispatch summarizing the study's zebrafish coping-state finding without disputing or re-testing it."}
+{"id": "KE_0131", "verdict": "neither", "rationale": "Current Biology dispatch positively highlighting two papers on deep-network visual stimulus generation."}
+{"id": "KE_0132", "verdict": "neither", "rationale": "Trends Neurosci commentary positively describing Bashivan et al.'s ANN-synthesized V4 super-stimuli."}
+{"id": "KE_0133", "verdict": "neither", "rationale": "Cell preview positively summarizing Ponce and colleagues' closed-loop generative stimulus study."}
+{"id": "KE_0134", "verdict": "neither", "rationale": "Current Biology dispatch positively highlighting two papers on deep-network visual stimulus generation."}
+{"id": "KE_0135", "verdict": "neither", "rationale": "Nature highlight title with empty candidate text provides insufficient evidence of a dispute or re-test."}
+{"id": "KE_0136", "verdict": "neither", "rationale": "Nat Rev Genet highlight title with empty candidate text provides insufficient evidence of a dispute or re-test."}
+{"id": "KE_0137", "verdict": "neither", "rationale": "Cell preview summarizing the study's white-box machine learning findings on antibiotic lethality."}
+{"id": "KE_0138", "verdict": "neither", "rationale": "BMC Med commentary favorably reviewing recent cell-free DNA cancer detection studies without disputing or re-testing."}
+{"id": "KE_0139", "verdict": "neither", "rationale": "Nature highlight title with empty candidate text provides insufficient evidence of a dispute or re-test."}
+{"id": "KE_0140", "verdict": "neither", "rationale": "Nat Rev Genet highlight title with empty candidate text provides insufficient evidence of a dispute or re-test."}
+{"id": "KE_0141", "verdict": "neither", "rationale": "Nature highlight title with empty candidate text provides insufficient evidence of a dispute or re-test."}
+{"id": "KE_0142", "verdict": "neither", "rationale": "Nature news title with empty candidate text reports the poker result without disputing or re-testing it."}
+{"id": "KE_0143", "verdict": "neither", "rationale": "Brief Science highlight repeating that Pluribus beat human professionals at six-player poker."}
+{"id": "KE_0144", "verdict": "neither", "rationale": "Author reply responding to Poeppl et al., which is excluded under the rubric."}
+{"id": "KE_0145", "verdict": "critique", "rationale": "Non-author PNAS letter directly disputes the sex-independence headline claim and flags mixed-sample, contrast-type, and sample-size errors."}
+{"id": "KE_0146", "verdict": "neither", "rationale": "Author reply responding to Loog et al., which is excluded under the rubric."}
+{"id": "KE_0147", "verdict": "neither", "rationale": "Historical-context letter reviewing prior work on the peaking phenomenon while calling the paper thought-provoking rather than disputing its double-descent claim."}
+{"id": "KE_0148", "verdict": "neither", "rationale": "Nature highlight title with empty candidate text provides insufficient evidence of a dispute or re-test."}
+{"id": "KE_0149", "verdict": "neither", "rationale": "Nat Rev Nephrol highlight/News-and-Views style summary noting clinical data-science challenges rather than disputing a headline claim."}
+{"id": "KE_0150", "verdict": "neither", "rationale": "Am J Kidney Dis commentary title with empty candidate text provides insufficient evidence of a dispute or re-test."}
+{"id": "KE_0151", "verdict": "neither", "rationale": "Cardiovasc Res commentary praising the study as exciting and explaining basic neural network concepts."}
+{"id": "KE_0152", "verdict": "neither", "rationale": "Kidney Int commentary title praising the study as a step forward with empty candidate text."}
+{"id": "KE_0153", "verdict": "neither", "rationale": "Nat Rev Genet highlight title with empty candidate text provides insufficient evidence of a dispute or re-test."}
+{"id": "KE_0154", "verdict": "neither", "rationale": "Brief Science highlight praising improved phase-change nonvolatile memory materials."}
+{"id": "KE_0155", "verdict": "neither", "rationale": "Brief Science highlight summarizing Boltzmann generators without disputing or re-testing them."}
+{"id": "KE_0156", "verdict": "neither", "rationale": "Nature highlight title with empty candidate text echoes the study topic without disputing or re-testing it."}
+{"id": "KE_0157", "verdict": "neither", "rationale": "Author reply responding to Nock and Nielsen, which is excluded under the rubric."}
+{"id": "KE_0158", "verdict": "neither", "rationale": "Historical-lineage letter calling Luna et al. important while emphasizing earlier PAC-learning and boosting roots without disputing its headline claim."}
+{"id": "KE_0159", "verdict": "neither", "rationale": "Nature highlight title with empty candidate text provides insufficient evidence of a dispute or re-test."}
+{"id": "KE_0160", "verdict": "neither", "rationale": "Nature commentary title with empty candidate text provides insufficient evidence of a dispute or re-test."}
+{"id": "KE_0161", "verdict": "neither", "rationale": "PNAS commentary praising Nath et al. as a major step forward in lncRNA drug-response prediction."}
+{"id": "KE_0162", "verdict": "neither", "rationale": "Lab Anim (NY) highlight title with empty candidate text provides insufficient evidence of a dispute or re-test."}
+{"id": "KE_0163", "verdict": "neither", "rationale": "PNAS correction notice has empty candidate text, so there is insufficient information to tell if a headline claim changed."}
+{"id": "KE_0164", "verdict": "neither", "rationale": "Nat Commun author correction contains only a boilerplate amendment link notice with insufficient text to assess claim impact."}
+{"id": "KE_0165", "verdict": "neither", "rationale": "Commentary title with empty candidate text provides insufficient evidence of a dispute or re-test."}
+{"id": "KE_0166", "verdict": "neither", "rationale": "Current Biology dispatch summarizing the electric fish multi-layer learning study without disputing or re-testing it."}
+{"id": "KE_0167", "verdict": "neither", "rationale": "Nat Commun author correction contains only a boilerplate amendment link notice with insufficient text to assess claim impact."}
+{"id": "KE_0168", "verdict": "neither", "rationale": "Pathology commentary title with empty candidate text provides insufficient evidence of a dispute or re-test."}
+{"id": "KE_0169", "verdict": "neither", "rationale": "Expert perspective citing Lahouel et al. favorably while discussing research directions for young-onset cancer."}
+{"id": "KE_0170", "verdict": "neither", "rationale": "Nature highlight title with empty candidate text provides insufficient evidence of a dispute or re-test."}
+{"id": "KE_0171", "verdict": "neither", "rationale": "Nat Rev Clin Oncol highlight title with empty candidate text provides insufficient evidence of a dispute or re-test."}
+{"id": "KE_0172", "verdict": "neither", "rationale": "Nature addendum notice has empty candidate text, leaving insufficient information to determine if a headline claim changed."}
+{"id": "KE_0173", "verdict": "neither", "rationale": "Non-author Nature piece critiques missing methods details and algorithm code as reproducibility barriers without disputing the study's headline screening-performance claim."}
+{"id": "KE_0174", "verdict": "neither", "rationale": "Nat Methods highlight title with empty candidate text provides insufficient evidence of a dispute or re-test."}
+{"id": "KE_0175", "verdict": "neither", "rationale": "Nat Commun publisher correction contains only a boilerplate amendment link notice with insufficient text to assess claim impact."}
+{"id": "KE_0176", "verdict": "neither", "rationale": "Nature highlight title with empty candidate text provides insufficient evidence of a dispute or re-test."}
+{"id": "KE_0177", "verdict": "neither", "rationale": "Nat Rev Neurol highlight title with empty candidate text provides insufficient evidence of a dispute or re-test."}
+{"id": "KE_0178", "verdict": "neither", "rationale": "Lancet Neurol commentary title with empty candidate text provides insufficient evidence of a dispute or re-test."}
+{"id": "KE_0179", "verdict": "neither", "rationale": "Research highlight summarizing Gate et al.'s findings on adaptive immunity and HHV-4 in Alzheimer's disease."}
+{"id": "KE_0180", "verdict": "neither", "rationale": "Nature highlight title with empty candidate text provides insufficient evidence of a dispute or re-test."}
+{"id": "KE_0181", "verdict": "neither", "rationale": "Nature author correction notice has empty candidate text, so there is insufficient information to tell if a headline claim changed."}
+{"id": "KE_0182", "verdict": "neither", "rationale": "Nature highlight title praising the advance with empty candidate text."}
+{"id": "KE_0183", "verdict": "neither", "rationale": "Nat Methods highlight title with empty candidate text provides insufficient evidence of a dispute or re-test."}
+{"id": "KE_0184", "verdict": "neither", "rationale": "Current Biology dispatch favorably summarizing distributional reinforcement learning in dopamine neurons."}
+{"id": "KE_0185", "verdict": "neither", "rationale": "Trends Cogn Sci commentary favorably summarizing Dabney et al.'s distributional dopamine finding."}
+{"id": "KE_0186", "verdict": "neither", "rationale": "Author correction only adds PCAWG Consortium members and updates affiliations and author names without affecting any headline claim."}
+{"id": "KE_0187", "verdict": "neither", "rationale": "Nat Rev Gastroenterol Hepatol highlight title with empty candidate text provides insufficient evidence of a dispute or re-test."}
+{"id": "KE_0188", "verdict": "neither", "rationale": "Candidate entry has corrupted minimal metadata ('3893') and empty text, providing insufficient information."}
+{"id": "KE_0189", "verdict": "neither", "rationale": "Lab Anim (NY) highlight title with empty candidate text provides insufficient evidence of a dispute or re-test."}
+{"id": "KE_0190", "verdict": "neither", "rationale": "Brief highlight noting a method for micrometric 3D brain vasculature mapping without disputing or re-testing it."}
+{"id": "KE_0191", "verdict": "neither", "rationale": "Cell erratum entry has empty candidate text, so there is insufficient information to determine if a headline claim changed."}
+{"id": "KE_0192", "verdict": "neither", "rationale": "Biochemistry commentary title with empty candidate text provides insufficient evidence of a dispute or re-test."}
+{"id": "KE_0193", "verdict": "neither", "rationale": "Nat Commun author correction contains only a boilerplate amendment link notice with insufficient text to assess claim impact."}
+{"id": "KE_0194", "verdict": "neither", "rationale": "Brief Science highlight repeating the study's speech-and-melody acoustic asymmetry finding."}
+{"id": "KE_0195", "verdict": "neither", "rationale": "Nature highlight title with empty candidate text provides insufficient evidence of a dispute or re-test."}
+{"id": "KE_0196", "verdict": "neither", "rationale": "Author correction only replaces a compressed-archive-damaged Supplementary Software file and updates the Code Availability statement without altering headline claims."}
+{"id": "KE_0197", "verdict": "neither", "rationale": "Nat Commun author correction contains only a boilerplate amendment link notice with insufficient text to assess claim impact."}
+{"id": "KE_0198", "verdict": "neither", "rationale": "PNAS commentary discussing lessons for social science from the mass collaboration's finding without disputing it."}
+{"id": "KE_0199", "verdict": "neither", "rationale": "PNAS correction entry contains unrelated text about coronavirus inflammation, leaving no usable correction content."}
+{"id": "KE_0200", "verdict": "neither", "rationale": "Brief Science highlight repeating that machine learning classifies mouse facial expressions of emotion."}
+{"id": "KE_0201", "verdict": "neither", "rationale": "Nature commentary headline summarizes the cardiac video AI study with no text or dispute."}
+{"id": "KE_0202", "verdict": "neither", "rationale": "Nat Rev Cardiol highlight title describes the study with empty text and no dispute."}
+{"id": "KE_0203", "verdict": "neither", "rationale": "Short Cancer Discovery news note summarizes the Lung-CLiP method without disputing or replicating it."}
+{"id": "KE_0204", "verdict": "neither", "rationale": "Positive Nat Rev Clin Oncol highlight title with empty text and no critique."}
+{"id": "KE_0205", "verdict": "neither", "rationale": "Oncology Scan digest entry with empty text shows no dispute, correction, or replication."}
+{"id": "KE_0206", "verdict": "neither", "rationale": "Author Correction stub provides only a placeholder notice with no details of any headline-claim change."}
+{"id": "KE_0207", "verdict": "neither", "rationale": "Nature comment title with empty text addresses institutional equity without disputing the study's claim."}
+{"id": "KE_0208", "verdict": "neither", "rationale": "Nature comment title with empty text discusses prejudice generally without critiquing the study's claim."}
+{"id": "KE_0209", "verdict": "neither", "rationale": "Publisher Correction stub gives only a placeholder notice with no details indicating a claim change."}
+{"id": "KE_0210", "verdict": "neither", "rationale": "Empty Cell erratum record contains no text indicating a change to the headline claim."}
+{"id": "KE_0211", "verdict": "neither", "rationale": "Science perspective discusses groundwater arsenic solutions and testing data gaps rather than disputing the paper."}
+{"id": "KE_0212", "verdict": "neither", "rationale": "Commentary with empty text and an open-ended title provides no evidence of a peer-reviewed dispute."}
+{"id": "KE_0213", "verdict": "neither", "rationale": "Empty PNAS correction notice provides no text showing any change to the headline claim."}
+{"id": "KE_0214", "verdict": "neither", "rationale": "Author Correction stub contains only a generic amendment notice with no details of what changed."}
+{"id": "KE_0215", "verdict": "neither", "rationale": "Author Correction stub contains only a generic amendment notice with no details of what changed."}
+{"id": "KE_0216", "verdict": "neither", "rationale": "Supporting Information correction notice carries mismatched unrelated text and no evidence of a headline-claim change."}
+{"id": "KE_0217", "verdict": "neither", "rationale": "Addendum adds a missing citation to a prior study and clarifies similarities without altering the headline claim."}
+{"id": "KE_0218", "verdict": "neither", "rationale": "Malformed metadata stub with numeric title and empty text provides no outcome evidence."}
+{"id": "KE_0219", "verdict": "neither", "rationale": "Nature news piece title on Arctic wildfires has empty text and does not dispute the paper."}
+{"id": "KE_0220", "verdict": "neither", "rationale": "Publisher Correction stub contains only a generic amendment notice with no details of what changed."}
+{"id": "KE_0221", "verdict": "neither", "rationale": "Author Correction stub lists only a DOI link with no text showing any headline-claim change."}
+{"id": "KE_0222", "verdict": "neither", "rationale": "Positive Cancer Discovery news summary reports the study's EVP cancer-detection results without critique or replication."}
+{"id": "KE_0223", "verdict": "neither", "rationale": "Nat Rev Clin Oncol highlight title with empty text is a secondary comment, not an independent confirmation."}
+{"id": "KE_0224", "verdict": "neither", "rationale": "Positive research highlight summarizes Hoshino et al.'s proteomic EVP findings without dispute."}
+{"id": "KE_0225", "verdict": "neither", "rationale": "Author Correction stub contains only a generic amendment notice with no details of what changed."}
+{"id": "KE_0226", "verdict": "neither", "rationale": "Nature commentary headline summarizes ice-shelf vulnerability with empty text and no dispute."}
+{"id": "KE_0227", "verdict": "neither", "rationale": "PNAS correction record has mismatched unrelated text and no evidence of a headline-claim change."}
+{"id": "KE_0228", "verdict": "neither", "rationale": "Publisher Correction stub gives only a DOI link with no text describing what changed."}
+{"id": "KE_0229", "verdict": "neither", "rationale": "Neutral Nature comment title with empty text provides no evidence of a dispute of the headline claim."}
+{"id": "KE_0230", "verdict": "neither", "rationale": "Positive commentary describes the study as direct evidence that low-intensity tACS entrains neural activity."}
+{"id": "KE_0231", "verdict": "neither", "rationale": "Publisher Correction stub provides only a generic amendment notice with no details of what changed."}
+{"id": "KE_0232", "verdict": "neither", "rationale": "Positive PNAS commentary frames the work as progress toward deep-learning theory without dispute."}
+{"id": "KE_0233", "verdict": "correction", "rationale": "Author Correction rescopes the title to perceived trustworthiness in Western Europe and corrects inaccurate terminology describing algorithm output."}
+{"id": "KE_0234", "verdict": "neither", "rationale": "Empty Nature Publisher Correction record provides no text indicating a headline-claim change."}
+{"id": "KE_0235", "verdict": "neither", "rationale": "Positive research highlight summarizes the VirScan COVID-19 epitope study without dispute."}
+{"id": "KE_0236", "verdict": "neither", "rationale": "Bare DOI comment stub contains mismatched unrelated text and no evidence of critique or correction."}
+{"id": "KE_0237", "verdict": "neither", "rationale": "Author Correction fixes swapped MC and BS cell-type labels in Fig. 5e without stating any headline-claim change."}
+{"id": "KE_0238", "verdict": "neither", "rationale": "Author Correction stub lists only a DOI link with no details showing a headline-claim change."}
+{"id": "KE_0239", "verdict": "neither", "rationale": "Nature commentary headline describes satellite tree mapping positively with empty text and no dispute."}
+{"id": "KE_0240", "verdict": "neither", "rationale": "Positive PNAS commentary introduces the fossil pollen deep-learning classification study without dispute."}
+{"id": "KE_0241", "verdict": "neither", "rationale": "Author Correction merely updates the web app domain from biomedisa.org to biomedisa.info."}
+{"id": "KE_0242", "verdict": "neither", "rationale": "Nature commentary headline summarizes serum metabolome mapping with empty text and no dispute."}
+{"id": "KE_0243", "verdict": "neither", "rationale": "Positive Cell preview summarizes how the Tolman-Eichenbaum machine generalizes structural knowledge."}
+{"id": "KE_0244", "verdict": "neither", "rationale": "Nature commentary headline highlights RL balloon navigation with empty text and no dispute."}
+{"id": "KE_0245", "verdict": "neither", "rationale": "Nature commentary headline summarizes HiPR-FISH microbial mapping with empty text and no dispute."}
+{"id": "KE_0246", "verdict": "neither", "rationale": "Positive Trends Cogn Sci commentary summarizes Liu et al.'s visual short-term memory findings."}
+{"id": "KE_0247", "verdict": "neither", "rationale": "Empty Nature Publisher Correction record provides no text indicating a headline-claim change."}
+{"id": "KE_0248", "verdict": "neither", "rationale": "Descriptive Nature commentary headline with empty text shows no dispute of the study's claim."}
+{"id": "KE_0249", "verdict": "neither", "rationale": "Generic Neuroscientist comment entry with empty text provides no evidence of critique or confirmation."}
+{"id": "KE_0250", "verdict": "neither", "rationale": "Nature comment headline on Black AI scholars and labor rights has empty text and disputes no scientific claim."}
+{"id": "KE_0251", "verdict": "neither", "rationale": "Positive PNAS commentary title describes brain defense by PACAP while packet text is mismatched unrelated prose."}
+{"id": "KE_0252", "verdict": "neither", "rationale": "PNAS correction notice carries mismatched unrelated text and no evidence of a headline-claim change."}
+{"id": "KE_0253", "verdict": "neither", "rationale": "Positive Nature commentary headline highlights photonic AI acceleration with empty text."}
+{"id": "KE_0254", "verdict": "neither", "rationale": "Empty Nature Publisher Correction record contains no details of any headline-claim change."}
+{"id": "KE_0255", "verdict": "neither", "rationale": "Positive Nature commentary headline highlights photonic AI acceleration with empty text."}
+{"id": "KE_0256", "verdict": "neither", "rationale": "Descriptive Nature commentary headline summarizes the disordered silicon study with empty text."}
+{"id": "KE_0257", "verdict": "critique", "rationale": "Peer-reviewed PNAS comment by non-authors explicitly argues AIS-based profiling falls short as a proof of concept for identifying forced labor."}
+{"id": "KE_0258", "verdict": "neither", "rationale": "Original authors' PNAS reply responding to Swartz et al.'s critique is excluded from critique labels."}
+{"id": "KE_0259", "verdict": "neither", "rationale": "Positive Science perspective summarizes modeling viral escape using natural language concepts."}
+{"id": "KE_0260", "verdict": "neither", "rationale": "PNAS correction notice contains mismatched unrelated text and no evidence of a headline-claim change."}
+{"id": "KE_0261", "verdict": "neither", "rationale": "Author Correction stub provides only a DOI link with no text showing any headline-claim change."}
+{"id": "KE_0262", "verdict": "neither", "rationale": "Positive Nature commentary headline summarizes Bayesian reaction optimization with empty text."}
+{"id": "KE_0263", "verdict": "neither", "rationale": "Positive Nature commentary headline summarizes 3D X-ray luminescence imaging with empty text."}
+{"id": "KE_0264", "verdict": "neither", "rationale": "Author Correction only replaces a registered trademark name with Gerami_27 without changing the headline claim."}
+{"id": "KE_0265", "verdict": "neither", "rationale": "Publisher Correction stub lists only a DOI link with no details of any headline-claim change."}
+{"id": "KE_0266", "verdict": "neither", "rationale": "Descriptive PNAS commentary headline summarizes active-nematic ML while packet text is mismatched."}
+{"id": "KE_0267", "verdict": "neither", "rationale": "Empty PNAS correction notice provides no text showing any headline-claim change."}
+{"id": "KE_0268", "verdict": "neither", "rationale": "Empty Nature Author Correction record contains no details of any headline-claim change."}
+{"id": "KE_0269", "verdict": "neither", "rationale": "Author Correction stub gives only a DOI link with no text describing what changed."}
+{"id": "KE_0270", "verdict": "neither", "rationale": "Descriptive Nature commentary headline introduces Project Debater with empty text and no dispute."}
+{"id": "KE_0271", "verdict": "neither", "rationale": "Nature comment headline raises AI transparency considerations with empty text rather than disputing the technical claim."}
+{"id": "KE_0272", "verdict": "neither", "rationale": "Author Correction updates omitted authorship, affiliation, acknowledgements, funding, and author contributions only."}
+{"id": "KE_0273", "verdict": "neither", "rationale": "Author Correction fixes inadvertently swapped panels (a) and (b) in Fig. 2 with no change to headline claims."}
+{"id": "KE_0274", "verdict": "neither", "rationale": "Author Correction fixes typographic errors only."}
+{"id": "KE_0275", "verdict": "neither", "rationale": "Author Correction replaces a duplicated plot in Fig. 2d with no stated change to the headline claim."}
+{"id": "KE_0276", "verdict": "neither", "rationale": "Publisher Correction only redacts reviewer names in the Peer Review File."}
+{"id": "KE_0277", "verdict": "neither", "rationale": "Positive Commun Biol highlight summarizes BABEL's cross-modality single-cell translation."}
+{"id": "KE_0278", "verdict": "neither", "rationale": "PNAS correction record carries mismatched unrelated text and no evidence of a headline-claim change."}
+{"id": "KE_0279", "verdict": "neither", "rationale": "Positive PNAS commentary praises Kawakatsu et al.'s model of hierarchy emergence as an important advance."}
+{"id": "KE_0280", "verdict": "neither", "rationale": "Neutral-to-positive Neuron preview summarizes wave-like dopamine dynamics without disputing the finding."}
+{"id": "KE_0281", "verdict": "neither", "rationale": "Cell preview positively describes Belbin et al.'s approach as an interesting framework for population substructure."}
+{"id": "KE_0282", "verdict": "neither", "rationale": "Author Correction only updates the competing interests statement to disclose a filed patent."}
+{"id": "KE_0283", "verdict": "neither", "rationale": "Positive Nature commentary headline summarizes handwriting BCI decoding with empty text."}
+{"id": "KE_0284", "verdict": "neither", "rationale": "Author commentary elaborates on their team's BLA connectivity map without disputing or correcting it."}
+{"id": "KE_0285", "verdict": "neither", "rationale": "Journal club summary reviews three Parkinson's studies with no dispute or independent replication."}
+{"id": "KE_0286", "verdict": "neither", "rationale": "Author Correction only removes an incorrect current-member listing from the FANTOM consortium."}
+{"id": "KE_0287", "verdict": "neither", "rationale": "Author Correction fixes three misreferences from Fig. 5 to Fig. 4 without altering any claim."}
+{"id": "KE_0288", "verdict": "neither", "rationale": "Positive Nature commentary headline echoes the chip floorplanning claim with empty text."}
+{"id": "KE_0289", "verdict": "neither", "rationale": "Cautious Nature comment headline welcomes the AI chip approach and has empty text, giving no peer-reviewed dispute of the claim."}
+{"id": "KE_0290", "verdict": "neither", "rationale": "Empty Nature Author Correction record contains no packet text showing what changed."}
+{"id": "KE_0291", "verdict": "neither", "rationale": "Positive Science perspective highlights neural networks discovering features of human decision-making."}
+{"id": "KE_0292", "verdict": "neither", "rationale": "Positive Trends Cogn Sci commentary summarizes Peterson et al.'s findings on context in human choice."}
+{"id": "KE_0293", "verdict": "neither", "rationale": "Author Correction shows a truncated Methods equation with no packet evidence that results or headline claims changed."}
+{"id": "KE_0294", "verdict": "neither", "rationale": "Descriptive Nature commentary headline summarizes the gut-microbiome metabolomics pipeline with empty text."}
+{"id": "KE_0295", "verdict": "neither", "rationale": "Positive Nature commentary headline praises AlphaFold's protein-structure prediction with empty text."}
+{"id": "KE_0296", "verdict": "neither", "rationale": "Positive Fac Rev commentary praises AlphaFold and RoseTTAFold without reporting an independent empirical replication."}
+{"id": "KE_0297", "verdict": "neither", "rationale": "Positive Fac Rev commentary praises RoseTTAFold and AlphaFold without reporting an independent empirical replication."}
+{"id": "KE_0298", "verdict": "neither", "rationale": "Encouraging Int J Surg comment headline with empty text does not dispute the study's claim."}
+{"id": "KE_0299", "verdict": "neither", "rationale": "Empty Science Advances erratum record provides no text indicating a headline-claim change."}
+{"id": "KE_0300", "verdict": "neither", "rationale": "Positive Nature commentary headline praises human-proteome structure prediction with empty text."}
+{"id": "KE_0301", "verdict": "neither", "rationale": "News item reporting that the AlphaFold developers won the Breakthrough Prize, not a correction, critique, or replication."}
+{"id": "KE_0302", "verdict": "neither", "rationale": "Explanatory commentary on sensory integration and causal inference without disputing the study's headline claim."}
+{"id": "KE_0303", "verdict": "neither", "rationale": "Research highlight title with no text indicating any dispute, correction, or replication."}
+{"id": "KE_0304", "verdict": "neither", "rationale": "Positive research highlight title stating the cfDNA-based approach is feasible, with no text indicating dispute or replication."}
+{"id": "KE_0305", "verdict": "neither", "rationale": "Author reply defending the original Mathios et al. study against a comment, which is excluded from critique."}
+{"id": "KE_0306", "verdict": "critique", "rationale": "Peer-reviewed Matters Arising comment arguing the study's results do not support sensitivity sufficient for early-stage lung cancer pre-testing."}
+{"id": "KE_0307", "verdict": "neither", "rationale": "Follow-up modeling study introducing ARM-FSD features and comparing against unspecified reference fragmentomic features, without directly disputing or replicating the target study's headline claim."}
+{"id": "KE_0308", "verdict": "neither", "rationale": "Positive Science Perspective summarizing the potential of machine learning for RNA structure discovery."}
+{"id": "KE_0309", "verdict": "neither", "rationale": "Erratum notice with no text provided to establish any change, withdrawal, or rescoping of the headline claim."}
+{"id": "KE_0310", "verdict": "neither", "rationale": "Publisher Correction noting a code text error in the PDF Methods subsection without indicating any change to results or the headline claim."}
+{"id": "KE_0311", "verdict": "neither", "rationale": "Publisher Correction fixing misdirected figure hyperlinks in the Results section, a minor formatting error."}
+{"id": "KE_0312", "verdict": "neither", "rationale": "Research highlight title with no text indicating any dispute, correction, or replication."}
+{"id": "KE_0313", "verdict": "neither", "rationale": "PNAS commentary on the study (with mismatched scraped body text) showing no dispute or correction."}
+{"id": "KE_0314", "verdict": "neither", "rationale": "Nature News & Views title summarizing the algorithm with no text indicating dispute, correction, or replication."}
+{"id": "KE_0315", "verdict": "neither", "rationale": "Author Correction notice with no text provided to establish any change to the headline claim."}
+{"id": "KE_0316", "verdict": "neither", "rationale": "Commentary posing a general question about AI readiness in urology with no text disputing the study's headline claim."}
+{"id": "KE_0317", "verdict": "neither", "rationale": "Journal digest column entry with no text indicating dispute, correction, or replication."}
+{"id": "KE_0318", "verdict": "neither", "rationale": "Positive Cancer Cell commentary praising EcoTyper's ability to dissect bulk transcriptomes."}
+{"id": "KE_0319", "verdict": "neither", "rationale": "Positive Cell Preview summarizing EcoTyper's performance across tumor types."}
+{"id": "KE_0320", "verdict": "neither", "rationale": "PNAS commentary on the infant sensor network (with mismatched scraped text) showing no dispute or correction."}
+{"id": "KE_0321", "verdict": "neither", "rationale": "Publisher Correction notice with no text provided to establish any change to the headline claim."}
+{"id": "KE_0322", "verdict": "neither", "rationale": "Research highlight title summarizing the method with no text indicating dispute, correction, or replication."}
+{"id": "KE_0323", "verdict": "neither", "rationale": "Author Correction fixing a misspelled author first name (Wesley De Neve vs Wim De Neve)."}
+{"id": "KE_0324", "verdict": "neither", "rationale": "Erratum notice with no text provided to establish any change to the headline claim."}
+{"id": "KE_0325", "verdict": "neither", "rationale": "Positive Science Perspective highlighting the deep-learning snapshot of the yeast interactome."}
+{"id": "KE_0326", "verdict": "neither", "rationale": "Positive research highlight title with no text indicating dispute, correction, or replication."}
+{"id": "KE_0327", "verdict": "neither", "rationale": "Positive Molecular Cell Preview praising the multiplexed biosensor barcoding method."}
+{"id": "KE_0328", "verdict": "neither", "rationale": "Nature news article title highlighting the AI knot-theory result."}
+{"id": "KE_0329", "verdict": "neither", "rationale": "Nature News & Views title highlighting AI-assisted mathematical discovery."}
+{"id": "KE_0330", "verdict": "neither", "rationale": "Research highlight title summarizing deep network hallucination for protein design."}
+{"id": "KE_0331", "verdict": "neither", "rationale": "Nature news feature title about AI-designed proteins."}
+{"id": "KE_0332", "verdict": "neither", "rationale": "Author Correction adding an omitted consortium author name."}
+{"id": "KE_0333", "verdict": "neither", "rationale": "Positive Science Perspective describing DM21's treatment of fractional charge and spin."}
+{"id": "KE_0334", "verdict": "neither", "rationale": "Nature news article title about DeepMind's DFT functional."}
+{"id": "KE_0335", "verdict": "critique", "rationale": "Peer-reviewed Science Comment arguing DM21's claimed generalization to strongly correlated systems does not follow from the published results."}
+{"id": "KE_0336", "verdict": "neither", "rationale": "Author response defending DM21 against the Science Comment, excluded as an author reply."}
+{"id": "KE_0337", "verdict": "neither", "rationale": "Correction notice with no text provided to establish any change to the headline claim."}
+{"id": "KE_0338", "verdict": "neither", "rationale": "Journal summary column title with no text indicating dispute, correction, or replication."}
+{"id": "KE_0339", "verdict": "neither", "rationale": "PNAS commentary introducing the study's algorithmic framework for odor trail tracking without disputing its claims."}
+{"id": "KE_0340", "verdict": "neither", "rationale": "Positive Science Perspective summarizing the reconfigurable perovskite nickelate device."}
+{"id": "KE_0341", "verdict": "neither", "rationale": "Positive PNAS commentary stating the flavor-phenotyping limitations are elegantly addressed by the study."}
+{"id": "KE_0342", "verdict": "neither", "rationale": "News or News & Views title summarizing the Gran Turismo RL result."}
+{"id": "KE_0343", "verdict": "neither", "rationale": "Brief Trends in Biochemical Sciences summary describing SCUBA without disputing its claims."}
+{"id": "KE_0344", "verdict": "neither", "rationale": "Positive Science Perspective highlighting the machine learning approach to reduce infection recurrence."}
+{"id": "KE_0345", "verdict": "neither", "rationale": "Positive Trends in Microbiology summary of the study's AMR-minimizing algorithm."}
+{"id": "KE_0346", "verdict": "neither", "rationale": "Journal digest section entry with no text indicating dispute, correction, or replication."}
+{"id": "KE_0347", "verdict": "neither", "rationale": "Journal digest section entry with no text indicating dispute, correction, or replication."}
+{"id": "KE_0348", "verdict": "neither", "rationale": "Journal digest section entry with no text indicating dispute, correction, or replication."}
+{"id": "KE_0349", "verdict": "neither", "rationale": "Correction notice with mismatched body text and no evidence of any change to a headline scientific claim."}
+{"id": "KE_0350", "verdict": "neither", "rationale": "Nature news or News & Views title summarizing Ithaca's restoration of Greek inscriptions."}
+{"id": "KE_0351", "verdict": "neither", "rationale": "Nature News & Views title highlighting AI prediction of promoter sequences."}
+{"id": "KE_0352", "verdict": "neither", "rationale": "Positive Science Perspective highlighting citizen seismology for the 2021 Haiti earthquake."}
+{"id": "KE_0353", "verdict": "neither", "rationale": "Erratum notice with no text provided to establish any change to the headline claim."}
+{"id": "KE_0354", "verdict": "neither", "rationale": "AJR commentary header summarizing the paper with no text indicating dispute or correction."}
+{"id": "KE_0355", "verdict": "neither", "rationale": "Author Correction fixing a hyphenation typo in an author's name."}
+{"id": "KE_0356", "verdict": "neither", "rationale": "Author Correction fixing a misspelled author surname (Cresswell vs Creswell)."}
+{"id": "KE_0357", "verdict": "neither", "rationale": "Nature News & Views title highlighting the mutation-to-biophysics mapping method."}
+{"id": "KE_0358", "verdict": "neither", "rationale": "Nature News & Views title summarizing the moire infrared detector."}
+{"id": "KE_0359", "verdict": "neither", "rationale": "Nature News & Views title praising the engineered PET hydrolases."}
+{"id": "KE_0360", "verdict": "neither", "rationale": "Positive Science Perspective summarizing the cross-tissue single-cell immune atlas."}
+{"id": "KE_0361", "verdict": "neither", "rationale": "News report column discussing the cell-type atlas with no dispute."}
+{"id": "KE_0362", "verdict": "neither", "rationale": "Positive research highlight praising the three landmark cross-tissue cell atlases."}
+{"id": "KE_0363", "verdict": "neither", "rationale": "Publisher Correction adding omitted authors and co-corresponding author designations."}
+{"id": "KE_0364", "verdict": "neither", "rationale": "Research highlight summarizing the shared host immune response finding without disputing it."}
+{"id": "KE_0365", "verdict": "neither", "rationale": "Positive Science Perspective summarizing antigen encoding for T cell responses."}
+{"id": "KE_0366", "verdict": "neither", "rationale": "PNAS commentary title with no text indicating dispute, correction, or replication."}
+{"id": "KE_0367", "verdict": "neither", "rationale": "Positive Science Perspective highlighting the nanoparticle uptake screen."}
+{"id": "KE_0368", "verdict": "neither", "rationale": "PNAS commentary introducing the study's ice-nucleation deep learning work without disputing it."}
+{"id": "KE_0369", "verdict": "neither", "rationale": "Author Correction fixing a minor grammatical phrasing error in the first paragraph."}
+{"id": "KE_0370", "verdict": "neither", "rationale": "Research highlight title summarizing ProtGPT2 with no text indicating dispute or correction."}
+{"id": "KE_0371", "verdict": "neither", "rationale": "Neutral/positive Cell Preview summarizing the dosage sensitivity map."}
+{"id": "KE_0372", "verdict": "neither", "rationale": "Research highlight title with no text indicating dispute, correction, or replication."}
+{"id": "KE_0373", "verdict": "neither", "rationale": "Author reply to Firneisz (with mismatched scraped text), excluded as an author reply."}
+{"id": "KE_0374", "verdict": "neither", "rationale": "Comment title reports rebound DPP4 activity (with mismatched scraped body text), providing no verifiable text disputing the headline claim."}
+{"id": "KE_0375", "verdict": "neither", "rationale": "Nature News & Views title summarizing the nested enhancer network architecture."}
+{"id": "KE_0376", "verdict": "neither", "rationale": "Inverted link where the candidate is the original Bury et al. paper (doi:10.1073/pnas.2106140118), not a critique, correction, or confirmation of the listed comment."}
+{"id": "KE_0377", "verdict": "neither", "rationale": "Inverted link where the study is an author reply and the candidate is the preceding comment on Bury et al. (2021), not a critique of the reply."}
+{"id": "KE_0378", "verdict": "neither", "rationale": "Nature News & Views title supporting the intrinsic charm evidence."}
+{"id": "KE_0379", "verdict": "neither", "rationale": "Positive Science Perspective highlighting deep learning for food web reconstruction."}
+{"id": "KE_0380", "verdict": "neither", "rationale": "Positive Cell Preview praising the expanded 1000 Genomes Project phase 4 resource."}
+{"id": "KE_0381", "verdict": "neither", "rationale": "Author Correction fixing a missing digit in an SNSF grant number in Acknowledgments."}
+{"id": "KE_0382", "verdict": "neither", "rationale": "Positive Science Perspective highlighting machine learning for alloy discovery."}
+{"id": "KE_0383", "verdict": "neither", "rationale": "Positive Science Perspective from 2022 summarizing the imaging technique prior to retraction."}
+{"id": "KE_0384", "verdict": "correction", "rationale": "Editorial Expression of Concern in Science, which always counts as a correction."}
+{"id": "KE_0385", "verdict": "correction", "rationale": "Retraction notice in Science, which always counts as a correction."}
+{"id": "KE_0386", "verdict": "neither", "rationale": "Inverted link where the candidate is the original paper (doi:10.1126/sciadv.abg2652), not a critique, correction, or confirmation of the listed commentary."}
+{"id": "KE_0387", "verdict": "neither", "rationale": "PNAS commentary title (with mismatched scraped text) praising the model without disputing it."}
+{"id": "KE_0388", "verdict": "neither", "rationale": "Research highlight title with no text indicating dispute, correction, or replication."}
+{"id": "KE_0389", "verdict": "neither", "rationale": "Nature News & Views title summarizing the F-actin structural study."}
+{"id": "KE_0390", "verdict": "neither", "rationale": "Author Correction adding omitted page numbers to the reference list."}
+{"id": "KE_0391", "verdict": "neither", "rationale": "PNAS commentary title (with mismatched scraped text) with no evidence of dispute or correction."}
+{"id": "KE_0392", "verdict": "neither", "rationale": "Publisher Correction notice with no text provided to establish any change to the headline claim."}
+{"id": "KE_0393", "verdict": "neither", "rationale": "Nature News & Views title summarizing dopamine-gated head direction plasticity."}
+{"id": "KE_0394", "verdict": "neither", "rationale": "Author Correction adding license information for previously published code in Code availability."}
+{"id": "KE_0395", "verdict": "neither", "rationale": "Nature News & Views title summarizing axonal spheroids in Alzheimer's disease."}
+{"id": "KE_0396", "verdict": "neither", "rationale": "Author Correction fixing an author's name (Carmen Balaña Quintero to Carmen Balaña)."}
+{"id": "KE_0397", "verdict": "neither", "rationale": "Publisher Correction fixing shifted heatmap captions between Fig. 2b and Fig. 2c."}
+{"id": "KE_0398", "verdict": "neither", "rationale": "Research highlight title summarizing DISCO-MS with no text indicating dispute or correction."}
+{"id": "KE_0399", "verdict": "neither", "rationale": "Positive research highlight summarizing the mechanical cilia-sensing findings without disputing them."}
+{"id": "KE_0400", "verdict": "neither", "rationale": "Commentary title with no text indicating any dispute, correction, or replication."}
+{"id": "KE_0401", "verdict": "neither", "rationale": "Author correction text shows only an author and affiliation list with no evidence of changing the headline claim."}
+{"id": "KE_0402", "verdict": "neither", "rationale": "Positive Cell preview commentary highlighting the study rather than disputing or replicating it."}
+{"id": "KE_0403", "verdict": "neither", "rationale": "Nature News & Views commentary with empty text and no evidence of disputing the headline claim."}
+{"id": "KE_0404", "verdict": "neither", "rationale": "Nature Reviews Cardiology research highlight summarizing the device with no text indicating a dispute."}
+{"id": "KE_0405", "verdict": "neither", "rationale": "General Kidney International commentary introducing pathomics and the study without disputing its claims."}
+{"id": "KE_0406", "verdict": "critique", "rationale": "PNAS comment by non-authors explicitly qualifying the headline bias-mitigation suggestion by noting equal performance across all measures may be impossible and bias definitions are ethical and context-dependent."}
+{"id": "KE_0407", "verdict": "neither", "rationale": "Nature Immunology research highlight with empty text and no evidence of disputing the headline claim."}
+{"id": "KE_0408", "verdict": "neither", "rationale": "PNAS commentary title highlights the study and candidate text is unrelated/mismatched with no dispute."}
+{"id": "KE_0409", "verdict": "neither", "rationale": "Nature CommentIn with empty text addressing language equity around a ChatGPT commentary, with no text showing dispute of a headline claim."}
+{"id": "KE_0410", "verdict": "neither", "rationale": "Nature CommentIn with empty text addressing language equity around a ChatGPT commentary, with no text showing dispute of a headline claim."}
+{"id": "KE_0411", "verdict": "neither", "rationale": "Nature News & Views highlight with empty text summarizing CellOracle without any dispute."}
+{"id": "KE_0412", "verdict": "neither", "rationale": "Author correction only adds an omitted U.S. DOE funding acknowledgement."}
+{"id": "KE_0413", "verdict": "neither", "rationale": "Nature Chemistry News & Views highlight with empty text and no evidence of a dispute."}
+{"id": "KE_0414", "verdict": "neither", "rationale": "Positive Trends in Cognitive Sciences commentary summarizing the study's contribution."}
+{"id": "KE_0415", "verdict": "neither", "rationale": "Nature News & Views highlight with empty text summarizing the tree carbon estimates."}
+{"id": "KE_0416", "verdict": "neither", "rationale": "Nature News & Views highlight with empty text summarizing the reported cost reduction."}
+{"id": "KE_0417", "verdict": "neither", "rationale": "Nature news/highlight piece with empty text noting the fly brain connectome milestone."}
+{"id": "KE_0418", "verdict": "neither", "rationale": "Author correction replaces an inadvertently duplicated Fig. 2 without stating any change, withdrawal, or rescoping of the headline claim."}
+{"id": "KE_0419", "verdict": "neither", "rationale": "Nature News & Views highlight with empty text summarizing the autonomous vehicle testing study."}
+{"id": "KE_0420", "verdict": "neither", "rationale": "Nature Reviews Genetics highlight with empty text and no evidence of a dispute."}
+{"id": "KE_0421", "verdict": "neither", "rationale": "Positive Trends in Plant Science commentary describing the study as a breakthrough."}
+{"id": "KE_0422", "verdict": "neither", "rationale": "Positive Trends in Plant Science commentary highlighting future applications of the study."}
+{"id": "KE_0423", "verdict": "neither", "rationale": "Nature Reviews Genetics highlight with empty text and no evidence of a dispute."}
+{"id": "KE_0424", "verdict": "neither", "rationale": "Nature Reviews Cardiology highlight with empty text positively summarizing the trial result."}
+{"id": "KE_0425", "verdict": "neither", "rationale": "European Heart Journal commentary summarizing the trial design and results without disputing its claims."}
+{"id": "KE_0426", "verdict": "neither", "rationale": "Author correction only fixes a grant number in the Acknowledgements section."}
+{"id": "KE_0427", "verdict": "neither", "rationale": "Nature News & Views highlight with empty text and no evidence of a dispute."}
+{"id": "KE_0428", "verdict": "neither", "rationale": "PNAS correction notice contains unrelated/mismatched text and provides no evidence of changing the headline claim."}
+{"id": "KE_0429", "verdict": "neither", "rationale": "Publisher correction only fixes datapoint labels in Figure 3e and 3f without altering the headline claim."}
+{"id": "KE_0430", "verdict": "neither", "rationale": "Nature CommentIn with empty text provides no textual evidence of a peer-reviewed non-author dispute of the headline claim."}
+{"id": "KE_0431", "verdict": "neither", "rationale": "PNAS correction notice has empty text and gives no evidence of changing, withdrawing, or rescoping the headline claim."}
+{"id": "KE_0432", "verdict": "neither", "rationale": "Descriptive PNAS highlight briefly summarizing the study's cohort bias finding."}
+{"id": "KE_0433", "verdict": "neither", "rationale": "Author correction only adds omitted grant numbers in the Acknowledgements section."}
+{"id": "KE_0434", "verdict": "neither", "rationale": "Author correction only fixes a spelling error in an author's name."}
+{"id": "KE_0435", "verdict": "neither", "rationale": "Positive Trends in Cognitive Sciences commentary summarizing the study's contribution to the planning debate."}
+{"id": "KE_0436", "verdict": "neither", "rationale": "Nature Genetics News & Views highlight with empty text and no evidence of a dispute."}
+{"id": "KE_0437", "verdict": "critique", "rationale": "Non-author PNAS comment directly disputes the domestication-history claim by arguing that highly admixed genotypes prevent linking introgression strictly to early European migration."}
+{"id": "KE_0438", "verdict": "neither", "rationale": "PNAS correction notice contains unrelated/mismatched text and shows no change to the headline claim."}
+{"id": "KE_0439", "verdict": "neither", "rationale": "Positive Cell preview commentary highlighting the cryo-EM structures."}
+{"id": "KE_0440", "verdict": "neither", "rationale": "Author correction only fixes article numbers and duplicate entries in the References list."}
+{"id": "KE_0441", "verdict": "neither", "rationale": "Author correction only fixes a row numbering typo in Table 1."}
+{"id": "KE_0442", "verdict": "neither", "rationale": "PNAS correction notice has empty text and provides no evidence of changing the headline claim."}
+{"id": "KE_0443", "verdict": "neither", "rationale": "Author correction only fixes swapped N_lon and N_lat notation in the Methods text."}
+{"id": "KE_0444", "verdict": "neither", "rationale": "Separate PLoS One U-Net nowcasting study in the Eastern Amazon that neither disputes nor confirms NowcastNet's claims."}
+{"id": "KE_0445", "verdict": "neither", "rationale": "Author correction only removes a repeated sentence in the Introduction."}
+{"id": "KE_0446", "verdict": "neither", "rationale": "Author correction only adds an omitted software library credit in the Code Availability Statement."}
+{"id": "KE_0447", "verdict": "neither", "rationale": "Positive Current Biology dispatch summarizing the chloroplast protein atlas."}
+{"id": "KE_0448", "verdict": "neither", "rationale": "Publisher correction only reorders disordered reference numbers 1 to 14."}
+{"id": "KE_0449", "verdict": "neither", "rationale": "PNAS correction notice has empty text and provides no evidence of changing the headline claim."}
+{"id": "KE_0450", "verdict": "neither", "rationale": "PNAS correction notice has empty text and provides no evidence of changing the headline claim."}
+{"id": "KE_0451", "verdict": "neither", "rationale": "Nature publisher correction has empty text and provides no evidence of changing the headline claim."}
+{"id": "KE_0452", "verdict": "neither", "rationale": "Cell erratum notice has empty text and provides no evidence of changing the headline claim."}
+{"id": "KE_0453", "verdict": "neither", "rationale": "Record pairs a Reply with mismatched/unrelated candidate text about clinical decision-making, showing no dispute of the study."}
+{"id": "KE_0454", "verdict": "neither", "rationale": "Record pairs an author Reply with the earlier letter it responds to, which critiques the original Youyou et al. paper rather than the Reply itself."}
+{"id": "KE_0455", "verdict": "neither", "rationale": "Record pairs a critique paper with the original Youyou et al. paper abstract linked backwards, not a critique or confirmation of the study."}
+{"id": "KE_0456", "verdict": "neither", "rationale": "Author correction only adds an omitted prior-work reference in the Introduction."}
+{"id": "KE_0457", "verdict": "neither", "rationale": "Author correction only updates source acknowledgements for illustration images in Fig. 1c."}
+{"id": "KE_0458", "verdict": "neither", "rationale": "Year-in-review Hepatology Communications commentary highlighting impactful HCC studies without any dispute."}
+{"id": "KE_0459", "verdict": "neither", "rationale": "Author correction only swaps mislabelled blue and orange legend entries in Fig. 3A and 3B."}
+{"id": "KE_0460", "verdict": "neither", "rationale": "Nature Reviews Neuroscience highlight with empty text and no evidence of a dispute."}
+{"id": "KE_0461", "verdict": "neither", "rationale": "Nature author correction has empty text and provides no evidence of changing the headline claim."}
+{"id": "KE_0462", "verdict": "neither", "rationale": "Author correction only updates one author's institutional affiliation."}
+{"id": "KE_0463", "verdict": "neither", "rationale": "Author correction only removes a stray PDF typesetting string in equation 7."}
+{"id": "KE_0464", "verdict": "neither", "rationale": "PNAS commentary title highlights wing pattern convergence and candidate text is unrelated/mismatched with no dispute."}
+{"id": "KE_0465", "verdict": "neither", "rationale": "Nature News & Views highlight with empty text and no evidence of a dispute."}
+{"id": "KE_0466", "verdict": "neither", "rationale": "Positive Molecular Cell preview summarizing AlphaFold2 database clustering studies."}
+{"id": "KE_0467", "verdict": "neither", "rationale": "PNAS correction notice contains unrelated/mismatched text and gives no evidence of changing the headline claim."}
+{"id": "KE_0468", "verdict": "neither", "rationale": "Nature News & Views highlight with empty text highlighting the potential of low-field MRI."}
+{"id": "KE_0469", "verdict": "neither", "rationale": "Nature Reviews Immunology highlight with empty text and no evidence of a dispute."}
+{"id": "KE_0470", "verdict": "neither", "rationale": "Author correction only notes equally contributing joint senior authors."}
+{"id": "KE_0471", "verdict": "neither", "rationale": "Nature News & Views highlight with empty text summarizing the intraoperative tumour classifier."}
+{"id": "KE_0472", "verdict": "neither", "rationale": "Nature News & Views highlight with empty text summarizing EVEscape."}
+{"id": "KE_0473", "verdict": "neither", "rationale": "Author correction only corrects a misspelled author name."}
+{"id": "KE_0474", "verdict": "neither", "rationale": "PNAS commentary with empty text discussing implications, showing no dispute of the headline claim."}
+{"id": "KE_0475", "verdict": "neither", "rationale": "Nature Reviews Cardiology highlight with empty text and no evidence of a dispute."}
+{"id": "KE_0476", "verdict": "neither", "rationale": "Nature Reviews Drug Discovery highlight with empty text and no evidence of a dispute."}
+{"id": "KE_0477", "verdict": "neither", "rationale": "Publisher correction only updates the copyright holder statement."}
+{"id": "KE_0478", "verdict": "correction", "rationale": "Author correction updates the title and rescopes the headline material-novelty claims to new-to-platform rather than new-to-science following structure-identification concerns."}
+{"id": "KE_0479", "verdict": "neither", "rationale": "Nature Reviews Nephrology highlight with empty text and no evidence of a dispute."}
+{"id": "KE_0480", "verdict": "neither", "rationale": "PNAS commentary with empty text summarizing operando catalyst dynamics without indicating any dispute."}
+{"id": "KE_0481", "verdict": "neither", "rationale": "Nature Reviews Neurology highlight with empty text and no evidence of a dispute."}
+{"id": "KE_0482", "verdict": "neither", "rationale": "Author correction only replaces rounded counts in figure labels with exact numbers without changing the headline claim."}
+{"id": "KE_0483", "verdict": "neither", "rationale": "Author correction only adds an omitted reference and updates node labels in an example network diagram in Fig. 2c."}
+{"id": "KE_0484", "verdict": "neither", "rationale": "Unrelated Nature Reviews Endocrinology article about oxytocin and lipolysis linked spuriously."}
+{"id": "KE_0485", "verdict": "neither", "rationale": "Nature Reviews Drug Discovery highlight with empty text summarizing the antibiotic discovery."}
+{"id": "KE_0486", "verdict": "neither", "rationale": "Positive mSphere of Influence reflection praising the paper's impact."}

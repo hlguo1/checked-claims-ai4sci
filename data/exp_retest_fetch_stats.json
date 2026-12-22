@@ -1,0 +1,17 @@
+{
+  "population_clarified_in_scope": 1729,
+  "sample_size_studies": 200,
+  "sample_seed": 20261228,
+  "target_rubric_in_scope": 200,
+  "processed_studies": 200,
+  "stopped_early_429": false,
+  "studies_with_usable_sample": 197,
+  "studies_404_or_no_doi": 1,
+  "studies_failed": 0,
+  "total_raw_s2_citations_scanned": 15629,
+  "total_citing_papers_with_context": 5958,
+  "total_dispute_context_hits": 40,
+  "sampled_citing_papers": 1518,
+  "sampled_with_context": 734,
+  "sampled_with_abstract": 1448
+}

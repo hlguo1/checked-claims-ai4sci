@@ -1,0 +1,31 @@
+{"id":"ES2B_0181","verdict":"neither","rationale":"Non-peer-reviewed EarthArXiv preprint on LROC optical/DTM crater classification that does not clearly refer to the Chang'E target study."}
+{"id":"ES2B_0182","verdict":"neither","rationale":"Non-peer-reviewed Research Square preprint benchmarking EC predictors that does not name or test DeepECtransformer."}
+{"id":"ES2B_0183","verdict":"critique","rationale":"Peer-reviewed PLoS Computational Biology article extending PhageHostLearn that disputes its headline specificity claim, showing much ROC-AUC comes from host-range breadth, sharp drops on an external dataset, and no evidence of novel receptor-level prediction."}
+{"id":"ES2B_0184","verdict":"neither","rationale":"Author Correction text is empty, providing insufficient evidence of a substantive change to a headline claim."}
+{"id":"ES2B_0185","verdict":"neither","rationale":"Non-peer-reviewed bioRxiv preprint on L1000 perturbation models that does not explicitly name or isolate TranSiGen."}
+{"id":"ES2B_0186","verdict":"neither","rationale":"Author Correction text is empty, providing insufficient evidence of a substantive change to a headline claim."}
+{"id":"ES2B_0187","verdict":"neither","rationale":"Non-peer-reviewed Research Square preprint on Tahoe-100M drug-response prediction that does not clearly refer to PRnet."}
+{"id":"ES2B_0188","verdict":"neither","rationale":"General critical review of self-driving laboratories that does not clearly refer to or dispute the target study's specific headline claim."}
+{"id":"ES2B_0189","verdict":"neither","rationale":"Evaluates sGDML, SchNet, GAP/SOAP, and Behler-Parrinello NNs on azobenzene without referring to or testing ANI-1ccx."}
+{"id":"ES2B_0190","verdict":"neither","rationale":"CommentIn record has empty text and a title suggesting positive commentary rather than a dispute or re-test."}
+{"id":"ES2B_0191","verdict":"neither","rationale":"Non-peer-reviewed arXiv preprint auditing FAIRChem UMA without clearly referring to Allegro."}
+{"id":"ES2B_0192","verdict":"neither","rationale":"Letter comments on Wang et al.'s HybridSP model rather than the target co-folding physics study."}
+{"id":"ES2B_0193","verdict":"neither","rationale":"Letter text is empty, providing insufficient evidence that it clearly refers to or disputes the target study."}
+{"id":"ES2B_0194","verdict":"neither","rationale":"Non-peer-reviewed arXiv preprint introducing RetroCast that does not clearly refer to the target retrosynthesis study."}
+{"id":"ES2B_0195","verdict":"neither","rationale":"Reports failed syntheses from its own OSDA synthesis-energy workflow for STF/IFR zeolites without clearly referring to or re-testing the target study."}
+{"id":"ES2B_0196","verdict":"neither","rationale":"Bioinformatics abstract critiques learning-based RNA folding models broadly on inter-family generalization but does not mention or isolate MXfold2 in the provided text."}
+{"id":"ES2B_0197","verdict":"neither","rationale":"Non-peer-reviewed bioRxiv preprint using DeepDive as a tool in a neoselachian K/Pg debate rather than re-testing or critiquing DeepDive."}
+{"id":"ES2B_0198","verdict":"neither","rationale":"Publisher Correction text is empty, providing insufficient evidence of a substantive change to a headline claim."}
+{"id":"ES2B_0199","verdict":"neither","rationale":"CommentIn record has empty text and a title offering general encouragement for clinical deep learning unrelated to NGS depth prediction."}
+{"id":"ES2B_0200","verdict":"neither","rationale":"Non-peer-reviewed arXiv preprint auditing FAIRChem UMA without clearly referring to ANI-1ccx."}
+{"id":"ES2B_0201","verdict":"neither","rationale":"Author reply defending DIRAC against Boettcher's Comment, explicitly excluded from corrections and non-author critiques."}
+{"id":"ES2B_0202","verdict":"neither","rationale":"Non-peer-reviewed Zenodo preprint auditing cross-modal residualization decoding without clearly referring to the target encoding study."}
+{"id":"ES2B_0203","verdict":"neither","rationale":"Non-peer-reviewed bioRxiv preprint introducing TIDEST generally without explicitly referring to SpatialScope."}
+{"id":"ES2B_0204","verdict":"neither","rationale":"Revisiting grain and valence effects on Cu(111) foils generally without clearly referring to the target study's NN-potential active-site claim."}
+{"id":"ES2B_0205","verdict":"neither","rationale":"Tests DeePMD trained on MB-pol for water and does not clearly refer to or test the target study's 4G-HDNNP model."}
+{"id":"ES2B_0206","verdict":"neither","rationale":"Letter explicitly comments on van Gerwen et al. (2022) in MLST rather than the target ACE-GCN study."}
+{"id":"ES2B_0207","verdict":"neither","rationale":"Author reply defending the original cactus diversification study against van der Niet et al. (2026), excluded as an author reply."}
+{"id":"ES2B_0208","verdict":"neither","rationale":"Non-peer-reviewed Zenodo software deposit containing no findings text beyond describing code and data for a prospective replay."}
+{"id":"ES2B_0209","verdict":"neither","rationale":"Conference paper tests unspecified 8-22-year pre-trained brain age models on ABCD without clearly referring to the target study or its GWAS findings."}
+{"id":"ES2B_0210","verdict":"neither","rationale":"Candidate text is empty, providing insufficient evidence that it clearly refers to, disputes, or re-tests the target study."}
+{"id":"ES2B_0211","verdict":"neither","rationale":"Author reply responding to Rasmussen et al. on a Wardeh et al. study, explicitly excluded from corrections and non-author critiques."}

@@ -1,0 +1,17 @@
+{
+  "recovered_pubmed": 174,
+  "recovered_semanticscholar": 11,
+  "recovered_crossref": 0,
+  "total_recovered": 185,
+  "still_no_abstract": 296,
+  "auto_out_no_abstract_sample": 210,
+  "auto_out_no_abstract_completion": 85,
+  "to_code_sample": 1069,
+  "to_code_completion": 551,
+  "by_source": {
+    "openalex": 1434,
+    "none": 296,
+    "pubmed": 174,
+    "semanticscholar": 11
+  }
+}

@@ -1,0 +1,34 @@
+# Raw API caches (omitted for size; normalized datasets included)
+data/cache/
+
+# Python bytecode
+__pycache__/
+*.pyc
+*.pyo
+
+# Compiled PDF and LaTeX build intermediates
+paper/main.pdf
+*.aux
+*.bbl
+*.blg
+*.fdb_latexmk
+*.fls
+*.log
+*.out
+*.synctex.gz
+*.toc
+
+# Track arXiv deliverable files explicitly despite *.bbl rule
+!paper/figure1.pdf
+!paper/arxiv/figure1.pdf
+!paper/arxiv/main.bbl
+!paper/arxiv/checked_claims_ai4sci_arxiv.pdf
+
+# Secrets and local environment files
+.env
+.env.*
+*secret*
+
+# OS / temporary files
+.DS_Store
+*.tmp

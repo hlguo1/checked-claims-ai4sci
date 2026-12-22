@@ -1,0 +1,457 @@
+{"id": "IND_0001", "verdict": "critique", "rationale": "Peer-reviewed Science Comment directly disputing that the reported experiments and results support ghost cytometry's headline imaging and sorting claims."}
+{"id": "IND_0002", "verdict": "neither", "rationale": "Author response defending the original Ghost cytometry study against a Comment."}
+{"id": "IND_0003", "verdict": "critique", "rationale": "Peer-reviewed Science Comment directly disputing the study's headline claim by arguing its design fails to distinguish chemical features from random-valued features."}
+{"id": "IND_0004", "verdict": "critique", "rationale": "Peer-reviewed Science Comment directly disputing DM21's headline claim of generalizing accurately to strongly correlated chemical systems."}
+{"id": "IND_0005", "verdict": "neither", "rationale": "Author response defending the original C–N cross-coupling machine learning paper against a Comment."}
+{"id": "IND_0006", "verdict": "neither", "rationale": "Author response disagreeing with a Comment on DM21 and defending the original paper's main conclusions."}
+{"id": "IND_0007", "verdict": "neither", "rationale": "Erratum notice with empty text, providing no evidence that it changes, withdraws, or rescopes the headline claim."}
+{"id": "IND_0008", "verdict": "neither", "rationale": "Erratum notice with empty text, providing no evidence that it changes, withdraws, or rescopes the headline claim."}
+{"id": "IND_0009", "verdict": "correction", "rationale": "Substantive author correction disclosing stochastic, unpredictable model performance across trials due to suboptimal HPO selecting a lucky run, requiring targeted changes to model architecture and training procedure affecting the published headline ML claim."}
+{"id": "IND_0010", "verdict": "neither", "rationale": "Adds an omitted Methods note that 17 misidentified accessions (5%) were removed to leave 328 for population genetic analyses and notes an unspecified Fig. 4 error, without evidence that any headline claim was changed, withdrawn, or re-scoped."}
+{"id": "IND_0011", "verdict": "neither", "rationale": "Generic correction notice with empty candidate text, providing insufficient information to determine whether any headline claim was changed, withdrawn, or re-scoped."}
+{"id": "IND_0012", "verdict": "neither", "rationale": "Correction only adds a predoctoral training grant to the Acknowledgments, leaving all headline claims intact."}
+{"id": "IND_0013", "verdict": "neither", "rationale": "Correction fixes coordinate-frame reporting for a 6D strain tensor in Fig. 2A and its legend while stating no conclusions are altered, leaving headline claims intact."}
+{"id": "IND_0014", "verdict": "correction", "rationale": "Correction rectifies carbon-stock and land-mask errors, revising the abstract's headline global soil carbon debt from 133 Pg C to 116 Pg C."}
+{"id": "IND_0015", "verdict": "neither", "rationale": "Author reply to Blanco-Pastor with empty candidate text; authors' own replies do not count under the rubric."}
+{"id": "IND_0016", "verdict": "neither", "rationale": "Author reply to Dablander and Bury with empty candidate text; authors' own replies do not count under the rubric."}
+{"id": "IND_0017", "verdict": "neither", "rationale": "Author reply providing requested simulation coordinate files rather than disputing or correcting a headline claim."}
+{"id": "IND_0018", "verdict": "neither", "rationale": "Author reply letter discussing a Perspective and acknowledging another group's device, not a critique or correction of the study's headline claim."}
+{"id": "IND_0019", "verdict": "neither", "rationale": "Correction only updates the Code availability section with a GitHub repository link, leaving all headline claims intact."}
+{"id": "IND_0020", "verdict": "correction", "rationale": "Nature Author Correction explicitly rescoping the headline material-novelty claims following concerns about diffraction identification and novelty."}
+{"id": "IND_0021", "verdict": "neither", "rationale": "Minor correction updating a grating-pitch definition and a 'CNN small' label in Fig. 2d, leaving all headline claims intact."}
+{"id": "IND_0022", "verdict": "neither", "rationale": "Minor Author Correction replacing rounded numbers with exact counts in figure labels without altering the headline claim."}
+{"id": "IND_0023", "verdict": "neither", "rationale": "Notice states only that a data processing error affected Fig. 3e and Extended Data Table 2, providing insufficient text to show any headline claim was changed, withdrawn, or re-scoped."}
+{"id": "IND_0024", "verdict": "neither", "rationale": "Minor author correction fixing swapped 'Nlon' and 'Nlat' labels in the Methods section, leaving every headline claim intact."}
+{"id": "IND_0025", "verdict": "neither", "rationale": "Brief change-history note cites misidentification of compound 22 affecting Fig. 5, Extended Data Fig. 2, and the main text and defers to an unseen Amendment, providing insufficient text to confirm a headline claim changed."}
+{"id": "IND_0026", "verdict": "neither", "rationale": "Correction only adds a competing-interests disclosure regarding a patent application, leaving all headline claims intact."}
+{"id": "IND_0027", "verdict": "neither", "rationale": "Publisher correction updates an approximate formula inside a figure box, with no evidence that any headline claim was altered."}
+{"id": "IND_0028", "verdict": "neither", "rationale": "Nature Publisher Correction with empty text, providing no evidence of a change to the headline claim."}
+{"id": "IND_0029", "verdict": "neither", "rationale": "Publisher correction only changes a crossed double bond to a wavy bond for a mixed E/Z configuration in structure 19 of Fig. 5a, leaving all headline claims intact."}
+{"id": "IND_0030", "verdict": "neither", "rationale": "bioRxiv preprint noting potential overestimation from not retraining CLEAN in the authors' own benchmark rather than a peer-reviewed dispute of CLEAN's headline claim."}
+{"id": "IND_0031", "verdict": "neither", "rationale": "bioRxiv preprint making a generic statement about computational enzyme annotation errors citing another study."}
+{"id": "IND_0032", "verdict": "neither", "rationale": "Passing positive mention of PINNs maintaining sharp interfaces without disputing or testing HFM's headline claim."}
+{"id": "IND_0033", "verdict": "neither", "rationale": "bioRxiv preprint offering a generic caveat about possible AlphaFold2 artifacts in out-of-distribution inputs during its own evaluation."}
+{"id": "IND_0034", "verdict": "neither", "rationale": "bioRxiv preprint using AlphaFold2 structures and addressing spurious matches in its own catalytic-motif matching tool."}
+{"id": "IND_0035", "verdict": "neither", "rationale": "Review noting cryo-EM automated model-building tools refine occasional misfolded AlphaFold2 regions without disputing AlphaFold2's headline claim."}
+{"id": "IND_0036", "verdict": "neither", "rationale": "Passing engineering remark that existing smart-glove prototypes lack wireless communication or interface circuits."}
+{"id": "IND_0037", "verdict": "neither", "rationale": "Generic introductory caveat criticizing AI-driven corner-case generation broadly without specifically evaluating or disputing D2RL's headline claim."}
+{"id": "IND_0038", "verdict": "neither", "rationale": "General background statement about safety risks of decision-making agents in dynamic environments."}
+{"id": "IND_0039", "verdict": "neither", "rationale": "Generic passing caveat in a review stating intelligent-agent virtual testing shares benefits and shortcomings with scenario-based testing."}
+{"id": "IND_0040", "verdict": "neither", "rationale": "Background statement about object detectors struggling in severe weather, unrelated to disputing D2RL's headline claim."}
+{"id": "IND_0041", "verdict": "neither", "rationale": "bioRxiv preprint mentioning an unspecified inconsistency with three prior studies."}
+{"id": "IND_0042", "verdict": "neither", "rationale": "Routine methods note about retrieving TCGA EBV status from prior molecular results."}
+{"id": "IND_0043", "verdict": "neither", "rationale": "Passing note that the authors' own KIRC alternative-splicing model 1 showed an unexpected tumor-normal mRNAsi direction rather than disputing the original pan-cancer headline claim."}
+{"id": "IND_0044", "verdict": "neither", "rationale": "Passing comparison noting agreement with the prior study's mixed metastatic-versus-primary stemness pattern across tumor types."}
+{"id": "IND_0045", "verdict": "neither", "rationale": "Constructive citation attributing divergent RNAss and DNAss correlations to distinct stemness features across cancers."}
+{"id": "IND_0046", "verdict": "neither", "rationale": "Constructive citation attributing divergent RNAss and DNAss correlations to distinct stemness features across cancers."}
+{"id": "IND_0047", "verdict": "neither", "rationale": "Contexts describe artifacts in the authors' own MIP/IFC imaging system rather than disputing ghost cytometry, and the venue is unspecified."}
+{"id": "IND_0048", "verdict": "neither", "rationale": "bioRxiv preprint reporting no or weak positive-selection signals on reanalysis; preprints are excluded from critique."}
+{"id": "IND_0049", "verdict": "neither", "rationale": "Generic caveat noting deep-learning inverse-design methods are data-hungry without disputing the target study's headline claim."}
+{"id": "IND_0050", "verdict": "neither", "rationale": "Dataset-curation note explaining why older scanned atlas images were excluded due to printing artifacts, not disputing the classification claim."}
+{"id": "IND_0051", "verdict": "neither", "rationale": "Methods contrast noting the new study uses uncurated multi-organ plant photos rather than curated leaf images."}
+{"id": "IND_0052", "verdict": "neither", "rationale": "Generic methodological remark about expanding controlled experiments beyond prediction-based designs."}
+{"id": "IND_0053", "verdict": "neither", "rationale": "Study uses CryoSat-2 data as a benchmark to identify thickness biases in CMIP6 climate models, not in CryoSat-2."}
+{"id": "IND_0054", "verdict": "neither", "rationale": "Passing citation noting PIOMAS agrees reasonably well with observations including Landy et al. (2022) while evaluating GFDL-CM4X models."}
+{"id": "IND_0055", "verdict": "neither", "rationale": "Passing note that an input parameter value matches MERRA-2 reanalysis data used in Landy et al. (2022)."}
+{"id": "IND_0056", "verdict": "neither", "rationale": "Generic caveat about uncertainty in sea-ice thickness retrieval assumptions requiring snow-layer modeling."}
+{"id": "IND_0057", "verdict": "neither", "rationale": "Note about a linear thickness approximation used in the authors' own flux analysis rather than disputing the deep-learning CryoSat-2 product."}
+{"id": "IND_0058", "verdict": "neither", "rationale": "Routine data-source mention for sea-ice motion vectors without disputing or testing the target study."}
+{"id": "IND_0059", "verdict": "neither", "rationale": "Neutral descriptive summary of Zhou and Zhang (2023)'s training, test, and metric setup in a review."}
+{"id": "IND_0060", "verdict": "neither", "rationale": "Passing background citation mentioning prior subsurface reconstruction studies."}
+{"id": "IND_0061", "verdict": "neither", "rationale": "arXiv preprint neutrally citing Zhou and Zhang's own finding about fine-tuning on reanalysis data."}
+{"id": "IND_0062", "verdict": "neither", "rationale": "Generic background remark about distinguishing technical artifacts from functional unannotated transcripts."}
+{"id": "IND_0063", "verdict": "neither", "rationale": "Passing mention of computational pathogenicity-prediction tools designed to remove annotation artifacts."}
+{"id": "IND_0064", "verdict": "neither", "rationale": "Downstream use of SpliceAI to score synonymous mutations rather than an independent validation or critique of SpliceAI's headline claim."}
+{"id": "IND_0065", "verdict": "neither", "rationale": "Clinical application of SpliceAI identifying one missed Meckel syndrome case rather than testing or disputing SpliceAI's headline claim."}
+{"id": "IND_0066", "verdict": "neither", "rationale": "Clinical reanalysis applying SpliceAI to flag a candidate intronic variant rather than validating or disputing SpliceAI's headline claim."}
+{"id": "IND_0067", "verdict": "neither", "rationale": "Tentative passing remark saying nearby enhancer activity could be consistent with enhancer synergy while contradicting the ABC model, not replicating the target study."}
+{"id": "IND_0068", "verdict": "neither", "rationale": "bioRxiv preprint with a tentative passing remark about enhancer synergy contradicting the ABC model, not testing the target study."}
+{"id": "IND_0069", "verdict": "neither", "rationale": "Passing hedged background remark citing prior work on developmental plausibility rather than substantively disputing the target study's headline claim."}
+{"id": "IND_0070", "verdict": "neither", "rationale": "Review of unspecified venue giving a secondary summary that Pangu-Weather had lower wind RMSE than ECMWF yet underestimated boundary-layer jets in one region."}
+{"id": "IND_0071", "verdict": "neither", "rationale": "Passing background mention of Pangu-Weather matching operational NWP in a paper with unspecified venue."}
+{"id": "IND_0072", "verdict": "neither", "rationale": "Passing cross-domain background mention of ERA5-trained weather models in a paper with unspecified venue."}
+{"id": "IND_0073", "verdict": "neither", "rationale": "Passing related-work mention of data-driven weather models in a paper with unspecified venue."}
+{"id": "IND_0074", "verdict": "neither", "rationale": "Passing background citation of Pangu-Weather in an arXiv preprint."}
+{"id": "IND_0075", "verdict": "neither", "rationale": "Passing related-work citation of Pangu-Weather in an arXiv preprint."}
+{"id": "IND_0076", "verdict": "neither", "rationale": "Passing background characterization of first-wave deterministic MLWP models in an arXiv preprint."}
+{"id": "IND_0077", "verdict": "neither", "rationale": "Passing background mention of Pangu-Weather matching or exceeding NWP deterministic skill."}
+{"id": "IND_0078", "verdict": "neither", "rationale": "Passing background citation of weather foundation models in an unrelated probing study."}
+{"id": "IND_0079", "verdict": "neither", "rationale": "Passing background mention of Pangu-Weather in a study evaluating other AI weather models on flash floods."}
+{"id": "IND_0080", "verdict": "neither", "rationale": "Passing background citation of competitive medium-range ML weather models in an arXiv preprint."}
+{"id": "IND_0081", "verdict": "neither", "rationale": "Cites Bi et al. as background on scalable reanalysis-trained weather models without replicating or disputing its headline claim."}
+{"id": "IND_0082", "verdict": "neither", "rationale": "arXiv review preprint giving a brief positive background summary of Pangu-Weather without replication or dispute."}
+{"id": "IND_0083", "verdict": "neither", "rationale": "Refers to radio refractivity decay constants over West Africa, unrelated to the target study's global medium-range weather forecasting claim."}
+{"id": "IND_0084", "verdict": "neither", "rationale": "Unvenued paper defending AI weather models' chaoticity in general rather than disputing or replicating Pangu-Weather's headline claim."}
+{"id": "IND_0085", "verdict": "neither", "rationale": "Critical narrative review acknowledging large-scale skill and adding a generic caveat about precipitation-specific physical consistency rather than disputing the headline claim."}
+{"id": "IND_0086", "verdict": "neither", "rationale": "arXiv preprint citing Bi et al. in passing to note ERA5 enabled training AI weather models."}
+{"id": "IND_0087", "verdict": "neither", "rationale": "arXiv preprint mentioning prior butterfly-effect work on Pangu-Weather as background while analyzing different probabilistic models."}
+{"id": "IND_0088", "verdict": "neither", "rationale": "arXiv preprint introducing a learned forecast-realism metric without being a peer-reviewed dispute of the headline claim."}
+{"id": "IND_0089", "verdict": "neither", "rationale": "arXiv preprint raising a general caveat about gridded reanalysis data as motivation for sparse station weather modeling."}
+{"id": "IND_0090", "verdict": "neither", "rationale": "arXiv preprint noting dataloader throughput for Pangu in an energy/carbon checklist rather than disputing its forecast-accuracy claim."}
+{"id": "IND_0091", "verdict": "neither", "rationale": "Systematic review offering a passing positive mention of ML reanalysis weather models with no replication or dispute."}
+{"id": "IND_0092", "verdict": "neither", "rationale": "arXiv survey of LLM forecasting agents with no substantive evaluation, replication, or dispute of the target study."}
+{"id": "IND_0093", "verdict": "neither", "rationale": "arXiv preprint citing reanalysis-trained emulators positively as background for a monsoon representation-learning framework."}
+{"id": "IND_0094", "verdict": "neither", "rationale": "arXiv preprint citing Pangu positively as background for a tropical cyclone forecasting model."}
+{"id": "IND_0095", "verdict": "neither", "rationale": "arXiv preprint citing Pangu-Weather positively as background motivation for an ocean forecasting model."}
+{"id": "IND_0096", "verdict": "neither", "rationale": "Cites Bi et al. only for ERA5 training years and studies subseasonal blocking without reporting a dispute of medium-range forecasting claims."}
+{"id": "IND_0097", "verdict": "neither", "rationale": "Passing background mention listing Pangu-Weather among reanalysis-trained models before studying a synthetic Burgers system."}
+{"id": "IND_0098", "verdict": "neither", "rationale": "Passing positive background citation of ERA5-based weather models in a regional temperature forecasting paper."}
+{"id": "IND_0099", "verdict": "neither", "rationale": "arXiv preprint referencing reanalysis-trained weather models as background for marine biogeochemical seasonal forecasting."}
+{"id": "IND_0100", "verdict": "neither", "rationale": "arXiv preprint citing Pangu-Weather in passing as background for global station weather forecasting."}
+{"id": "IND_0101", "verdict": "neither", "rationale": "Passing positive background mention motivating sparse token routing for efficient ViT weather prediction."}
+{"id": "IND_0102", "verdict": "neither", "rationale": "Editorial call for submissions giving Pangu-Weather as a positive passing example."}
+{"id": "IND_0103", "verdict": "neither", "rationale": "arXiv preprint noting patch tokenization artifacts in passing rather than providing a peer-reviewed dispute of the headline claim."}
+{"id": "IND_0104", "verdict": "neither", "rationale": "Unvenued paper citing Pangu-Weather positively as background while evaluating GraphCast on the Indian Summer Monsoon."}
+{"id": "IND_0105", "verdict": "neither", "rationale": "Affirms Pangu-Weather outperforms IFS on tested variables and only notes prior work focuses on deterministic metrics to motivate an E3SMv3 emulator study."}
+{"id": "IND_0106", "verdict": "neither", "rationale": "arXiv preprint citing Pangu-Weather positively as background for a synthetic-data foundation model."}
+{"id": "IND_0107", "verdict": "neither", "rationale": "Uses the released Pangu-Weather model as a diagnostic tool for Western North Pacific anticyclone forcing rather than replicating or disputing its headline forecasting claim."}
+{"id": "IND_0108", "verdict": "neither", "rationale": "Unvenued paper giving a passing positive background citation of ERA5-trained AI weather models."}
+{"id": "IND_0109", "verdict": "neither", "rationale": "Unvenued quantum-memory paper citing data-driven weather forecasting only in passing to explain ERA5."}
+{"id": "IND_0110", "verdict": "neither", "rationale": "Generic architectural rationale citing windowed-attention boundary artifacts to justify a U-Net for methane forecasting, not disputing Pangu-Weather's headline claim."}
+{"id": "IND_0111", "verdict": "neither", "rationale": "Neutral descriptive background citation summarizing Pangu-Weather's 3D transformer architecture."}
+{"id": "IND_0112", "verdict": "neither", "rationale": "arXiv preprint mentioning general reliance on NWP reanalysis fields as motivation for observation-based forecasting."}
+{"id": "IND_0113", "verdict": "neither", "rationale": "arXiv preprint citing Pangu-Weather positively as background for scaling ocean emulators."}
+{"id": "IND_0114", "verdict": "neither", "rationale": "arXiv preprint making a passing background reference to scaling global AI weather models."}
+{"id": "IND_0115", "verdict": "neither", "rationale": "Compares derived heat-stress UTCI outputs across several models including Pangu-Weather without disputing or replicating its headline weather-forecasting claim."}
+{"id": "IND_0116", "verdict": "neither", "rationale": "arXiv preprint describing deep-learning weather prediction in passing to motivate mechanistic interpretability."}
+{"id": "IND_0117", "verdict": "neither", "rationale": "Passing background mention listing Pangu-Weather among drivers of progress in medium-range weather forecasting."}
+{"id": "IND_0118", "verdict": "neither", "rationale": "Passing citation noting ERA5 is used to train accurate weather forecasting models in a power-system study."}
+{"id": "IND_0119", "verdict": "neither", "rationale": "Unvenued paper citing reanalysis-trained models positively as background before introducing Cast3."}
+{"id": "IND_0120", "verdict": "critique", "rationale": "Peer-reviewed Science Advances study critiquing the ERA5-versus-HRES comparison protocol of cited AI weather models and showing HRES consistently outperforms AI forecasts on record-breaking extremes."}
+{"id": "IND_0121", "verdict": "neither", "rationale": "Unvenued paper mentioning Pangu-Weather as background on ERA5-trained emulators while analyzing SFNO training checkpoints."}
+{"id": "IND_0122", "verdict": "neither", "rationale": "arXiv preprint giving a passing positive background mention of reanalysis-trained data-driven forecasters."}
+{"id": "IND_0123", "verdict": "neither", "rationale": "arXiv preprint positioning FuXiWeather2 against reanalysis emulators as background motivation; not a peer-reviewed critique."}
+{"id": "IND_0124", "verdict": "neither", "rationale": "Passing positive background citation of Pangu-Weather in an event-based evaluation of Aurora."}
+{"id": "IND_0125", "verdict": "neither", "rationale": "Passing positive background mention of data-driven forecasters motivating a cloud microphysics prediction model."}
+{"id": "IND_0126", "verdict": "neither", "rationale": "Passing positive background citation of Bi et al. before testing a different hybrid ML-physics model under warming forcings."}
+{"id": "IND_0127", "verdict": "neither", "rationale": "Affirms global AI models give strong medium-range guidance and merely notes ERA5 limitations to motivate a regional very short-range model."}
+{"id": "IND_0128", "verdict": "neither", "rationale": "Broad review article summarizing DL global weather models positively with no replication or dispute."}
+{"id": "IND_0129", "verdict": "neither", "rationale": "Passing methodological analogy to weather-emulator forecast step sizes in a hybrid-Vlasov simulation paper."}
+{"id": "IND_0130", "verdict": "neither", "rationale": "Accepts global MLWP skill and uses a generic caveat on coarse >20 km reanalysis and MSE smoothing solely to motivate a regional model."}
+{"id": "IND_0131", "verdict": "neither", "rationale": "Perspective piece raising a generic caveat that producing ERA5 required substantial HPC compute rather than disputing the target study's headline claim."}
+{"id": "IND_0132", "verdict": "neither", "rationale": "Passing positive background mention noting breakthroughs by reanalysis-based weather models in medium-to-long-term forecasting."}
+{"id": "IND_0133", "verdict": "neither", "rationale": "arXiv preprint citing deep-learning weather models positively as background for subseasonal-to-seasonal forecasting."}
+{"id": "IND_0134", "verdict": "neither", "rationale": "Passing survey mention noting transformer-based models benefit medium-range weather forecasting."}
+{"id": "IND_0135", "verdict": "neither", "rationale": "Passing background citation listing Pangu-Weather among global foundation models while studying regional air quality forecasting."}
+{"id": "IND_0136", "verdict": "neither", "rationale": "arXiv preprint citing Pangu-Weather positively as background for an agentic cloudburst-response framework."}
+{"id": "IND_0137", "verdict": "neither", "rationale": "Cites Bi et al. only for a track-center initialization method, and the truncated excerpt reports no findings disputing or confirming its headline claim."}
+{"id": "IND_0138", "verdict": "neither", "rationale": "NeurIPS paper raising the generic motivation caveat that reanalysis-trained models inherit physics-model biases without testing or disputing Pangu-Weather's headline claim."}
+{"id": "IND_0139", "verdict": "neither", "rationale": "bioRxiv preprint with a truncated context referencing an unspecified experimental study [64] and crumpled-globule models, without peer-reviewed dispute or replication."}
+{"id": "IND_0140", "verdict": "neither", "rationale": "Review article listing acquisition-time size overestimation as one of several generic microscopy caveats rather than disputing the headline claim."}
+{"id": "IND_0141", "verdict": "neither", "rationale": "Non-peer-reviewed report with no venue alleging protocol flaws across 18 papers collectively rather than a peer-reviewed dispute of the target study."}
+{"id": "IND_0142", "verdict": "neither", "rationale": "Background citation noting structured background degrades localization quality, aligning with rather than disputing the target study."}
+{"id": "IND_0143", "verdict": "neither", "rationale": "Discusses the candidate paper's own model overestimating SOC in a green manure treatment rather than evaluating the target global land-use study."}
+{"id": "IND_0144", "verdict": "neither", "rationale": "Research Square preprint suggesting Sanderman et al. (2017) may overestimate results, which counts as neither because preprints are not peer-reviewed critiques."}
+{"id": "IND_0145", "verdict": "neither", "rationale": "bioRxiv preprint reusing one AML sample from van Galen et al. to demonstrate a software tool without replicating or disputing headline claims."}
+{"id": "IND_0146", "verdict": "neither", "rationale": "Cites van Galen et al. as established AML immune-evasion background and notes low CNST expression in monocytes rather than disputing the target study."}
+{"id": "IND_0147", "verdict": "neither", "rationale": "Passing background citation in a decadal-survey commentary with no evaluation, replication, or dispute of the target study."}
+{"id": "IND_0148", "verdict": "neither", "rationale": "Non-peer-reviewed letter to Nature's editor with no venue alleging flaws across 15 papers collectively rather than a peer-reviewed dispute of the target study."}
+{"id": "IND_0149", "verdict": "neither", "rationale": "Review article citing the target study in passing as an example of high-dimensional immune input processing."}
+{"id": "IND_0150", "verdict": "neither", "rationale": "Notes a spatial gradient of South Pacific contaminant concentrations contrasting with prior foodweb work without disputing Gagne et al.'s North Pacific trophic-decline claim."}
+{"id": "IND_0151", "verdict": "neither", "rationale": "Passing citation grouping the target study among works revisiting cell-type definitions rather than disputing its empirical findings."}
+{"id": "IND_0152", "verdict": "neither", "rationale": "Review article summarizing Ham et al.'s 17-month ENSO forecasting result without conducting a replication or raising a dispute."}
+{"id": "IND_0153", "verdict": "neither", "rationale": "Review article praising Ham et al. as a landmark work in AI ENSO prediction with no replication or dispute."}
+{"id": "IND_0154", "verdict": "neither", "rationale": "Passing background citation illustrating predictor-predictand deep-learning forecasting."}
+{"id": "IND_0155", "verdict": "neither", "rationale": "Dataset paper briefly summarizing Ham et al.'s transfer-learning CNN without reporting replication or dispute results in the excerpt."}
+{"id": "IND_0156", "verdict": "neither", "rationale": "arXiv preprint citing Ham et al. briefly as background on CNN transfer learning with simulation and reanalysis data."}
+{"id": "IND_0157", "verdict": "neither", "rationale": "Affirms Ham et al.'s 17-month ENSO forecast skill and notes uniform SST inputs miss teleconnections solely to motivate a new neural architecture."}
+{"id": "IND_0158", "verdict": "neither", "rationale": "Review article snippet describing an adjacent CNN front-detection paper rather than replicating or disputing Ham et al."}
+{"id": "IND_0159", "verdict": "neither", "rationale": "Passing background citation referencing interest in multi-year ENSO prediction."}
+{"id": "IND_0160", "verdict": "neither", "rationale": "Adopts the CMIP-to-reanalysis transfer-learning approach for typhoon track density prediction rather than replicating or disputing ENSO forecasting claims."}
+{"id": "IND_0161", "verdict": "neither", "rationale": "Background citation noting public meteorological reanalysis enables data-driven deep learning in climate research; does not test or dispute the ENSO forecast claim."}
+{"id": "IND_0162", "verdict": "neither", "rationale": "Background citation describing the target's CMIP-to-reanalysis pretraining strategy in a paper on extreme heatwave forecasting."}
+{"id": "IND_0163", "verdict": "neither", "rationale": "Background citation referencing the target's transfer-learning solution to limited training data while introducing a different echo-state network method."}
+{"id": "IND_0164", "verdict": "neither", "rationale": "Background citation summarizing the target's transfer-learning CNN approach in a study forecasting the June western Pacific subtropical high ridge line."}
+{"id": "IND_0165", "verdict": "neither", "rationale": "Background citation mentioning training ML models on climate model ensembles to overcome limited observational records for seasonal precipitation forecasting."}
+{"id": "IND_0166", "verdict": "neither", "rationale": "Background literature description noting the target used transfer learning on historical and reanalysis data from 1871 to 1973."}
+{"id": "IND_0167", "verdict": "neither", "rationale": "Passing background example describing how the target trained a CNN on model simulations and reanalysis data to address limited observations."}
+{"id": "IND_0168", "verdict": "neither", "rationale": "Background citation summarizing the transfer-learning paradigm from climate model outputs to observations and reanalysis."}
+{"id": "IND_0169", "verdict": "neither", "rationale": "Passing background citation mentioning CNNs as one recent statistical approach to ENSO/Pacific SST prediction."}
+{"id": "IND_0170", "verdict": "neither", "rationale": "Review article summarizing the target's transfer-learning CNN and heat map analyses without independent testing or dispute."}
+{"id": "IND_0171", "verdict": "neither", "rationale": "Passing related-work mention noting transfer learning worked for a similar DL method; does not replicate or dispute the ENSO forecast claim."}
+{"id": "IND_0172", "verdict": "neither", "rationale": "Background methodological citation mentioning the target's transfer-learning approach as an example for training weather-pattern neural networks."}
+{"id": "IND_0173", "verdict": "neither", "rationale": "Review article summarizing the target's reported 18-month ENSO prediction rather than providing independent confirmation or critique."}
+{"id": "IND_0174", "verdict": "neither", "rationale": "Brief background citation describing training neural networks on climate model data for reanalysis predictions."}
+{"id": "IND_0175", "verdict": "neither", "rationale": "Systematic review summarizing the target's reported comparison with dynamical forecast systems without independent empirical evaluation."}
+{"id": "IND_0176", "verdict": "neither", "rationale": "Perspective piece restating the target's reported 1.5-year ENSO forecast skill over SINTEX-F rather than independently confirming or disputing it."}
+{"id": "IND_0177", "verdict": "neither", "rationale": "Discusses an unrelated gut-microbiota study (Li et al., 2019) on MCI and AD rather than the PACAP antimicrobial neuropeptide claim."}
+{"id": "IND_0178", "verdict": "neither", "rationale": "Notes a materials choice (gold vs copper interconnects) for its own cortical implant rather than disputing the wireless cardiac stimulation headline claim."}
+{"id": "IND_0179", "verdict": "neither", "rationale": "Review noting an open question about opposite-neuron trial-to-trial covariation when visual and self-motion cues conflict; does not dispute the target study."}
+{"id": "IND_0180", "verdict": "neither", "rationale": "Uses the target's upscaled WUEeco dataset as input; the overestimation critique targets CMIP6 CO2 fertilization rather than the target study's claim."}
+{"id": "IND_0181", "verdict": "neither", "rationale": "Peer-reviewed study stating three grouped citations overestimate plant transpiration trends and ET contribution by 8%-32%, without directly disputing global WUEeco saturation since 2001 or identifying which cited paper is the target."}
+{"id": "IND_0182", "verdict": "neither", "rationale": "Methods primer summarizing the original study's own figure showing artifact-free NIR-IIa enhancement rather than independently confirming or disputing it."}
+{"id": "IND_0183", "verdict": "neither", "rationale": "Offers a general precaution about checking for freezing artifacts when extending cryo-EM to new battery electrolytes without disputing the target's SRO finding."}
+{"id": "IND_0184", "verdict": "neither", "rationale": "Review remarking generally that DL contact prediction often overestimated nearby-residue interactions, not disputing the target's distance-prediction structure headline claim."}
+{"id": "IND_0185", "verdict": "neither", "rationale": "Background review describing AlphaFold-Multimer for TCR-pMHC specificity rather than confirming or disputing the target paper's headline claim."}
+{"id": "IND_0186", "verdict": "neither", "rationale": "Cites Deringer et al. (2021) as evidence that an older Stillinger-Weber (1985) potential fails to predict the transition, rather than critiquing the target study."}
+{"id": "IND_0187", "verdict": "neither", "rationale": "Mentions a sequence- and microhomology-dependent Cas9 repair feature in a cancer-genome review without disputing inDelphi's predictability claim."}
+{"id": "IND_0188", "verdict": "neither", "rationale": "Non-peer-reviewed document (empty venue) making a boilerplate mass allegation against 25 Nature papers with no specific claim-level critique."}
+{"id": "IND_0189", "verdict": "neither", "rationale": "Review noting that assuming meter-scale flaws as in Lai et al. (2020) yields low cohesive strength enabling shear failure, without disputing hydrofracture vulnerability."}
+{"id": "IND_0190", "verdict": "neither", "rationale": "States it revisits water-filled basal cracks previously studied by Lai et al. (2020) but reports no confirmatory or disputing outcome in the provided text."}
+{"id": "IND_0191", "verdict": "neither", "rationale": "Unrelated background sentences discussing ERA5 reanalysis data over Antarctica with no evaluation of the target's hydrofracture claim."}
+{"id": "IND_0192", "verdict": "neither", "rationale": "General philosophical comment about quantum kernels beyond EQKs that does not dispute the target's classical ML quantum-phase claims."}
+{"id": "IND_0193", "verdict": "neither", "rationale": "Explicitly states its theoretical result does not contradict the target study and does not replicate or confirm the target's claim."}
+{"id": "IND_0194", "verdict": "neither", "rationale": "Non-peer-reviewed document (empty venue) issuing a boilerplate mass allegation against multiple Science papers with no specific headline-claim critique."}
+{"id": "IND_0195", "verdict": "neither", "rationale": "New tropical-cyclone nowcasting model paper comparing baselines (HRRR and NowcastNet) on North Atlantic TCs, not a dedicated dispute of NowcastNet's headline claim."}
+{"id": "IND_0196", "verdict": "neither", "rationale": "Passing background praise for deep-learning medium-range weather models trained on large reanalysis datasets."}
+{"id": "IND_0197", "verdict": "neither", "rationale": "Describes a design feature of the candidate's own rainfall model without evaluating or disputing NowcastNet."}
+{"id": "IND_0198", "verdict": "neither", "rationale": "New diffusion-model paper describing qualitative event-level weaknesses across all baselines (NowcastNet, DGMR, pySTEPS) rather than disputing NowcastNet's original headline claim."}
+{"id": "IND_0199", "verdict": "neither", "rationale": "Generic background statement noting AI meteorological models rely on ERA5 reanalysis inputs."}
+{"id": "IND_0200", "verdict": "neither", "rationale": "New diffusion-model paper calling NowcastNet a SOTA model while briefly noting a tendency toward spurious precipitation in a baseline comparison."}
+{"id": "IND_0201", "verdict": "neither", "rationale": "Notes that input-driven chaotic dynamics are under-explored compared with synchronization, without disputing neuromorphic computing with spintronic oscillators."}
+{"id": "IND_0202", "verdict": "neither", "rationale": "Fragmentary remark about torque in a single ferromagnet being inconsistent with its observation; does not dispute the target's neuromorphic computing headline claim."}
+{"id": "IND_0203", "verdict": "neither", "rationale": "bioRxiv preprint making a generic caveat that mammal taxonomy changes and online databases contain naming errors, not disputing the hidden-species prediction claim."}
+{"id": "IND_0204", "verdict": "neither", "rationale": "Truncated table-like fragment listing GraphPlace alongside other RL/DL baselines with no substantive critique or confirmation of the headline claim."}
+{"id": "IND_0205", "verdict": "neither", "rationale": "Substantively disputes the paper's headline RL chip-placement claims, but the packet lists its venue as arXiv.org rather than a peer-reviewed publication."}
+{"id": "IND_0206", "verdict": "neither", "rationale": "Non-peer-reviewed letter (empty venue) making a boilerplate mass allegation against 15 Nature papers with no specific claim-level critique."}
+{"id": "IND_0207", "verdict": "neither", "rationale": "Reports a nanostructured Cu-Al catalyst yielding CO and HCOOH with one brief note of inconsistency against Zhong et al. (2020), without specifying the discrepancy or disputing its active-ML ethylene discovery claim."}
+{"id": "IND_0208", "verdict": "neither", "rationale": "Completely unrelated legal-theology paper on digital legal personhood with no engagement with the halicin antibiotic discovery claim."}
+{"id": "IND_0209", "verdict": "neither", "rationale": "Secondary review on dual Ni/photoredox C-C coupling that neutrally recounts an earlier dispute by Keiser and Chuang and the authors' response rather than itself critiquing the target study."}
+{"id": "IND_0210", "verdict": "neither", "rationale": "Motivates uncertainty quantification by noting reanalysis differs from observations and may bias GraphCast, citing another paper without empirically disputing the headline claim."}
+{"id": "IND_0211", "verdict": "neither", "rationale": "Passing background mention that atmospheric reanalysis systems are used to construct ML weather forecasting systems."}
+{"id": "IND_0212", "verdict": "neither", "rationale": "Background citation stating ML weather models outperform numerical models; does not independently test or replicate GraphCast."}
+{"id": "IND_0213", "verdict": "neither", "rationale": "Survey background statement noting GraphCast and similar models are driven by atmospheric reanalysis data."}
+{"id": "IND_0214", "verdict": "neither", "rationale": "Background citation noting prior ML studies report better forecast accuracy than operational NWP models without independent replication."}
+{"id": "IND_0215", "verdict": "neither", "rationale": "Background analogy citing GraphCast as an example of ML weather models trained on ERA5 reanalysis."}
+{"id": "IND_0216", "verdict": "neither", "rationale": "Background citation on reanalysis datasets; uses pretrained GraphCast as a backbone for data assimilation rather than testing or disputing its forecast claim."}
+{"id": "IND_0217", "verdict": "neither", "rationale": "Background citation noting ERA5 reanalysis boosted neural-network weather prediction models."}
+{"id": "IND_0218", "verdict": "neither", "rationale": "Acknowledges GraphCast reshaped synoptic-scale forecasting while noting distinct challenges for regional deployment, not disputing global medium-range forecast skill."}
+{"id": "IND_0219", "verdict": "neither", "rationale": "Background statement mentioning a network originally trained on ECMWF ERA5 reanalysis data."}
+{"id": "IND_0220", "verdict": "neither", "rationale": "arXiv background citation noting GraphCast and peers show strong medium-range predictive capabilities without independent evaluation."}
+{"id": "IND_0221", "verdict": "neither", "rationale": "Background related-work sentence summarizing GraphCast as a graph neural network trained on reanalysis data."}
+{"id": "IND_0222", "verdict": "neither", "rationale": "Background citation mentioning neural networks are trained on reanalysis datasets integrating observations."}
+{"id": "IND_0223", "verdict": "neither", "rationale": "Book chapter summarizing GraphCast's reported advantage over dynamical forecast systems up to 10 days without independent replication."}
+{"id": "IND_0224", "verdict": "neither", "rationale": "Background statement describing an ECMWF reanalysis dataset rather than evaluating GraphCast."}
+{"id": "IND_0225", "verdict": "neither", "rationale": "Background citation noting ERA5 reanalysis is widely used to train and initialize deep-learning weather forecasting models."}
+{"id": "IND_0226", "verdict": "neither", "rationale": "Background related-work summary grouping GraphCast with other reanalysis-trained models matching or surpassing operational NWP."}
+{"id": "IND_0227", "verdict": "neither", "rationale": "Background note contrasting the candidate's limited WRF simulation dataset with large reanalysis datasets used by models like GraphCast."}
+{"id": "IND_0228", "verdict": "neither", "rationale": "Background sentence summarizing GraphCast's graph-learning approach and reported accuracy and efficiency."}
+{"id": "IND_0229", "verdict": "neither", "rationale": "arXiv preprint describing YOLO vial-detection error types in its own safety vision task, unrelated to the target study's reaction-discovery claim."}
+{"id": "IND_0230", "verdict": "neither", "rationale": "Generic background line stating ML algorithms have high computation and memory costs challenging current hardware, not disputing TrueNorth CNN results."}
+{"id": "IND_0231", "verdict": "neither", "rationale": "Generic background line stating ML algorithms challenge current hardware platforms to motivate silicon photonics, not disputing TrueNorth CNN results."}
+{"id": "IND_0232", "verdict": "neither", "rationale": "Generic background line stating ML algorithms challenge current hardware platforms to motivate photonic training, not disputing TrueNorth CNN results."}
+{"id": "IND_0233", "verdict": "neither", "rationale": "Background mention suggesting the candidate's EEG artifact-removal CNN could be deployed on IBM TrueNorth."}
+{"id": "IND_0234", "verdict": "critique", "rationale": "Peer-reviewed Science Advances study stating the cited BLYP-vdW model incorrectly predicts the relative order of water's density maximum and melting point, contradicting experiment and challenging the core thermodynamic-anomaly claim."}
+{"id": "IND_0235", "verdict": "neither", "rationale": "Notes that three grouped NNP-RPBE papers overestimate classical-MD diffusion coefficients (a transport property) rather than disputing the target's claim on vdW forces and water's thermodynamic anomalies."}
+{"id": "IND_0236", "verdict": "neither", "rationale": "Describes avoiding overestimation of organism size in the candidate's own aquatic nanoparticle bioconcentration model, not disputing the target's TBRFA framework."}
+{"id": "IND_0237", "verdict": "neither", "rationale": "Parenthetical remark noting a contradicting secondary structure map only for the ORF7b region, not disputing the target's genome-wide structural landscape or drug-repurposing headline claim."}
+{"id": "IND_0238", "verdict": "neither", "rationale": "Background mention listing modeling subgrid-scale organization as one avenue that could be explored for ocean parameterizations."}
+{"id": "IND_0239", "verdict": "neither", "rationale": "Unrelated statement that an Arctic greening result is not an artifact of CESM2/LENS2; does not engage with the tropical tropospheric warming claim."}
+{"id": "IND_0240", "verdict": "neither", "rationale": "Non-peer-reviewed document (empty venue) making a boilerplate mass allegation against 25 Nature papers with no specific claim-level critique."}
+{"id": "IND_0241", "verdict": "critique", "rationale": "Alleges that cited AI papers in Science suffer from data deletion via protocol flaws, rendering their reported results grossly misleading."}
+{"id": "IND_0242", "verdict": "neither", "rationale": "Merely lists the study in a broad review table of ML applications without evaluating, confirming, or critiquing its claims."}
+{"id": "IND_0243", "verdict": "neither", "rationale": "Mentions borrowing an integral layer technique and cites automated methods generically without directly confirming or critiquing the study's claims."}
+{"id": "IND_0244", "verdict": "neither", "rationale": "Cites the study only as background literature on denticle morphology and diet rather than confirming, critiquing, or correcting it."}
+{"id": "IND_0245", "verdict": "neither", "rationale": "Merely catalogs the study in a review table of ML algorithms and applications without confirming, critiquing, or correcting its findings."}
+{"id": "IND_0246", "verdict": "neither", "rationale": "Cites the study only as generic background literature on deep learning methods proposed to mitigate MRI artifacts."}
+{"id": "IND_0247", "verdict": "neither", "rationale": "Summarizes deep learning reconstruction for nuclear medicine artifacts in general without directly testing, confirming, or critiquing the target study."}
+{"id": "IND_0248", "verdict": "neither", "rationale": "Describes the study neutrally as an early end-to-end data-driven reconstruction approach without evaluating its claims."}
+{"id": "IND_0249", "verdict": "critique", "rationale": "Critiques cited DNN reconstruction methods for generating false image features at low sampling density and requiring unavailable modality- and device-dependent datasets."}
+{"id": "IND_0250", "verdict": "neither", "rationale": "Provides only a generic background citation summarizing benefits of DNN-based MRI reconstruction without testing or critiquing the study."}
+{"id": "IND_0251", "verdict": "neither", "rationale": "Summarizes AUTOMAP's previously reported noise- and artifact-suppression ability as background literature without independently testing or critiquing it."}
+{"id": "IND_0252", "verdict": "neither", "rationale": "Gives only a passing background citation about U-Net artifact removal without evaluating, confirming, or critiquing the target study."}
+{"id": "IND_0253", "verdict": "neither", "rationale": "Gives a broad review statement summarizing prior DL MRI reconstruction methods without independently confirming or critiquing the study."}
+{"id": "IND_0254", "verdict": "critique", "rationale": "Critiques the cited fully learned and post-processing reconstruction methods as data-intensive and prone to poor generalization on limited data."}
+{"id": "IND_0255", "verdict": "neither", "rationale": "Briefly describes a prior U-Net photoacoustic imaging study as background without independently confirming, critiquing, or correcting the target study."}
+{"id": "IND_0256", "verdict": "neither", "rationale": "Cites AUTOMAP's reported artifact-suppression capability descriptively in a review without testing, confirming, or critiquing it."}
+{"id": "IND_0257", "verdict": "neither", "rationale": "Merely summarizes the original study's reported findings in an overview article without independently replicating or critiquing them."}
+{"id": "IND_0258", "verdict": "neither", "rationale": "Groups the study among 15 deep-learning methods proposed for artifact suppression without directing a specific evaluation or critique at its claims."}
+{"id": "IND_0259", "verdict": "neither", "rationale": "Neutrally describes a follow-up architecture that replaced AUTOMAP's dense structure without confirming, critiquing, or correcting AUTOMAP's claims."}
+{"id": "IND_0260", "verdict": "neither", "rationale": "Cites the study only as generic background literature on deep learning's potential for MRI undersampling artifact removal."}
+{"id": "IND_0261", "verdict": "neither", "rationale": "Lists the study generically as an example of deep learning applications in neuroimaging without confirming or critiquing its claims."}
+{"id": "IND_0262", "verdict": "neither", "rationale": "Classifies the study neutrally within a taxonomy of deep learning reconstruction stages without evaluating its claims."}
+{"id": "IND_0263", "verdict": "neither", "rationale": "Provides a generic introductory citation noting that deep-learning reconstruction methods show promise without testing or critiquing the study."}
+{"id": "IND_0264", "verdict": "neither", "rationale": "Summarizes prior deep-learning reconstruction claims in a review article without independently confirming, critiquing, or correcting the study."}
+{"id": "IND_0265", "verdict": "neither", "rationale": "Neutrally describes AUTOMAP's purpose in background text without testing, confirming, or critiquing its claims."}
+{"id": "IND_0266", "verdict": "critique", "rationale": "Explicitly calls the natural-image training strategy fundamentally flawed for lacking human anatomy, disease, and radioactivity information, noting SPECT was not investigated."}
+{"id": "IND_0267", "verdict": "neither", "rationale": "Lists the study neutrally as an example of prior reconstruction work without evaluating, confirming, or critiquing its claims."}
+{"id": "IND_0268", "verdict": "critique", "rationale": "Highlights three documented instability vulnerabilities of deep reconstruction networks—perturbation artifacts, missed small features, and worsening performance with more data—and proposes a framework to address them."}
+{"id": "IND_0269", "verdict": "neither", "rationale": "Describes Zhu et al.'s architecture and its potential for noise and artifact removal descriptively without independently confirming or critiquing it."}
+{"id": "IND_0270", "verdict": "neither", "rationale": "Summarizes AUTOMAP descriptively in background text without testing, confirming, or critiquing its claims."}
+{"id": "IND_0271", "verdict": "critique", "rationale": "Reports that AUTOMAP exhibits severe instabilities under tiny input perturbations leading to considerable reconstruction artifacts, citing Antun et al. (2020)."}
+{"id": "IND_0272", "verdict": "critique", "rationale": "Notes that while AUTOMAP-based generator methods address broader motion artifacts, they largely fail to solve banding artifacts along the phase-encoding direction."}
+{"id": "IND_0273", "verdict": "neither", "rationale": "Describes AUTOMAP's architecture and reported artifact reduction in a clinical review without independently testing, confirming, or critiquing it."}
+{"id": "IND_0274", "verdict": "neither", "rationale": "Neutrally categorizes the study as an end-to-end learned inverse-problem method without evaluating, confirming, or critiquing its claims."}
+{"id": "IND_0275", "verdict": "neither", "rationale": "Lists the study neutrally as one category of proposed deep-learning reconstruction methods without evaluating its claims."}
+{"id": "IND_0276", "verdict": "neither", "rationale": "Notes broadly that most deep-learning frameworks lack complex-valued support (with the citation tied to a preceding sentence) rather than evaluating the study's claims."}
+{"id": "IND_0277", "verdict": "neither", "rationale": "Cites the study generically as background evidence that deep learning can be robust to artifacts without testing or critiquing it."}
+{"id": "IND_0278", "verdict": "neither", "rationale": "Provides only a broad review remark that AI helps minimize reconstruction artifacts without evaluating or testing the study."}
+{"id": "IND_0279", "verdict": "neither", "rationale": "Describes a follow-up tool fine-tuning ESM-2 for protein-protein interaction prediction rather than confirming, critiquing, or correcting the study's claims."}
+{"id": "IND_0280", "verdict": "neither", "rationale": "Cites Washburn et al. (2019) as supporting background rationale for avoiding sequence-similarity leakage without evaluating or replicating the study itself."}
+{"id": "IND_0281", "verdict": "neither", "rationale": "Uses the study purely as methodological background justification for partitioning homologous genes across splits without testing or critiquing its claims."}
+{"id": "IND_0282", "verdict": "neither", "rationale": "Adopts the study's gene-family splitting protocol as a methodological step without reporting a test, confirmation, or critique of its findings."}
+{"id": "IND_0283", "verdict": "critique", "rationale": "Explicitly reports that its findings on predicting subgenome dominance are inconsistent with results previously reported by Washburn et al. (2019)."}
+{"id": "IND_0284", "verdict": "neither", "rationale": "Follows the study's gene-family splitting method in its own pipeline without testing, confirming, or critiquing the study's claims."}
+{"id": "IND_0285", "verdict": "neither", "rationale": "Cites Washburn et al. (2019) only as a methodological precaution against overfitting without evaluating, confirming, or critiquing its findings."}
+{"id": "IND_0286", "verdict": "neither", "rationale": "Critiques AlphaFold-3's docking predictions for Protein A–VHH3 without evaluating, confirming, or critiquing RFdiffusion."}
+{"id": "IND_0287", "verdict": "critique", "rationale": "Reports negative in vitro antiviral results for four GAL inhibitors, directly contradicting prior reports of their potential against SARS-CoV-2."}
+{"id": "IND_0288", "verdict": "neither", "rationale": "Uses the study merely as an example of PET waste-degradation approaches while contrasting two engineering goals, without evaluating the study's claims."}
+{"id": "IND_0289", "verdict": "neither", "rationale": "Uses Yang et al. (2020) as a methodological reference to flag low-confidence candidate structural models in its own survey without confirming or critiquing the study."}
+{"id": "IND_0290", "verdict": "neither", "rationale": "Cites Kietzmann et al. (2019) as background consensus that dynamic visual representations cannot be captured by purely feedforward models without directly testing or critiquing the study."}
+{"id": "IND_0291", "verdict": "critique", "rationale": "Alleges that cited AI papers in Science suffer from data deletion due to protocol flaws, making their reported results grossly misleading."}
+{"id": "IND_0292", "verdict": "neither", "rationale": "Makes a general conceptual point about misspecified models in neuroscience without specifically evaluating, confirming, or critiquing the target study."}
+{"id": "IND_0293", "verdict": "critique", "rationale": "Explicitly disputes the claim attributed to Bao et al. (2020) and co-cited studies that visuospatial coding is tailored specifically to region-defining stimuli."}
+{"id": "IND_0294", "verdict": "critique", "rationale": "Reports that the SRGAN climate downscaling model produces fuzzy outputs with serious artifacts and unclear contour details at 4x magnification."}
+{"id": "IND_0295", "verdict": "neither", "rationale": "Neutrally notes in related work that another study also used the custom GAN for wind downscaling without confirming or critiquing the target study."}
+{"id": "IND_0296", "verdict": "neither", "rationale": "Discusses a simplification in the candidate paper's own interpolated low-resolution fields rather than evaluating, confirming, or critiquing the target study."}
+{"id": "IND_0297", "verdict": "neither", "rationale": "Explains how a GAN discriminator learns abstract or physical features as tutorial background without testing, confirming, or critiquing the study."}
+{"id": "IND_0298", "verdict": "neither", "rationale": "Cites the study among eight papers listing general ultrasound transducer features without evaluating, confirming, or critiquing its claims."}
+{"id": "IND_0299", "verdict": "neither", "rationale": "Cites the study in a general comparison of muscle-contraction detection methods without evaluating, confirming, or critiquing its wearable cardiac imaging claims."}
+{"id": "IND_0300", "verdict": "critique", "rationale": "Reports that the cited l1-wavelet algorithm introduces severe discontinuities and artifacts in the other two planes during 3D reconstruction."}
+{"id": "IND_0301", "verdict": "critique", "rationale": "States that its observed nonlinear permafrost vegetation resilience trajectory challenges previous assumptions of linear greening-induced stabilization attributed to cited works including this study."}
+{"id": "IND_0302", "verdict": "confirmation_partial", "rationale": "Empirically supports EagleC by showing 93% of its K562 breakpoints lack GM12878 contacts despite 3.1x more reads, indicating most are not common artifacts, without replicating its broader SV claims."}
+{"id": "IND_0303", "verdict": "confirmation_partial", "rationale": "Empirically supports EagleC calls jointly found with map3C by showing 93% lack GM12878 contacts, indicating most are not common artifacts, without replicating EagleC's broader SV claims."}
+{"id": "IND_0304", "verdict": "critique", "rationale": "Flags the study's SCAN-based liquid water simulation as yielding a strongly overestimated autoionization constant."}
+{"id": "IND_0305", "verdict": "neither", "rationale": "Cites the study as supporting background literature showing why neglecting long-range electrostatics causes inaccurate free-energy landscapes without testing or critiquing it."}
+{"id": "IND_0306", "verdict": "critique", "rationale": "Explicitly disputes the use of top-N accuracy in prior retrosynthesis papers including the target study and proposes four alternative evaluation metrics."}
+{"id": "IND_0307", "verdict": "confirmation_full", "rationale": "Explicitly reports that reanalysis of lesional skin reiterated the GSVA immune-cell gene-set enrichment results of Martinez et al. (2022) without caveats."}
+{"id": "IND_0308", "verdict": "neither", "rationale": "Explains how AIMNet's iterative passes work in a review—failing at t=1 before converging at t=3—without independently critiquing or confirming the study's claims."}
+{"id": "IND_0309", "verdict": "neither", "rationale": "Merely lists the study in a review table of ML methods for experimental solid mechanics without confirming, critiquing, or correcting its claims."}
+{"id": "IND_0310", "verdict": "neither", "rationale": "The snippet is truncated at 'Indeed, reanalysis of the Varala et al .' and provides no outcome showing confirmation, critique, or correction."}
+{"id": "IND_0311", "verdict": "neither", "rationale": "Reuses the prior NxTime RNA-seq dataset with a JIT pipeline without reporting whether Varala et al. (2018)'s claims were confirmed, critiqued, or corrected."}
+{"id": "IND_0312", "verdict": "critique", "rationale": "Argues that prior metamaterial inverse-design studies use trivial parameter restrictions such as positive truss lengths, questioning generative-model success as potential survivorship bias."}
+{"id": "IND_0313", "verdict": "critique", "rationale": "Critiques cited fluid-modeling approaches for lacking physics consistency, producing spurious divergence, violating flux/boundary behavior, and degrading rollout stability."}
+{"id": "IND_0314", "verdict": "neither", "rationale": "Cites Kochkov et al. (2021) neutrally as an example of fluid-dynamics work using an approach that avoids grid-scale numerical artifacts."}
+{"id": "IND_0315", "verdict": "critique", "rationale": "Alleges that cited AI papers in Science suffer from data deletion via protocol flaws, making their reported results grossly misleading."}
+{"id": "IND_0316", "verdict": "neither", "rationale": "Neutrally summarizes a related paper (Invernizzi et al.) on learned flow maps for parallel tempering without confirming or critiquing Boltzmann generators."}
+{"id": "IND_0317", "verdict": "critique", "rationale": "Alleges that cited AI papers in Nature suffer from data deletion via protocol flaws, rendering their reported results grossly misleading."}
+{"id": "IND_0318", "verdict": "neither", "rationale": "Uses EVE as a representative model to explore whether phase-separation features address IDR gaps without reporting a test outcome or refuting EVE's claims."}
+{"id": "IND_0319", "verdict": "neither", "rationale": "Cites the study only as a reference for a standard agent used to challenge the cardiovascular system without evaluating the study's claims."}
+{"id": "IND_0320", "verdict": "neither", "rationale": "Uses BoostDM purely as a pipeline tool to predict driver mutations without evaluating, confirming, or critiquing the study's claims."}
+{"id": "IND_0321", "verdict": "critique", "rationale": "Directly criticizes Tensor holography (Shi et al. 2021) for producing unnatural defocus characteristics and ringing artifacts."}
+{"id": "IND_0322", "verdict": "neither", "rationale": "Cites placing the hologram plane at the scene midpoint only as a common background strategy to alleviate artifacts."}
+{"id": "IND_0323", "verdict": "neither", "rationale": "Groups Shi et al. (2021) into background literature focused on spatial fidelity without evaluating its claims."}
+{"id": "IND_0324", "verdict": "neither", "rationale": "Neutrally describes the AA-DPM method for mitigating aliasing artifacts without critiquing or confirming the target study's claims."}
+{"id": "IND_0325", "verdict": "neither", "rationale": "Lists the target study among learning-based CGH methods used as background context without evaluating its claims."}
+{"id": "IND_0326", "verdict": "neither", "rationale": "Discusses virtual display of Song Dynasty furnishings and notes a historical-modeling gap rather than evaluating the holography study."}
+{"id": "IND_0327", "verdict": "critique", "rationale": "Directly criticizes Shi et al. (2021, 2022) for erroneous, unrealistic defocus effects and edge ringing artifacts in out-of-focus regions."}
+{"id": "IND_0328", "verdict": "critique", "rationale": "Identifies edge-fringe artifacts in defocused regions observed in prior cited holography methods including the target study."}
+{"id": "IND_0329", "verdict": "critique", "rationale": "Directly criticizes Shi et al. (2021) for yielding only modest 3D holographic image quality with visible artifacts."}
+{"id": "IND_0330", "verdict": "neither", "rationale": "Merely uses DEERNet as a software tool to correct background decay in experimental traces without evaluating the study's claims."}
+{"id": "IND_0331", "verdict": "critique", "rationale": "Criticizes the revPBE0-D3 functional cited in the target study for overestimating the gap between water's density maximum and melting point by about 10 K."}
+{"id": "IND_0332", "verdict": "neither", "rationale": "Reports conflicting liquid density estimates across different models trained on revPBE0-D3 without clearly attributing a flaw or verdict to the target study itself."}
+{"id": "IND_0333", "verdict": "neither", "rationale": "Notes incorrect MLP-based stability predictions for succinic acid and glycine in the candidate's own work rather than evaluating the target water study."}
+{"id": "IND_0334", "verdict": "critique", "rationale": "Directly benchmarks STNeuroNet and reports that it generates incorrect neurons due to background interference."}
+{"id": "IND_0335", "verdict": "neither", "rationale": "States only that prior Bacillus subtilis swarming experiments are revisited, without reporting a confirmation, critique, or correction."}
+{"id": "IND_0336", "verdict": "neither", "rationale": "Describes noise mitigation for incorrect training labels in the candidate's own method rather than evaluating the target study."}
+{"id": "IND_0337", "verdict": "neither", "rationale": "Cites the target study as an example of growing laboratory circuit complexity to motivate automated design tools without disputing its claims."}
+{"id": "IND_0338", "verdict": "neither", "rationale": "Cites the target study solely as an example of using timescale separation or compartmentalization to manage competing reactions."}
+{"id": "IND_0339", "verdict": "neither", "rationale": "Cites Cherry and Qian (2018) only as a methodological example adopting timescale separation for competing reactions."}
+{"id": "IND_0340", "verdict": "neither", "rationale": "Cites Green et al. (2020) as background support explaining model uncertainty in the GPP-dryness relationship rather than evaluating the target study itself."}
+{"id": "IND_0341", "verdict": "neither", "rationale": "Cites Green et al. (2020) among prior observational studies contrasting with process-based model assumptions, without reporting a test or critique of it."}
+{"id": "IND_0342", "verdict": "neither", "rationale": "Makes a general review point about descriptor selection and statistical artifacts without evaluating the target study's claims."}
+{"id": "IND_0343", "verdict": "neither", "rationale": "Simply adopts the thresholding-based algorithm from Brunton et al. (2016) to eliminate spurious terms without evaluating the study's claims."}
+{"id": "IND_0344", "verdict": "neither", "rationale": "Cites the sparse-penalty approach to remove spurious causal connections purely as background methodology."}
+{"id": "IND_0345", "verdict": "critique", "rationale": "Directly finds that SINDy underestimates linear stiffness and overestimates damping, failing to match measured structural responses."}
+{"id": "IND_0346", "verdict": "neither", "rationale": "Neutrally describes SINDy as a cost-effective alternative to genetic programming symbolic regression without testing or critiquing its claims."}
+{"id": "IND_0347", "verdict": "critique", "rationale": "Explicitly identifies a limitation of CellOracle's linear model, stating it does not support combinatorial perturbation simulation."}
+{"id": "IND_0348", "verdict": "critique", "rationale": "Reports that despite good perturbation performance, CellOracle fails to account for distal regulatory interactions and has a flaw skewing benchmark scores."}
+{"id": "IND_0349", "verdict": "neither", "rationale": "Reuses the prior study's workflow without L2 regularization for a new dataset, without critiquing, correcting, or confirming its claims."}
+{"id": "IND_0350", "verdict": "neither", "rationale": "Cites the target study regarding known errors in the USPTO reaction dataset rather than evaluating the target study's own claims."}
+{"id": "IND_0351", "verdict": "neither", "rationale": "Cites the target study as reporting errors in Indigo's original USPTO atom mappings rather than critiquing the target study itself."}
+{"id": "IND_0352", "verdict": "critique", "rationale": "Reports lower average temperatures during El Nino than neutral phases across Southeast Asia, contradicting the cited prior studies."}
+{"id": "IND_0353", "verdict": "critique", "rationale": "Critiques estimates of natural carbon potentials citing the target study for omitting explicit natural-disturbance specifications and risking overestimation."}
+{"id": "IND_0354", "verdict": "neither", "rationale": "Cites the target study only as background framing for early-warning alerts as a classification problem."}
+{"id": "IND_0355", "verdict": "critique", "rationale": "Critiques the simplified tipping-point framework cited in the target study for overestimating distance to critical thresholds under multiple noisy drivers."}
+{"id": "IND_0356", "verdict": "critique", "rationale": "Critiques learned representations in the cited work as failing by themselves to distinguish stable structural states from transient artifacts."}
+{"id": "IND_0357", "verdict": "neither", "rationale": "Retraction notice for an unrelated Hindawi social-and-political-education article, not a retraction or evaluation of the target study."}
+{"id": "IND_0358", "verdict": "neither", "rationale": "Reuses molecular geometries from the target study as benchmark inputs while translating coordinates for its own calculation."}
+{"id": "IND_0359", "verdict": "neither", "rationale": "Cites the target study as background motivation showing classifiers can rely on spurious features, without reporting a test or critique of its claims."}
+{"id": "IND_0360", "verdict": "neither", "rationale": "Cites McCloskey et al.'s finding on spurious correlations purely as background context without evaluating or replicating the study."}
+{"id": "IND_0361", "verdict": "neither", "rationale": "Cites the target study as methodological background justifying consistent attribution-method selection rather than evaluating its claims."}
+{"id": "IND_0362", "verdict": "neither", "rationale": "Cites McCloskey et al. (2019) as background justification for choosing consistent attribution methods without evaluating the study's claims."}
+{"id": "IND_0363", "verdict": "neither", "rationale": "Cites the target study as a background example of using attributions to highlight and correct spurious correlations in datasets."}
+{"id": "IND_0364", "verdict": "neither", "rationale": "Cites the COVID-19 air-quality study to explain why including the lockdown timeframe would bias a policy estimate, not to critique the study."}
+{"id": "IND_0365", "verdict": "neither", "rationale": "Neutrally summarizes the meteorological reanalysis inputs incorporated into the random-forest model by Shi et al. (2021)."}
+{"id": "IND_0366", "verdict": "neither", "rationale": "Cites Shi et al. (2021) as methodological authority on the need for detrending rather than critiquing or confirming its findings."}
+{"id": "IND_0367", "verdict": "neither", "rationale": "Comments neutrally on the media calling Kriegman et al.'s (2021) frog-cell constructs biological robots without evaluating its scientific claims."}
+{"id": "IND_0368", "verdict": "neither", "rationale": "Neutrally highlights physical local learning as challenging the necessity of backpropagation without independently testing, critiquing, or correcting the study."}
+{"id": "IND_0369", "verdict": "neither", "rationale": "Cites the target study favorably as background evidence for improved discrimination of protein complexes without testing or critiquing it."}
+{"id": "IND_0370", "verdict": "neither", "rationale": "Truncated fragment ('Contrary to PeSTo's predictions 42.') provides insufficient information to determine any critique, correction, or confirmation of the target study."}
+{"id": "IND_0371", "verdict": "neither", "rationale": "Neutrally cites Humphreys et al. (2021) as having itself identified spurious hub interactions in yeast PPI screening rather than critiquing its claims."}
+{"id": "IND_0372", "verdict": "neither", "rationale": "Cites neural networks generally as denoisers or artifact suppressors in background context without evaluating the target study's claims."}
+{"id": "IND_0373", "verdict": "critique", "rationale": "Directly disputes the target study's claim that low-to-high-order generalization is an emergent capability unique to advanced neural architectures."}
+{"id": "IND_0374", "verdict": "neither", "rationale": "Discusses possible annotation errors in its own crop-phenology images and cites the target study only regarding robustness to minor label noise."}
+{"id": "IND_0375", "verdict": "neither", "rationale": "Uses 'contrary' only to contrast its task scope (individual recognition) with the target study's task (species classification)."}
+{"id": "IND_0376", "verdict": "neither", "rationale": "Cites the target study solely when defining the ID switching rate metric for animal tracking."}
+{"id": "IND_0377", "verdict": "neither", "rationale": "Cites Zheng et al. (2020) only as a background reference on ocean remote-sensing data sources for digital twins."}
+{"id": "IND_0378", "verdict": "neither", "rationale": "Cites the target study to support the background motivation that manual expert disease detection is slow and error-prone, not to critique it."}
+{"id": "IND_0379", "verdict": "neither", "rationale": "Accepts prior findings on disrupted representational geometry and merely notes an open follow-up question on the source of working-memory errors."}
+{"id": "IND_0380", "verdict": "neither", "rationale": "Applies the CCGP metric to rule out an alternative explanation in its own CA2 data rather than evaluating the target study's claims."}
+{"id": "IND_0381", "verdict": "neither", "rationale": "Cites the target study's finding as established supporting evidence against a separate idea in the review rather than evaluating the target study itself."}
+{"id": "IND_0382", "verdict": "neither", "rationale": "Notes departing from Bernardi et al.'s (2020) exploratory parallelism score due to a hypothesis-driven design, without critiquing the target study."}
+{"id": "IND_0383", "verdict": "neither", "rationale": "States only an objective to revisit the DQN model from the target study without reporting whether its claims were confirmed, critiqued, or corrected."}
+{"id": "IND_0384", "verdict": "neither", "rationale": "Cites the target study solely as a methodological reference for VAE-based wind-field synthesis."}
+{"id": "IND_0385", "verdict": "critique", "rationale": "Alleges that the target Nature paper suffers from major post-selection-using-test-sets technical and protocol flaws making its reported results misleading."}
+{"id": "IND_0386", "verdict": "critique", "rationale": "Alleges that the target Science paper suffers from data-deletion protocol flaws rendering its reported results misleading."}
+{"id": "IND_0387", "verdict": "neither", "rationale": "Cites the target study neutrally as a background approach addressing 2D sensor resolution limits via spectral encoding."}
+{"id": "IND_0388", "verdict": "neither", "rationale": "States only that formulations from the prior study were revisited and reanalyzed, without reporting any confirmation, critique, or correction outcome."}
+{"id": "IND_0389", "verdict": "neither", "rationale": "Mentions Ham et al. only as a background example of a study using the IMERG precipitation dataset."}
+{"id": "IND_0390", "verdict": "neither", "rationale": "Positions its own urban-coastal assessment against prior regional or coarse-resolution studies as a scope gap without claiming the target study's findings are flawed."}
+{"id": "IND_0391", "verdict": "neither", "rationale": "Transfers existing cell-type annotations from Ozel et al. (2021) to annotate its own atlas rather than evaluating Ozel et al.'s claims."}
+{"id": "IND_0392", "verdict": "neither", "rationale": "Uses the Drosophila visual system atlas to illustrate how ClusterDE merges spurious clusters from over-clustering, without asserting the target atlas itself was flawed."}
+{"id": "IND_0393", "verdict": "neither", "rationale": "Cites the target study only as a generic background reference for DL-based automation and artifact detection."}
+{"id": "IND_0394", "verdict": "neither", "rationale": "Neutrally describes the ship-track advection method used in recent work without critiquing, correcting, or confirming its claims."}
+{"id": "IND_0395", "verdict": "neither", "rationale": "Demonstrates 2D-versus-3D measurement errors on ooid samples rather than evaluating the target Cloudina study's claims."}
+{"id": "IND_0396", "verdict": "critique", "rationale": "Directly disputes Mehra and Maloof (2018) by asserting that in-situ Cloudina reef growth is confirmed by prior skeletal-attachment and cavity evidence."}
+{"id": "IND_0397", "verdict": "critique", "rationale": "Directly contests Mehra and Maloof (2018) by asserting that in-situ Cloudina reef growth is confirmed by prior skeletal-attachment and cavity evidence."}
+{"id": "IND_0398", "verdict": "neither", "rationale": "Mentions DeepNovo only as the origin of the nine-species benchmark dataset later reprocessed by Wen et al. (2023), without evaluating DeepNovo's claims."}
+{"id": "IND_0399", "verdict": "neither", "rationale": "Cites the target study positively for introducing knapsack-based correction to improve mass consistency in decoding, rather than critiquing its claims."}
+{"id": "IND_0400", "verdict": "neither", "rationale": "Discusses overestimation and in vitro artifacts in chimeric RNA protocols rather than evaluating the target peptide-sequencing study."}
+{"id": "IND_0401", "verdict": "neither", "rationale": "Cites the study in passing as an example of AI molecule design without testing, critiquing, or confirming its claims."}
+{"id": "IND_0402", "verdict": "critique", "rationale": "Explicitly flags a design limitation of ConvNetQuake, noting its 10-s waveform input does not support earthquake early warning systems."}
+{"id": "IND_0403", "verdict": "neither", "rationale": "Describes a patch-based method reducing noise and artifacts as background without disputing, correcting, or confirming the target study."}
+{"id": "IND_0404", "verdict": "critique", "rationale": "Reports human near-threshold detection results that fail to support the rod-to-cone switch proposition from the mouse study without overturning the mouse finding itself."}
+{"id": "IND_0405", "verdict": "neither", "rationale": "Contrasts the candidate's simpler finite element setup against the study's more realistic microstructures solely for dissemination, not as a critique."}
+{"id": "IND_0406", "verdict": "neither", "rationale": "Cites the study as background among deep-learning QPI applications without evaluating, critiquing, or replicating its claims."}
+{"id": "IND_0407", "verdict": "neither", "rationale": "Same background citation as the journal version listing deep-learning QPI virtual staining applications."}
+{"id": "IND_0408", "verdict": "neither", "rationale": "Identical background citation listing deep-learning QPI applications without assessing the study's claims."}
+{"id": "IND_0409", "verdict": "neither", "rationale": "The mentioned contradiction describes a trade-off in the candidate's own spot array design rather than anything about the target study."}
+{"id": "IND_0410", "verdict": "neither", "rationale": "Describes denoising results from the candidate's own video data without evaluating or mentioning the target study's claims."}
+{"id": "IND_0411", "verdict": "critique", "rationale": "Alleges the cited papers suffer from data deletion through protocol flaws yielding grossly misleading results, without supplying corrected findings or an official correction."}
+{"id": "IND_0412", "verdict": "neither", "rationale": "Background literature mention of noise- and artifact-reduction approaches in portable low-field MRI without critiquing or testing the study."}
+{"id": "IND_0413", "verdict": "neither", "rationale": "Favorably summarizes the study as related work for ULF MRI artifact reduction without independently replicating or testing its claims."}
+{"id": "IND_0414", "verdict": "neither", "rationale": "General review statement noting image-domain deep learning methods complement k-space reconstruction."}
+{"id": "IND_0415", "verdict": "confirmation_partial", "rationale": "Implements and demonstrates the cited PF-SR image formation method on a related 0.05 T whole-body scanner across multiple anatomies, confirming resolution enhancement and artifact suppression without verifying the original 0.055 T brain protocol scan times."}
+{"id": "IND_0416", "verdict": "neither", "rationale": "Mentions deep learning for missing-cone problems only as inspiration for planned future work."}
+{"id": "IND_0417", "verdict": "neither", "rationale": "Truncated background statement on limited-angle CT suffering from streaking and noise artifacts with no clear critique of the target optical phase tomography study."}
+{"id": "IND_0418", "verdict": "neither", "rationale": "General background note that ill-posed limited-angle CBCT reconstruction suffers from severe artifacts."}
+{"id": "IND_0419", "verdict": "neither", "rationale": "Background citation noting segmentation misrepresents object shape when SEM charging artifacts occur, specifically mentioning SAM rather than critiquing the target study."}
+{"id": "IND_0420", "verdict": "neither", "rationale": "Review statement citing the study on the general reality-gap limitation of simulation-based training rather than critiquing or testing the study's hybrid algorithm."}
+{"id": "IND_0421", "verdict": "neither", "rationale": "Calls prior CIM chips impressive while merely noting closed or partial software/hardware releases to position an open-source board, without challenging scientific claims."}
+{"id": "IND_0422", "verdict": "neither", "rationale": "Background citation noting nonuniform voltage distribution can cause incorrect computations in CIM accelerators."}
+{"id": "IND_0423", "verdict": "critique", "rationale": "Alleges the cited papers suffer from data deletion through protocol flaws yielding grossly misleading results, without supplying corrected findings or an official correction."}
+{"id": "IND_0424", "verdict": "critique", "rationale": "Presents empirical evidence of undescribed Australian monsoonal Meranoplus diversity and explicitly states it contradicts the global tropical-rainforest peak-diversity pattern, without producing a replacement global map."}
+{"id": "IND_0425", "verdict": "critique", "rationale": "Argues using undescribed Melophorus diversity that the study's omission of the Australian monsoonal tropics as high ant diversity is a misleading artifact of incomplete species description."}
+{"id": "IND_0426", "verdict": "neither", "rationale": "Cites the study positively as evidence for geographic biases in ant research rather than critiquing or contradicting it."}
+{"id": "IND_0427", "verdict": "neither", "rationale": "References QAML as prior work and revisits the Higgs benchmark to propose QAML-Z without reporting verification or critique of the original study's claims."}
+{"id": "IND_0428", "verdict": "neither", "rationale": "Preprint version citing QAML as prior-work motivation for QAML-Z on the same benchmark without evaluating the original study's claims."}
+{"id": "IND_0429", "verdict": "critique", "rationale": "Explicitly highlights a major hardware limitation of the target paradigm, stating on-chip CIM systems for ML training are heavily limited by device endurance."}
+{"id": "IND_0430", "verdict": "neither", "rationale": "Lists advantages of the candidate's own NSM model regarding spurious fluctuations without assessing the target study."}
+{"id": "IND_0431", "verdict": "neither", "rationale": "The artifact critique targets an anti-HER2 4B5 Western blot/IHC study rather than the target protein-structure prediction paper."}
+{"id": "IND_0432", "verdict": "neither", "rationale": "Refers generally to extrapolation-based approaches overestimating precipitation rather than testing or critiquing the target deep generative model."}
+{"id": "IND_0433", "verdict": "critique", "rationale": "Explicitly attributes a shared shortcoming to Ravuri et al. (2021), noting overconfidence and overestimation of precipitation intensity and coverage."}
+{"id": "IND_0434", "verdict": "neither", "rationale": "Cites the study in the progress-in-forecasting clause while linking reliability doubts to other references."}
+{"id": "IND_0435", "verdict": "critique", "rationale": "Directly critiques DGMR on high-impact storms, reporting inconsistent predicted locations and failure to capture high intensity."}
+{"id": "IND_0436", "verdict": "neither", "rationale": "Adopts a spectral blurriness metric similar to Ravuri et al. (2021) without testing, critiquing, or confirming the study's claims."}
+{"id": "IND_0437", "verdict": "neither", "rationale": "Background citation on MSE smoothing artifacts used to motivate the candidate's composite loss function."}
+{"id": "IND_0438", "verdict": "neither", "rationale": "Cites the study alongside Skamarock (2004) for a power spectral density evaluation metric without assessing its claims."}
+{"id": "IND_0439", "verdict": "neither", "rationale": "Adopts the study's reported preference for MAE over MSE to avoid radar artifacts without independently verifying or critiquing the study."}
+{"id": "IND_0440", "verdict": "critique", "rationale": "Directly critiques Geneformer's statistical pretraining focus as remaining susceptible to encoding spurious correlations."}
+{"id": "IND_0441", "verdict": "neither", "rationale": "General background statement about spurious correlations in medical-imaging feature learning without evaluating the target study."}
+{"id": "IND_0442", "verdict": "neither", "rationale": "General background remark about annotation mismatches in aggregated single-cell corpora motivating metadata harmonization rather than critiquing Geneformer specifically."}
+{"id": "IND_0443", "verdict": "neither", "rationale": "Positively adopts rank-based gene representation for robustness against technical artifacts without replicating or critiquing the study's claims."}
+{"id": "IND_0444", "verdict": "neither", "rationale": "Cites the study as a quality-control preprocessing precedent rather than testing, critiquing, or confirming its findings."}
+{"id": "IND_0445", "verdict": "neither", "rationale": "Cites the study as supporting evidence explaining why global land models overestimate soil temperatures and active layer thickness."}
+{"id": "IND_0446", "verdict": "critique", "rationale": "Benchmarks DeepEC and criticizes previously reported EC-prediction models in the abstract for potentially predicting repetitive unannotated amino acid sequences as enzymes."}
+{"id": "IND_0447", "verdict": "critique", "rationale": "Lists difficulty generalizing beyond the training regime as a limitation associated with Rasp et al. (2018) in a changing climate."}
+{"id": "IND_0448", "verdict": "neither", "rationale": "Standard related-work citation listing prior CRM/MMF-trained ML parameterization studies."}
+{"id": "IND_0449", "verdict": "neither", "rationale": "Unrelated validation statement about atmospheric river detection algorithms rather than the target subgrid parameterization study."}
+{"id": "IND_0450", "verdict": "neither", "rationale": "Background related-work citation on applying ML to global climate models."}
+{"id": "IND_0451", "verdict": "neither", "rationale": "Cites the study positively as an example of incorporating diverse climate scenarios to reduce erroneous extrapolation."}
+{"id": "IND_0452", "verdict": "neither", "rationale": "Standard background citation summarizing prior ML moist-physics parameterization work."}
+{"id": "IND_0453", "verdict": "neither", "rationale": "Review citation describing how super-parameterized simulations provide training data for data-driven subgrid closures."}
+{"id": "IND_0454", "verdict": "neither", "rationale": "General background statement that cryo-ET tomograms suffer from artifacts and high noise without critiquing DISCA."}
+{"id": "IND_0455", "verdict": "critique", "rationale": "Flags a methodological accuracy risk for the cited algorithm, stating that deficiency of corresponding output is likely to significantly challenge its accuracy."}
+{"id": "IND_0456", "verdict": "neither", "rationale": "Cites the study positively as inspiration showing crafted inputs can elicit atypical neural responses, with no critique or replication check."}
+{"id": "IND_0457", "verdict": "neither", "rationale": "Cites the study as a motivating example of antibiotic pharmacophore discovery rather than accusing it of highlighting artifacts."}

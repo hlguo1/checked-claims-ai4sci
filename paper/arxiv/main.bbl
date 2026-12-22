@@ -1,0 +1,676 @@
+\begin{thebibliography}{78}
+\providecommand{\natexlab}[1]{#1}
+\providecommand{\url}[1]{\texttt{#1}}
+\expandafter\ifx\csname urlstyle\endcsname\relax
+  \providecommand{\doi}[1]{doi: #1}\else
+  \providecommand{\doi}{doi: \begingroup \urlstyle{rm}\Url}\fi
+
+\bibitem[Ahneman et~al.(2018)Ahneman, Estrada, Lin, Dreher, and
+  Doyle]{ahneman2018predicting}
+Derek~T. Ahneman, Jes{\'u}s~G. Estrada, Shishi Lin, Spencer~D. Dreher, and
+  Abigail~G. Doyle.
+\newblock Predicting reaction performance in {C--N} cross-coupling using
+  machine learning.
+\newblock \emph{Science}, 360:\penalty0 186--190, 2018.
+\newblock \doi{10.1126/science.aar5169}.
+
+\bibitem[Ansdell et~al.(2018)Ansdell, Ioannou, Osborn, Sasdelli, {2018 NASA
+  Frontier Development Lab Exoplanet Team}, Smith, Caldwell, Jenkins,
+  R{\"a}issi, Angerhausen, and {2018 NASA Frontier Development Lab Exoplanet
+  Mentors}]{ansdell2018exoplanet}
+Megan Ansdell, Yani Ioannou, Hugh~P. Osborn, Michele Sasdelli, {2018 NASA
+  Frontier Development Lab Exoplanet Team}, Jeffrey~C. Smith, Douglas Caldwell,
+  Jon~M. Jenkins, Chedy R{\"a}issi, Daniel Angerhausen, and {2018 NASA Frontier
+  Development Lab Exoplanet Mentors}.
+\newblock Scientific domain knowledge improves exoplanet transit classification
+  with deep learning.
+\newblock \emph{The Astrophysical Journal Letters}, 869:\penalty0 L7, 2018.
+\newblock \doi{10.3847/2041-8213/aaf23b}.
+
+\bibitem[Beucler et~al.(2021)Beucler, Pritchard, Rasp, Ott, Baldi, and
+  Gentine]{beucler2021enforcing}
+Tom Beucler, Michael Pritchard, Stephan Rasp, Jordan Ott, Pierre Baldi, and
+  Pierre Gentine.
+\newblock Enforcing analytic constraints in neural networks emulating physical
+  systems.
+\newblock \emph{Physical Review Letters}, 126:\penalty0 098302, 2021.
+\newblock \doi{10.1103/physrevlett.126.098302}.
+
+\bibitem[Bi et~al.(2023{\natexlab{a}})Bi, Xie, Zhang, Chen, Gu, and
+  Tian]{bi2023a}
+Kaifeng Bi, Lingxi Xie, Hengheng Zhang, Xin Chen, Xiaotao Gu, and Qi~Tian.
+\newblock Accurate medium-range global weather forecasting with 3d neural
+  networks.
+\newblock \emph{Nature}, 619:\penalty0 533--538, 2023{\natexlab{a}}.
+\newblock \doi{10.1038/s41586-023-06185-3}.
+
+\bibitem[Bi et~al.(2023{\natexlab{b}})Bi, Xie, Zhang, Chen, Gu, and
+  Tian]{bi2023b}
+Kaifeng Bi, Lingxi Xie, Hengheng Zhang, Xin Chen, Xiaotao Gu, and Qi~Tian.
+\newblock Author correction: Accurate medium-range global weather forecasting
+  with 3d neural networks.
+\newblock \emph{Nature}, 621:\penalty0 E45, 2023{\natexlab{b}}.
+\newblock \doi{10.1038/s41586-023-06545-z}.
+
+\bibitem[Blanco-Pastor(2023)]{blancopastor2023inclusion}
+Jos{\'e}~Luis Blanco-Pastor.
+\newblock Inclusion of highly admixed genotypes in grapevine genomic analyses
+  leads to an equivocal understanding of domestication history.
+\newblock \emph{Proceedings of the National Academy of Sciences}, 120:\penalty0
+  e2310026120, 2023.
+\newblock \doi{10.1073/pnas.2310026120}.
+
+\bibitem[Boiko et~al.(2023)Boiko, MacKnight, Kline, and
+  Gomes]{boiko2023autonomous}
+Daniil~A. Boiko, Robert MacKnight, Ben Kline, and Gabe Gomes.
+\newblock Autonomous chemical research with large language models.
+\newblock \emph{Nature}, 624:\penalty0 570--578, 2023.
+\newblock \doi{10.1038/s41586-023-06792-0}.
+
+\bibitem[Bran et~al.(2024)Bran, Cox, Schilter, Baldassari, White, and
+  Schwaller]{bran2024augmenting}
+Andres~M. Bran, Sam Cox, Oliver Schilter, Carlo Baldassari, Andrew~D. White,
+  and Philippe Schwaller.
+\newblock Augmenting large language models with chemistry tools.
+\newblock \emph{Nature Machine Intelligence}, 6:\penalty0 525--535, 2024.
+\newblock \doi{10.1038/s42256-024-00832-8}.
+
+\bibitem[Brunton et~al.(2016)Brunton, Proctor, and
+  Kutz]{brunton2016discovering}
+Steven~L. Brunton, Joshua~L. Proctor, and J.~Nathan Kutz.
+\newblock Discovering governing equations from data by sparse identification of
+  nonlinear dynamical systems.
+\newblock \emph{Proceedings of the National Academy of Sciences}, 113:\penalty0
+  3932--3937, 2016.
+\newblock \doi{10.1073/pnas.1517384113}.
+
+\bibitem[Burger et~al.(2020)Burger, Maffettone, Gusev, Aitchison, Bai, Wang,
+  Li, Alston, Li, Clowes, et~al.]{burger2020mobile}
+Benjamin Burger, Phillip~M. Maffettone, Vladimir~V. Gusev, Catherine~M.
+  Aitchison, Yang Bai, Xiaoyan Wang, Xiaobo Li, Ben~M. Alston, Buyi Li, Rob
+  Clowes, et~al.
+\newblock A mobile robotic chemist.
+\newblock \emph{Nature}, 583:\penalty0 237--241, 2020.
+\newblock \doi{10.1038/s41586-020-2442-2}.
+
+\bibitem[Camerer et~al.(2018)Camerer, Dreber, Holzmeister, Ho, Huber,
+  Johannesson, Kirchler, Nave, Nosek, Pfeiffer, et~al.]{camerer2018evaluating}
+Colin~F. Camerer, Anna Dreber, Felix Holzmeister, Teck-Hua Ho, J{\"u}rgen
+  Huber, Magnus Johannesson, Michael Kirchler, Gideon Nave, Brian~A. Nosek,
+  Thomas Pfeiffer, et~al.
+\newblock Evaluating the replicability of social science experiments in
+  {Nature} and {Science} between 2010 and 2015.
+\newblock \emph{Nature Human Behaviour}, 2:\penalty0 637--644, 2018.
+\newblock \doi{10.1038/s41562-018-0399-z}.
+
+\bibitem[Chakravarty and Porter(2022)]{chakravarty2022alphafold2}
+Devlina Chakravarty and Lauren~L. Porter.
+\newblock {AlphaFold2} fails to predict protein fold switching.
+\newblock \emph{Protein Science}, 31:\penalty0 e4353, 2022.
+\newblock \doi{10.1002/pro.4353}.
+
+\bibitem[Chanussot et~al.(2021{\natexlab{a}})Chanussot, Das, Goyal, Lavril,
+  Shuaibi, Riviere, Tran, Heras-Domingo, Ho, Hu, et~al.]{chanussot2021a}
+Lowik Chanussot, Abhishek Das, Siddharth Goyal, Thibaut Lavril, Muhammed
+  Shuaibi, Morgane Riviere, Kevin Tran, Javier Heras-Domingo, Caleb Ho, Weihua
+  Hu, et~al.
+\newblock Open catalyst 2020 ({OC20}) dataset and community challenges.
+\newblock \emph{ACS Catalysis}, 11:\penalty0 6059--6072, 2021{\natexlab{a}}.
+\newblock \doi{10.1021/acscatal.0c04525}.
+
+\bibitem[Chanussot et~al.(2021{\natexlab{b}})Chanussot, Das, Goyal, Lavril,
+  Shuaibi, Riviere, Tran, Heras-Domingo, Ho, Hu, et~al.]{chanussot2021b}
+Lowik Chanussot, Abhishek Das, Siddharth Goyal, Thibaut Lavril, Muhammed
+  Shuaibi, Morgane Riviere, Kevin Tran, Javier Heras-Domingo, Caleb Ho, Weihua
+  Hu, et~al.
+\newblock Correction to ``the open catalyst 2020 ({OC20}) dataset and community
+  challenges''.
+\newblock \emph{ACS Catalysis}, 11:\penalty0 13062--13065, 2021{\natexlab{b}}.
+\newblock \doi{10.1021/acscatal.1c04408}.
+
+\bibitem[Chapman(1951)]{chapman1951some}
+Douglas~G. Chapman.
+\newblock Some properties of the hypergeometric distribution with applications
+  to zoological sample censuses.
+\newblock \emph{University of California Publications in Statistics},
+  1:\penalty0 131--160, 1951.
+
+\bibitem[Cheetham and Seshadri(2024)]{cheetham2024artificial}
+Anthony~K. Cheetham and Ram Seshadri.
+\newblock Artificial intelligence driving materials discovery? perspective on
+  the article: Scaling deep learning for materials discovery.
+\newblock \emph{Chemistry of Materials}, 36:\penalty0 3490--3495, 2024.
+\newblock \doi{10.1021/acs.chemmater.4c00643}.
+
+\bibitem[Chuang and Keiser(2018)]{chuang2018comment}
+Kangway~V. Chuang and Michael~J. Keiser.
+\newblock Comment on ``predicting reaction performance in {C--N} cross-coupling
+  using machine learning''.
+\newblock \emph{Science}, 362:\penalty0 eaat8603, 2018.
+\newblock \doi{10.1126/science.aat8603}.
+
+\bibitem[Colen et~al.(2021)Colen, Han, Zhang, Redford, Lemma, Morgan, Ruijgrok,
+  Adkins, Bryant, Dogic, Gardel, de~Pablo, and Vitelli]{colen2021machine}
+Jonathan Colen, Ming Han, Rui Zhang, Steven~A. Redford, Linnea~M. Lemma, Link
+  Morgan, Paul~V. Ruijgrok, Raymond Adkins, Zev Bryant, Zvonimir Dogic,
+  Margaret~L. Gardel, Juan~J. de~Pablo, and Vincenzo Vitelli.
+\newblock Machine learning active-nematic hydrodynamics.
+\newblock \emph{Proceedings of the National Academy of Sciences}, 118\penalty0
+  (10):\penalty0 e2016708118, 2021.
+\newblock \doi{10.1073/pnas.2016708118}.
+
+\bibitem[Colen et~al.(2025)Colen, Han, Zhang, Redford, Lemma, Morgan, Ruijgrok,
+  Adkins, Bryant, Dogic, Gardel, de~Pablo, and Vitelli]{colen2025correction}
+Jonathan Colen, Ming Han, Rui Zhang, Steven~A. Redford, Linnea~M. Lemma, Link
+  Morgan, Paul~V. Ruijgrok, Raymond Adkins, Zev Bryant, Zvonimir Dogic,
+  Margaret~L. Gardel, Juan~J. de~Pablo, and Vincenzo Vitelli.
+\newblock Correction for {Colen} et al., {Machine} learning active-nematic
+  hydrodynamics.
+\newblock \emph{Proceedings of the National Academy of Sciences}, 122\penalty0
+  (12):\penalty0 e2502090122, 2025.
+\newblock \doi{10.1073/pnas.2502090122}.
+
+\bibitem[Cranmer et~al.(2020)Cranmer, Sanchez-Gonzalez, Battaglia, Xu, Cranmer,
+  Spergel, and Ho]{cranmer2020discovering}
+Miles Cranmer, Alvaro Sanchez-Gonzalez, Peter Battaglia, Rui Xu, Kyle Cranmer,
+  David Spergel, and Shirley Ho.
+\newblock Discovering symbolic models from deep learning with inductive biases.
+\newblock In \emph{Advances in Neural Information Processing Systems},
+  volume~33, pages 17429--17442, 2020.
+
+\bibitem[Czuma(2026)]{czuma2026invisible}
+Przemys{\l}aw Czuma.
+\newblock Invisible to humans, visible to machines: a preregistered audit of
+  unicode fidelity across four biomedical bibliographic apis.
+\newblock \emph{arXiv preprint arXiv:2606.24897}, 2026.
+
+\bibitem[DeVries et~al.(2018)DeVries, Vi{'e}gas, Wattenberg, and
+  Meade]{devries2018deep}
+Phoebe M.~R. DeVries, Fernanda Vi{'e}gas, Martin Wattenberg, and Brendan~J.
+  Meade.
+\newblock Deep learning of aftershock patterns following large earthquakes.
+\newblock \emph{Nature}, 560\penalty0 (7720):\penalty0 632--634, 2018.
+\newblock \doi{10.1038/s41586-018-0438-y}.
+
+\bibitem[{Di Carlo} et~al.(2019){Di Carlo}, Arai, Goda, Huang, Lo, Nitta,
+  et~al.]{dicarlo2019comment}
+Dino {Di Carlo}, Fumihito Arai, Keisuke Goda, Tony~Jun Huang, Yu-Hwa Lo, Nao
+  Nitta, et~al.
+\newblock Comment on ``ghost cytometry''.
+\newblock \emph{Science}, 364:\penalty0 eaav1429, 2019.
+\newblock \doi{10.1126/science.aav1429}.
+
+\bibitem[Fioretto et~al.(2020)Fioretto, Mak, and {Van
+  Hentenryck}]{fioretto2020predicting}
+Ferdinando Fioretto, Terrence W.~K. Mak, and Pascal {Van Hentenryck}.
+\newblock Predicting {AC} optimal power flows: Combining deep learning and
+  lagrangian dual methods.
+\newblock In \emph{Proceedings of the AAAI Conference on Artificial
+  Intelligence}, volume~34, pages 630--637, 2020.
+\newblock \doi{10.1609/aaai.v34i01.5403}.
+
+\bibitem[Gerasimov et~al.(2022)Gerasimov, Losev, Epifanov, Rudenko,
+  Bushmarinov, Ryabov, et~al.]{gerasimov2022comment}
+Igor~S. Gerasimov, Timofey~V. Losev, Evgeny~Yu. Epifanov, Irina Rudenko,
+  Ivan~S. Bushmarinov, Alexander~A. Ryabov, et~al.
+\newblock Comment on ``pushing the frontiers of density functionals by solving
+  the fractional electron problem''.
+\newblock \emph{Science}, 377:\penalty0 eabq3385, 2022.
+\newblock \doi{10.1126/science.abq3385}.
+
+\bibitem[Gobert et~al.(2018)Gobert, Reutzel, Petrich, Nassar, and
+  Phoha]{gobert2018application}
+Christian Gobert, Edward~W. Reutzel, Jan Petrich, Abdalla~R. Nassar, and Shashi
+  Phoha.
+\newblock Application of supervised machine learning for defect detection
+  during metallic powder bed fusion additive manufacturing using high
+  resolution imaging.
+\newblock \emph{Additive Manufacturing}, 21:\penalty0 517--528, 2018.
+\newblock \doi{10.1016/j.addma.2018.04.005}.
+
+\bibitem[Granda et~al.(2018)Granda, Donina, Dragone, Long, and
+  Cronin]{granda2018controlling}
+Jaros{\l}aw~M. Granda, Liva Donina, Vincenza Dragone, De-Liang Long, and Leroy
+  Cronin.
+\newblock Controlling an organic synthesis robot with machine learning to
+  search for new reactivity.
+\newblock \emph{Nature}, 559:\penalty0 377--381, 2018.
+\newblock \doi{10.1038/s41586-018-0307-8}.
+
+\bibitem[Granda et~al.(2019)Granda, Donina, Dragone, Long, and
+  Cronin]{granda2019correction}
+Jaros{\l}aw~M. Granda, Liva Donina, Vincenza Dragone, De-Liang Long, and Leroy
+  Cronin.
+\newblock Author correction: Controlling an organic synthesis robot with
+  machine learning to search for new reactivity.
+\newblock \emph{Nature}, 570:\penalty0 E67--E69, 2019.
+\newblock \doi{10.1038/s41586-019-1218-z}.
+
+\bibitem[Johnson et~al.(2025)Johnson, Jamil, Pan, Lin, and
+  Xu]{johnson2025bayesian}
+Jason~E. Johnson, Ishat~Raihan Jamil, Liang Pan, Guang Lin, and Xianfan Xu.
+\newblock Bayesian optimization with gaussian-process-based active machine
+  learning for improvement of geometric accuracy in projection multi-photon 3d
+  printing.
+\newblock \emph{Light: Science \& Applications}, 14:\penalty0 56, 2025.
+\newblock \doi{10.1038/s41377-024-01707-8}.
+
+\bibitem[Juelsholt(2026)]{juelsholt2026continued}
+Mikkel Juelsholt.
+\newblock Continued challenges in high-throughput materials predictions:
+  {MatterGen} predicts compounds from the training dataset.
+\newblock \emph{Materials Horizons}, 13:\penalty0 5672--5679, 2026.
+\newblock \doi{10.1039/d6mh00268d}.
+
+\bibitem[Jumper et~al.(2021)Jumper, Evans, Pritzel, Green, Figurnov,
+  Ronneberger, Tunyasuvunakool, Bates, {\v{Z}}{\'i}dek, Potapenko,
+  et~al.]{jumper2021highly}
+John Jumper, Richard Evans, Alexander Pritzel, Tim Green, Michael Figurnov,
+  Olaf Ronneberger, Kathryn Tunyasuvunakool, Russ Bates, Augustin
+  {\v{Z}}{\'i}dek, Anna Potapenko, et~al.
+\newblock Highly accurate protein structure prediction with {AlphaFold}.
+\newblock \emph{Nature}, 596:\penalty0 583--589, 2021.
+\newblock \doi{10.1038/s41586-021-03819-2}.
+
+\bibitem[Kinney et~al.(2023)Kinney, Anastasiades, Authur, Beltagy, Bragg,
+  Buraczynski, Cachola, Candra, Chandrasekhar, Cohan,
+  et~al.]{kinney2023semantic}
+Rodney Kinney, Chloe Anastasiades, Russell Authur, Iz~Beltagy, Jonathan Bragg,
+  Alexandra Buraczynski, Isabel Cachola, Stefan Candra, Yoganand Chandrasekhar,
+  Arman Cohan, et~al.
+\newblock The {Semantic Scholar} open data platform.
+\newblock \emph{arXiv preprint arXiv:2301.10140}, 2023.
+
+\bibitem[Kirkpatrick et~al.(2021)Kirkpatrick, McMorrow, Turban, Gaunt, Spencer,
+  Matthews, et~al.]{kirkpatrick2021pushing}
+James Kirkpatrick, Brendan McMorrow, David H.~P. Turban, Alexander~L. Gaunt,
+  James~S. Spencer, Alexander G. D.~G. Matthews, et~al.
+\newblock Pushing the frontiers of density functionals by solving the
+  fractional electron problem.
+\newblock \emph{Science}, 374:\penalty0 1385--1389, 2021.
+\newblock \doi{10.1126/science.abj6511}.
+
+\bibitem[Klein et~al.(2018)Klein, Vianello, Hasselman, Adams, Adams, Alper,
+  Aveyard, Axt, Babalola, Bahn{\'i}k, et~al.]{klein2018many}
+Richard~A. Klein, Michelangelo Vianello, Fred Hasselman, Byron~G. Adams,
+  Reginald~B. Adams, Jr., Sinan Alper, Mark Aveyard, Jordan~R. Axt, Mayowa~T.
+  Babalola, {\v{S}}t{\v{e}}p{\'a}n Bahn{\'i}k, et~al.
+\newblock Many labs 2: Investigating variation in replicability across samples
+  and settings.
+\newblock \emph{Advances in Methods and Practices in Psychological Science},
+  1:\penalty0 443--490, 2018.
+\newblock \doi{10.1177/2515245918810225}.
+
+\bibitem[Kochkov et~al.(2024)Kochkov, Yuval, Langmore, Norgaard, Smith, Mooers,
+  Kl{\"o}wer, Lottes, Rasp, D{\"u}ben, et~al.]{kochkov2024neural}
+Dmitrii Kochkov, Janni Yuval, Ian Langmore, Peter Norgaard, Jamie Smith,
+  Griffin Mooers, Milan Kl{\"o}wer, James Lottes, Stephan Rasp, Peter
+  D{\"u}ben, et~al.
+\newblock Neural general circulation models for weather and climate.
+\newblock \emph{Nature}, 632:\penalty0 1060--1066, 2024.
+\newblock \doi{10.1038/s41586-024-07744-y}.
+
+\bibitem[Lam et~al.(2023)Lam, Sanchez-Gonzalez, Willson, Wirnsberger,
+  Fortunato, Alet, Ravuri, Ewalds, Eaton-Rosen, Hu, et~al.]{lam2023learning}
+Remi Lam, Alvaro Sanchez-Gonzalez, Matthew Willson, Peter Wirnsberger, Meire
+  Fortunato, Ferran Alet, Suman Ravuri, Timo Ewalds, Zach Eaton-Rosen, Weihua
+  Hu, et~al.
+\newblock Learning skillful medium-range global weather forecasting.
+\newblock \emph{Science}, 382:\penalty0 1416--1421, 2023.
+\newblock \doi{10.1126/science.adi2336}.
+
+\bibitem[Leeman et~al.(2024)Leeman, Liu, Stiles, Lee, Bhatt, Schoop, and
+  Palgrave]{leeman2024challenges}
+Josh Leeman, Yuhan Liu, Joseph Stiles, Scott~B. Lee, Prajna Bhatt, Leslie~M.
+  Schoop, and Robert~G. Palgrave.
+\newblock Challenges in high-throughput inorganic materials prediction and
+  autonomous synthesis.
+\newblock \emph{PRX Energy}, 3:\penalty0 011002, 2024.
+\newblock \doi{10.1103/PRXEnergy.3.011002}.
+
+\bibitem[Madani et~al.(2023)Madani, Krause, Greene, Subramanian, Mohr, Holton,
+  Olmos, Xiong, Sun, Socher, et~al.]{madani2023large}
+Ali Madani, Ben Krause, Eric~R. Greene, Subu Subramanian, Benjamin~P. Mohr,
+  James~M. Holton, Jose~Luis Olmos, Caiming Xiong, Zachary~Z. Sun, Richard
+  Socher, et~al.
+\newblock Large language models generate functional protein sequences across
+  diverse families.
+\newblock \emph{Nature Biotechnology}, 41:\penalty0 1099--1106, 2023.
+\newblock \doi{10.1038/s41587-022-01618-2}.
+
+\bibitem[Merchant et~al.(2023)Merchant, Batzner, Schoenholz, Aykol, Cheon, and
+  Cubuk]{merchant2023scaling}
+Amil Merchant, Simon Batzner, Samuel~S. Schoenholz, Muratahan Aykol, Gowoon
+  Cheon, and Ekin~Dogus Cubuk.
+\newblock Scaling deep learning for materials discovery.
+\newblock \emph{Nature}, 624:\penalty0 80--85, 2023.
+\newblock \doi{10.1038/s41586-023-06735-9}.
+
+\bibitem[Mignan and Broccardo(2019)]{mignan2019one}
+Arnaud Mignan and Marco Broccardo.
+\newblock One neuron versus deep learning in aftershock prediction.
+\newblock \emph{Nature}, 574\penalty0 (7776):\penalty0 E1--E3, 2019.
+\newblock \doi{10.1038/s41586-019-1582-8}.
+
+\bibitem[M{\"o}ller et~al.(2016)M{\"o}ller, Ruhlmann-Kleider, Leloup, Neveu,
+  Palanque-Delabrouille, Rich, Carlberg, Lidman, and
+  Pritchet]{moller2016photometric}
+A.~M{\"o}ller, V.~Ruhlmann-Kleider, C.~Leloup, J.~Neveu,
+  N.~Palanque-Delabrouille, J.~Rich, R.~Carlberg, C.~Lidman, and C.~Pritchet.
+\newblock Photometric classification of type ia supernovae in the supernova
+  legacy survey with supervised learning.
+\newblock \emph{Journal of Cosmology and Astroparticle Physics}, 2016:\penalty0
+  008, 2016.
+\newblock \doi{10.1088/1475-7516/2016/12/008}.
+
+\bibitem[Nguyen et~al.(2023)Nguyen, Brandstetter, Kapoor, Gupta, and
+  Grover]{nguyen2023climax}
+Tung Nguyen, Johannes Brandstetter, Ashish Kapoor, Jayesh~K. Gupta, and Aditya
+  Grover.
+\newblock {ClimaX}: A foundation model for weather and climate.
+\newblock In \emph{Proceedings of the 40th International Conference on Machine
+  Learning}, volume 202 of \emph{PMLR}, pages 25904--25938, 2023.
+
+\bibitem[{Open Science Collaboration}(2015)]{osc2015estimating}
+{Open Science Collaboration}.
+\newblock Estimating the reproducibility of psychological science.
+\newblock \emph{Science}, 349:\penalty0 aac4716, 2015.
+\newblock \doi{10.1126/science.aac4716}.
+
+\bibitem[Ota et~al.(2018)Ota, Horisaki, Kawamura, Ugawa, Sato, Hashimoto,
+  et~al.]{ota2018ghost}
+Sadao Ota, Ryoichi Horisaki, Yoko Kawamura, Masashi Ugawa, Issei Sato, Kazuki
+  Hashimoto, et~al.
+\newblock Ghost cytometry.
+\newblock \emph{Science}, 360:\penalty0 1246--1251, 2018.
+\newblock \doi{10.1126/science.aan0096}.
+
+\bibitem[Perol et~al.(2018)Perol, Gharbi, and Denolle]{perol2018convolutional}
+Thibaut Perol, Micha{\"e}l Gharbi, and Marine Denolle.
+\newblock Convolutional neural network for earthquake detection and location.
+\newblock \emph{Science Advances}, 4:\penalty0 e1700578, 2018.
+\newblock \doi{10.1126/sciadv.1700578}.
+
+\bibitem[Price et~al.(2025)Price, Sanchez-Gonzalez, Alet, Andersson, El-Kadi,
+  Masters, Ewalds, Stott, Mohamed, Battaglia, et~al.]{price2025probabilistic}
+Ilan Price, Alvaro Sanchez-Gonzalez, Ferran Alet, Tom~R. Andersson, Andrew
+  El-Kadi, Dominic Masters, Timo Ewalds, Jacklynn Stott, Shakir Mohamed, Peter
+  Battaglia, et~al.
+\newblock Probabilistic weather forecasting with machine learning.
+\newblock \emph{Nature}, 637:\penalty0 84--90, 2025.
+\newblock \doi{10.1038/s41586-024-08252-9}.
+
+\bibitem[Priem et~al.(2022)Priem, Piwowar, and Orr]{priem2022openalex}
+Jason Priem, Heather Piwowar, and Richard Orr.
+\newblock {OpenAlex}: A fully-open index of scholarly works, authors, venues,
+  institutions, and concepts.
+\newblock \emph{arXiv preprint arXiv:2205.01833}, 2022.
+
+\bibitem[Raccuglia et~al.(2016)Raccuglia, Elbert, Adler, Falk, Wenny, Mollo,
+  Zeller, Friedler, Schrier, and Norquist]{raccuglia2016machine}
+Paul Raccuglia, Katherine~C. Elbert, Philip D.~F. Adler, Casey Falk, Malia~B.
+  Wenny, Aurelio Mollo, Matthias Zeller, Sorelle~A. Friedler, Joshua Schrier,
+  and Alexander~J. Norquist.
+\newblock Machine-learning-assisted materials discovery using failed
+  experiments.
+\newblock \emph{Nature}, 533:\penalty0 73--76, 2016.
+\newblock \doi{10.1038/nature17439}.
+
+\bibitem[Raff(2019)]{raff2019step}
+Edward Raff.
+\newblock A step toward quantifying independently reproducible machine learning
+  research.
+\newblock In \emph{Advances in Neural Information Processing Systems},
+  volume~32, 2019.
+
+\bibitem[Rambach et~al.(2021)Rambach, Qaryan, Kewming, Ferrie, White, and
+  Romero]{rambach2021robust}
+Markus Rambach, Mahdi Qaryan, Michael Kewming, Christopher Ferrie, Andrew~G.
+  White, and Jacquiline Romero.
+\newblock Robust and efficient high-dimensional quantum state tomography.
+\newblock \emph{Physical Review Letters}, 126:\penalty0 100402, 2021.
+\newblock \doi{10.1103/physrevlett.126.100402}.
+
+\bibitem[Rasp et~al.(2018)Rasp, Pritchard, and Gentine]{rasp2018deep}
+Stephan Rasp, Michael~S. Pritchard, and Pierre Gentine.
+\newblock Deep learning to represent subgrid processes in climate models.
+\newblock \emph{Proceedings of the National Academy of Sciences}, 115:\penalty0
+  9684--9689, 2018.
+\newblock \doi{10.1073/pnas.1810286115}.
+
+\bibitem[Sader and Wulff(2019)]{sader2019reinvestigation}
+Jonathan~K. Sader and Jeremy~E. Wulff.
+\newblock Reinvestigation of a robotically revealed reaction.
+\newblock \emph{Nature}, 570:\penalty0 E54--E59, 2019.
+\newblock \doi{10.1038/s41586-019-1176-5}.
+
+\bibitem[Sanderman et~al.(2017)Sanderman, Hengl, and Fiske]{sanderman2017soil}
+Jonathan Sanderman, Tomislav Hengl, and Gregory~J. Fiske.
+\newblock Soil carbon debt of 12,000 years of human land use.
+\newblock \emph{Proceedings of the National Academy of Sciences}, 114\penalty0
+  (36):\penalty0 9575--9580, 2017.
+\newblock \doi{10.1073/pnas.1706103114}.
+
+\bibitem[Sanderman et~al.(2018)Sanderman, Hengl, and
+  Fiske]{sanderman2018correction}
+Jonathan Sanderman, Tomislav Hengl, and Gregory~J. Fiske.
+\newblock Correction for {Sanderman} et al., {Soil} carbon debt of 12,000 years
+  of human land use.
+\newblock \emph{Proceedings of the National Academy of Sciences}, 115\penalty0
+  (7):\penalty0 E1700, 2018.
+\newblock \doi{10.1073/pnas.1800925115}.
+
+\bibitem[Savit et~al.(2025)Savit, Sahu, Shukla, Xiong, and
+  Ramprasad]{savit2025polybart}
+Anagha Savit, Harikrishna Sahu, Shivank~S. Shukla, Wei Xiong, and Rampi
+  Ramprasad.
+\newblock {polyBART}: A chemical linguist for polymer property prediction and
+  generative design.
+\newblock In \emph{Findings of the Association for Computational Linguistics:
+  EMNLP 2025}, pages 12104--12119, 2025.
+\newblock \doi{10.18653/v1/2025.findings-emnlp.647}.
+
+\bibitem[Sayers et~al.(2022)Sayers, Bolton, Brister, Canese, Chan, Comeau,
+  Connor, Funk, Kelly, Kim, et~al.]{sayers2022database}
+Eric~W. Sayers, Evan~E. Bolton, J.~Rodney Brister, Kathi Canese, Jessica Chan,
+  Donald~C. Comeau, Ryan Connor, Kathryn Funk, Chris Kelly, Sunghwan Kim,
+  et~al.
+\newblock Database resources of the {National Center for Biotechnology
+  Information}.
+\newblock \emph{Nucleic Acids Research}, 50:\penalty0 D20--D26, 2022.
+\newblock \doi{10.1093/nar/gkab1112}.
+
+\bibitem[Scime and Beuth(2018)]{scime2018multi}
+Luke Scime and Jack Beuth.
+\newblock A multi-scale convolutional neural network for autonomous anomaly
+  detection and classification in a laser powder bed fusion additive
+  manufacturing process.
+\newblock \emph{Additive Manufacturing}, 24:\penalty0 273--286, 2018.
+\newblock \doi{10.1016/j.addma.2018.09.034}.
+
+\bibitem[Shallue and Vanderburg(2018)]{shallue2018identifying}
+Christopher~J. Shallue and Andrew Vanderburg.
+\newblock Identifying exoplanets with deep learning: A five-planet resonant
+  chain around {Kepler-80} and an eighth planet around {Kepler-90}.
+\newblock \emph{The Astronomical Journal}, 155:\penalty0 94, 2018.
+\newblock \doi{10.3847/1538-3881/aa9e09}.
+
+\bibitem[Shevchik et~al.(2024)Shevchik, Wrobel, {Le Quang}, Pandiyan, Hoffmann,
+  Leinenbach, and Wasmer]{shevchik2024unsupervised}
+S.~Shevchik, R.~Wrobel, T.~{Le Quang}, V.~Pandiyan, P.~Hoffmann, C.~Leinenbach,
+  and K.~Wasmer.
+\newblock Unsupervised quality monitoring of metal additive manufacturing using
+  bayesian adaptive resonance.
+\newblock \emph{Heliyon}, 10:\penalty0 e32656, 2024.
+\newblock \doi{10.1016/j.heliyon.2024.e32656}.
+
+\bibitem[Shields et~al.(2021)Shields, Stevens, Li, Parasram, Damani, Alvarado,
+  Janey, Adams, and Doyle]{shields2021bayesian}
+Benjamin~J. Shields, Jason Stevens, Jun Li, Marvin Parasram, Farhan Damani,
+  Jesus I.~Martinez Alvarado, Jacob~M. Janey, Ryan~P. Adams, and Abigail~G.
+  Doyle.
+\newblock Bayesian reaction optimization as a tool for chemical synthesis.
+\newblock \emph{Nature}, 590:\penalty0 89--96, 2021.
+\newblock \doi{10.1038/s41586-021-03213-y}.
+
+\bibitem[Siegel et~al.(2024)Siegel, Kapoor, Nadgir, Stroebl, and
+  Narayanan]{siegel2024core}
+Zachary~S. Siegel, Sayash Kapoor, Nitya Nadgir, Benedikt Stroebl, and Arvind
+  Narayanan.
+\newblock {CORE-Bench}: Fostering the credibility of published research through
+  a computational reproducibility agent benchmark.
+\newblock \emph{arXiv preprint arXiv:2409.11363}, 2024.
+
+\bibitem[Starace et~al.(2025)Starace, Jaffe, Sherburn, Aung, Chan, Maksin,
+  Dias, Mays, Kinsella, Thompson, Heidecke, Glaese, and
+  Patwardhan]{starace2025paperbench}
+Giulio Starace, Oliver Jaffe, Dane Sherburn, James Aung, Jun~Shern Chan, Leon
+  Maksin, Rachel Dias, Evan Mays, Benjamin Kinsella, Wyatt Thompson, Johannes
+  Heidecke, Amelia Glaese, and Tejal Patwardhan.
+\newblock {PaperBench}: Evaluating {AI}'s ability to replicate {AI} research.
+\newblock In \emph{Proceedings of the 42nd International Conference on Machine
+  Learning}, volume 267 of \emph{PMLR}, pages 56843--56873, 2025.
+
+\bibitem[Stokes et~al.(2020{\natexlab{a}})Stokes, Yang, Swanson, Jin,
+  Cubillos-Ruiz, Donghia, MacNair, French, Carfrae, Bloom-Ackermann,
+  et~al.]{stokes2020a}
+Jonathan~M. Stokes, Kevin Yang, Kyle Swanson, Wengong Jin, Andres
+  Cubillos-Ruiz, Nina~M. Donghia, Craig~R. MacNair, Shawn French, Lindsey~A.
+  Carfrae, Zohar Bloom-Ackermann, et~al.
+\newblock A deep learning approach to antibiotic discovery.
+\newblock \emph{Cell}, 180:\penalty0 688--702.e13, 2020{\natexlab{a}}.
+\newblock \doi{10.1016/j.cell.2020.01.021}.
+
+\bibitem[Stokes et~al.(2020{\natexlab{b}})Stokes, Yang, Swanson, Jin,
+  Cubillos-Ruiz, Donghia, MacNair, French, Carfrae, Bloom-Ackermann,
+  et~al.]{stokes2020b}
+Jonathan~M. Stokes, Kevin Yang, Kyle Swanson, Wengong Jin, Andres
+  Cubillos-Ruiz, Nina~M. Donghia, Craig~R. MacNair, Shawn French, Lindsey~A.
+  Carfrae, Zohar Bloom-Ackermann, et~al.
+\newblock A deep learning approach to antibiotic discovery.
+\newblock \emph{Cell}, 181:\penalty0 475--483, 2020{\natexlab{b}}.
+\newblock \doi{10.1016/j.cell.2020.04.001}.
+
+\bibitem[Szymanski et~al.(2023)Szymanski, Rendy, Fei, Kumar, He, Milsted,
+  McDermott, Gallant, Cubuk, Merchant, et~al.]{szymanski2023autonomous}
+Nathan~J. Szymanski, Bernardus Rendy, Yuxing Fei, Rishi~E. Kumar, Tanjin He,
+  David Milsted, Matthew~J. McDermott, Max Gallant, Ekin~Dogus Cubuk, Amil
+  Merchant, et~al.
+\newblock An autonomous laboratory for the accelerated synthesis of inorganic
+  materials.
+\newblock \emph{Nature}, 624:\penalty0 86--91, 2023.
+\newblock \doi{10.1038/s41586-023-06734-w}.
+
+\bibitem[Szymanski et~al.(2026)Szymanski, Rendy, Fei, Kumar, He, Milsted,
+  McDermott, Gallant, Cubuk, Merchant, et~al.]{szymanski2026correction}
+Nathan~J. Szymanski, Bernardus Rendy, Yuxing Fei, Rishi~E. Kumar, Tanjin He,
+  David Milsted, Matthew~J. McDermott, Max Gallant, Ekin~Dogus Cubuk, Amil
+  Merchant, et~al.
+\newblock Author correction: An autonomous laboratory for the accelerated
+  synthesis of inorganic materials.
+\newblock \emph{Nature}, 650:\penalty0 E1, 2026.
+\newblock \doi{10.1038/s41586-025-09992-y}.
+
+\bibitem[Terwilliger et~al.(2024)Terwilliger, Liebschner, Croll, Williams,
+  McCoy, Poon, Afonine, Oeffner, Richardson, Read,
+  et~al.]{terwilliger2024alphafold}
+Thomas~C. Terwilliger, Dorothee Liebschner, Tristan~I. Croll, Christopher~J.
+  Williams, Airlie~J. McCoy, Billy~K. Poon, Pavel~V. Afonine, Robert~D.
+  Oeffner, Jane~S. Richardson, Randy~J. Read, et~al.
+\newblock {AlphaFold} predictions are valuable hypotheses and accelerate but do
+  not replace experimental structure determination.
+\newblock \emph{Nature Methods}, 21:\penalty0 110--116, 2024.
+\newblock \doi{10.1038/s41592-023-02087-4}.
+
+\bibitem[{The Center for Scientific Integrity}(2026)]{retractionwatch2026}
+{The Center for Scientific Integrity}.
+\newblock The {Retraction Watch} database, 2026.
+\newblock Distributed by Crossref; snapshot of 21 December 2026, 74,813
+  records.
+
+\bibitem[{The Europe PMC Consortium}(2015)]{europepmc2015}
+{The Europe PMC Consortium}.
+\newblock {Europe PMC}: a full-text literature database for the life sciences
+  and platform for innovation.
+\newblock \emph{Nucleic Acids Research}, 43:\penalty0 D1042--D1048, 2015.
+\newblock \doi{10.1093/nar/gku1061}.
+
+\bibitem[Tyner et~al.(2026)Tyner, Abatayo, Daley, Field, Fox, Haber, Hahn,
+  Struhl, Mawhinney, Miske, et~al.]{tyner2026investigating}
+Andrew Tyner, Anna~Lou Abatayo, Mason Daley, Samuel Field, Nicholas Fox,
+  Noah~A. Haber, Krystal~M. Hahn, Melissa~Kline Struhl, Brinna Mawhinney,
+  Olivia Miske, et~al.
+\newblock Investigating the replicability of the social and behavioural
+  sciences.
+\newblock \emph{Nature}, 652:\penalty0 143--150, 2026.
+\newblock \doi{10.1038/s41586-025-10078-y}.
+
+\bibitem[Visser et~al.(2022)Visser, Bosma, and Postma]{visser2022exoplanet}
+Koko Visser, Bas Bosma, and Eric Postma.
+\newblock Exoplanet detection with {Genesis}.
+\newblock \emph{Journal of Astronomical Instrumentation}, 11:\penalty0 2250011,
+  2022.
+\newblock \doi{10.1142/S2251171722500118}.
+
+\bibitem[Walters and Murcko(2020)]{walters2020assessing}
+W.~Patrick Walters and Mark Murcko.
+\newblock Assessing the impact of generative {AI} on medicinal chemistry.
+\newblock \emph{Nature Biotechnology}, 38:\penalty0 143--145, 2020.
+\newblock \doi{10.1038/s41587-020-0418-2}.
+
+\bibitem[Weimer et~al.(2016)Weimer, Scholz-Reiter, and
+  Shpitalni]{weimer2016design}
+Daniel Weimer, Bernd Scholz-Reiter, and Moshe Shpitalni.
+\newblock Design of deep convolutional neural network architectures for
+  automated feature extraction in industrial inspection.
+\newblock \emph{CIRP Annals}, 65:\penalty0 417--420, 2016.
+\newblock \doi{10.1016/j.cirp.2016.04.072}.
+
+\bibitem[Wong et~al.(2024)Wong, Zheng, Valeri, Donghia, Anahtar, Omori, Li,
+  Cubillos-Ruiz, Krishnan, Jin, et~al.]{wong2024discovery}
+Felix Wong, Erica~J. Zheng, Jacqueline~A. Valeri, Nina~M. Donghia, Melis~N.
+  Anahtar, Satotaka Omori, Alicia Li, Andres Cubillos-Ruiz, Aarti Krishnan,
+  Wengong Jin, et~al.
+\newblock Discovery of a structural class of antibiotics with explainable deep
+  learning.
+\newblock \emph{Nature}, 626:\penalty0 177--185, 2024.
+\newblock \doi{10.1038/s41586-023-06887-8}.
+
+\bibitem[Xiao et~al.(2023)Xiao, Liu, Wang, Long, Cao, Huang,
+  et~al.]{xiao2023adaptive}
+Hua Xiao, Zhongjie Liu, Nan Wang, Qiming Long, Shuo Cao, Guizhou Huang, et~al.
+\newblock Adaptive and maladaptive introgression in grapevine domestication.
+\newblock \emph{Proceedings of the National Academy of Sciences}, 120:\penalty0
+  e2222041120, 2023.
+\newblock \doi{10.1073/pnas.2222041120}.
+
+\bibitem[Zeni et~al.(2025)Zeni, Pinsler, Z{\"u}gner, Fowler, Horton, Fu, Wang,
+  Shysheya, Crabb{\'e}, Ueda, et~al.]{zeni2025generative}
+Claudio Zeni, Robert Pinsler, Daniel Z{\"u}gner, Andrew Fowler, Matthew Horton,
+  Xiang Fu, Zilong Wang, Aliaksandra Shysheya, Jonathan Crabb{\'e}, Shoko Ueda,
+  et~al.
+\newblock A generative model for inorganic materials design.
+\newblock \emph{Nature}, 639:\penalty0 624--632, 2025.
+\newblock \doi{10.1038/s41586-025-08628-5}.
+
+\bibitem[Zhavoronkov et~al.(2019)Zhavoronkov, Ivanenkov, Aliper, Veselov,
+  Aladinskiy, Aladinskaya, Terentiev, Polykovskiy, Kuznetsov, Asadulaev,
+  et~al.]{zhavoronkov2019deep}
+Alex Zhavoronkov, Yan~A. Ivanenkov, Alex Aliper, Mark~S. Veselov, Vladimir~A.
+  Aladinskiy, Anastasiya~V. Aladinskaya, Victor~A. Terentiev, Daniil~A.
+  Polykovskiy, Maksim~D. Kuznetsov, Arip Asadulaev, et~al.
+\newblock Deep learning enables rapid identification of potent {DDR1} kinase
+  inhibitors.
+\newblock \emph{Nature Biotechnology}, 37:\penalty0 1038--1040, 2019.
+\newblock \doi{10.1038/s41587-019-0224-x}.
+
+\bibitem[Zhong et~al.(2020)Zhong, Tran, Min, Wang, Wang, Dinh, {De Luna}, Yu,
+  Rasouli, Brodersen, et~al.]{zhong2020accelerated}
+Miao Zhong, Kevin Tran, Yimeng Min, Chuanhao Wang, Ziyun Wang, Cao-Thang Dinh,
+  Phil {De Luna}, Zongqian Yu, Armin~Sedighian Rasouli, Peter Brodersen, et~al.
+\newblock Accelerated discovery of {CO2} electrocatalysts using active machine
+  learning.
+\newblock \emph{Nature}, 581:\penalty0 178--183, 2020.
+\newblock \doi{10.1038/s41586-020-2242-8}.
+
+\end{thebibliography}

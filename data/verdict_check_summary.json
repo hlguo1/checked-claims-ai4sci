@@ -1,0 +1,12 @@
+{
+  "target_studies": 777,
+  "total_dedup_candidates": 3608,
+  "by_primary_route": {
+    "citing_screen": 3373,
+    "pubmed": 142,
+    "letter_route": 64,
+    "crossref": 29
+  },
+  "to_stage1_screen": 3490,
+  "direct_to_stage2": 118
+}

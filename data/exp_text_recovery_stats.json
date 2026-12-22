@@ -1,0 +1,14 @@
+{
+  "stage2_total": 280,
+  "inspected": 132,
+  "linked_notices_total": 73,
+  "linked_notices_recovered": 72,
+  "total_recovered": 90,
+  "by_source": {
+    "pmc_xml": 80,
+    "unpaywall_pdf": 5,
+    "openalex": 3,
+    "pubmed": 2
+  },
+  "collisions_skipped": 0
+}

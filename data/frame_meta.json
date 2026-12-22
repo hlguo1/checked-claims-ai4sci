@@ -1,0 +1,20 @@
+{
+  "query_date": "2026-12-21",
+  "meta_count": 1915,
+  "unique_works": 1915,
+  "duplicates_dropped": 0,
+  "sample_size": 1279,
+  "completion_size": 636,
+  "frame_ids_sha256": "4091cc2c20eaa7d781564957d040ba4cc4a4a7085760a7c8e361e3a862de2fc9",
+  "seed": 20261114,
+  "venue_counts": {
+    "Science": 263,
+    "PNAS": 753,
+    "Nature": 474,
+    "Science Advances": 362,
+    "Cell": 63
+  },
+  "missing_oa_abstract_sample": 328,
+  "missing_oa_abstract_completion": 153,
+  "openalex_cost_usd_this_run": 0.01
+}

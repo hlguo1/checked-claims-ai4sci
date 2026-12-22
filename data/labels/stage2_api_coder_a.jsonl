@@ -1,0 +1,396 @@
+{"id":"VC_00002","verdict":"neither","rationale":"Preprint on Research Square (not peer-reviewed) with truncated text comparing PLMs and homology search broadly without reporting CLEAN's specific result."}
+{"id":"VC_00006","verdict":"neither","rationale":"Candidate text is empty and the title addresses PINN training failures generally rather than specifically disputing HFM's headline claim."}
+{"id":"VC_00009","verdict":"neither","rationale":"Discusses general PINN optimization failure modes on convection, reaction, and diffusion problems and proposes fixes rather than disputing HFM's headline claim."}
+{"id":"VC_00052","verdict":"neither","rationale":"Candidate text is empty and the neutral title does not indicate any dispute or confirmation of the headline claim."}
+{"id":"VC_00055","verdict":"neither","rationale":"Presents a general ML reproducibility case study in materials informatics without stating whether the target study's headline claim was confirmed or refuted."}
+{"id":"VC_00078","verdict":"critique","rationale":"Peer-reviewed Protein Science study testing AlphaFold2 on 98 fold-switching proteins finds it misses the second conformation in 94% of predictions while reporting moderate-to-high confidence on 74% of fold-switching residues."}
+{"id":"VC_00176","verdict":"neither","rationale":"Non-peer-reviewed Zenodo paper proposing a deterministic computation framework beyond accuracy without disputing AlphaFold's headline accuracy claim."}
+{"id":"VC_00251","verdict":"confirmation_partial","rationale":"Evaluates AlphaFold predictions against experimental crystallographic maps and finds close matches in many cases alongside global and local discrepancies even for very high-confidence predictions."}
+{"id":"VC_00345","verdict":"neither","rationale":"bioRxiv preprint (not peer-reviewed) evaluating folding pathways rather than AlphaFold's static 3D structure prediction claim."}
+{"id":"VC_00356","verdict":"neither","rationale":"bioRxiv preprint (not peer-reviewed) testing inter-tool agreement of four folding tools on novel cancer fusion proteins rather than replicating or critiquing AlphaFold's headline claim."}
+{"id":"VC_00380","verdict":"neither","rationale":"Single-protein experimental study finding discrepancies with the authors' own exploratory AlphaFold-predicted NS4B oligomer model rather than disputing AlphaFold's headline monomer prediction claim."}
+{"id":"VC_00381","verdict":"neither","rationale":"Non-peer-reviewed Zenodo note reanalyzing a Smithian Fold Theory ubiquitin prediction rather than disputing or confirming AlphaFold."}
+{"id":"VC_00385","verdict":"neither","rationale":"Empty-text reply on an unrelated topic regarding automation of epidemiology."}
+{"id":"VC_00430","verdict":"neither","rationale":"Evaluates ML conformational sampling and scoring functions for rigid protein-protein docking rather than AlphaFold's sequence-to-structure headline claim."}
+{"id":"VC_00443","verdict":"neither","rationale":"Audits PDB lysozyme crystal structure refinement quality to prevent unrefined entries from entering AI training sets without testing AlphaFold's claim."}
+{"id":"VC_00448","verdict":"confirmation_partial","rationale":"Compares AlphaFold2 against community standard cryoEM maps and viral case studies, finding it yields reasonably accurate models but also incorrect structures and pitfalls without experimental validation."}
+{"id":"VC_00479","verdict":"neither","rationale":"Benchmarks existing protein side-chain packing methods failing to generalize to AlphaFold backbones rather than disputing AlphaFold's headline claim."}
+{"id":"VC_00490","verdict":"neither","rationale":"bioRxiv preprint (not peer-reviewed) introducing a mutation-induced structural change benchmark without disputing or confirming AlphaFold's headline claim."}
+{"id":"VC_00595","verdict":"critique","rationale":"Peer-reviewed study adversarially testing AlphaFold across 200 proteins shows structural invariance to large mutations and deletions, unreliable confidence metrics, and suspected reliance on memorized templates."}
+{"id":"VC_00620","verdict":"neither","rationale":"Candidate text is empty, so there is no evidence of whether this Nature item is peer-reviewed or specifically disputes the target paper's headline claim."}
+{"id":"VC_00621","verdict":"neither","rationale":"Letter agreeing AlphaFold's prediction accuracy is far superior to prior methods while disagreeing only with H. H. Thorp's editorial claim that protein folding is solved."}
+{"id":"VC_00622","verdict":"neither","rationale":"Empty-text molecular simulation study targeting monkeypox and variola virus F13 with tecovirimat, unrelated to AlphaFold's claim."}
+{"id":"VC_00623","verdict":"neither","rationale":"Evaluates protein stability predictors such as FoldX and Rosetta against deep mutational scans rather than AlphaFold's headline claim."}
+{"id":"VC_00624","verdict":"neither","rationale":"Empty-text applied study using protein structure prediction and drug screening on the monkeypox virus proteome."}
+{"id":"VC_00625","verdict":"neither","rationale":"Empty-text clinical report on monkeypox treatment, unrelated to AlphaFold's headline claim."}
+{"id":"VC_00626","verdict":"neither","rationale":"Empty-text item positively discussing AlphaFold as an emerging tool for oral cancer drug development."}
+{"id":"VC_00627","verdict":"neither","rationale":"Empty-text study of interferon-beta and antiviral synergism against SARS-CoV-2 variants, unrelated to AlphaFold."}
+{"id":"VC_00628","verdict":"neither","rationale":"Empty-text report of a single protein complex crystal structure showing a flipped binding mode versus an AlphaFold2 prediction, not disputing the headline claim."}
+{"id":"VC_00629","verdict":"neither","rationale":"Molecular docking correspondence regarding G-quadruplex ligands and c-FOS in lung cancer, unrelated to AlphaFold."}
+{"id":"VC_00630","verdict":"neither","rationale":"Empty-text item about AlphaMissense missense variant interpretation rather than AlphaFold's headline claim."}
+{"id":"VC_00631","verdict":"neither","rationale":"Empty-text letter posing a question about AlphaFold in psychiatric drug discovery with no evidence disputing the headline claim."}
+{"id":"VC_00632","verdict":"neither","rationale":"Author reply to Absalom et al. regarding an unrelated ion-channel variant pathogenicity study."}
+{"id":"VC_00633","verdict":"neither","rationale":"Empty-text commentary on AI in retroperitoneal sarcoma diagnosis, unrelated to AlphaFold."}
+{"id":"VC_00634","verdict":"neither","rationale":"Empty-text authors' reply on an unrelated One Health spillover prediction topic."}
+{"id":"VC_00642","verdict":"neither","rationale":"Conceptual paper proposing new graph attention variants beyond mean aggregation without testing or disputing the target study's headline claim."}
+{"id":"VC_00659","verdict":"neither","rationale":"General decision-theoretic framework for experimental value in autonomous materials discovery that does not dispute BEAR's headline claim."}
+{"id":"VC_00681","verdict":"neither","rationale":"Empty-text study on complement activation-related subtyping in ccRCC, unrelated to the target study's stemness claim."}
+{"id":"VC_00683","verdict":"critique","rationale":"Peer-reviewed Science Comment stating that Ota et al.'s experiments and results are insufficient to support the ghost cytometry imaging and sorting claims."}
+{"id":"VC_00684","verdict":"neither","rationale":"Authors' reply defending the ghost cytometry study against Di Carlo et al.'s comment."}
+{"id":"VC_00690","verdict":"neither","rationale":"arXiv preprint (not peer-reviewed) evaluating positional regulatory logic in other genomic language models rather than the target study's variant-effect claim."}
+{"id":"VC_00710","verdict":"neither","rationale":"Empty-text commentary on AI in urology generally with no evidence disputing or confirming P-NET's headline claim."}
+{"id":"VC_00718","verdict":"neither","rationale":"Empty-text erratum notice with no text showing it changes, withdraws, or rescopes the headline claim, and it is not a retraction or EoC."}
+{"id":"VC_00725","verdict":"neither","rationale":"General decision-theoretic framework on predictive uncertainty in autonomous materials discovery that does not dispute the target reaction optimization claim."}
+{"id":"VC_00737","verdict":"neither","rationale":"Revisits four physics-based structural descriptors in metallic glasses rather than testing or disputing the target study's ML softness claim."}
+{"id":"VC_00755","verdict":"neither","rationale":"bioRxiv preprint (not peer-reviewed) evaluating assay reliability across 19 predictors without naming or directly critiquing the target study."}
+{"id":"VC_00756","verdict":"neither","rationale":"bioRxiv preprint (not peer-reviewed) benchmarking five splicing predictors to highlight a shared exon-interior blind spot."}
+{"id":"VC_00786","verdict":"neither","rationale":"Empty-text author response regarding an unrelated CALM1 polymorphism study in degenerative cervical myelopathy."}
+{"id":"VC_00797","verdict":"neither","rationale":"Letter discussing TDP-43 pathology and cryptic exons in Alzheimer's disease without disputing or testing the target study's claim."}
+{"id":"VC_00798","verdict":"neither","rationale":"Empty-text correspondence concerning a different paper by Pitsava et al."}
+{"id":"VC_00801","verdict":"neither","rationale":"Shows two oncogene-derived epitopes fail direct MHC-II presentation on HNSCC and PDAC tumor cells without disputing the existence or immunity role of cytolytic CD4 T cells."}
+{"id":"VC_00816","verdict":"neither","rationale":"Empty-text Trends in Cognitive Sciences item with a broad title and no evidence specifically disputing the target study's headline claim."}
+{"id":"VC_00818","verdict":"neither","rationale":"Supportive conference paper predicting human EEG responses to naturalistic videos from a self-supervised video DNN rather than critiquing or replicating the primate ventral-stream comparison."}
+{"id":"VC_00819","verdict":"neither","rationale":"Empty-text Author Correction notice with no text showing it changes, withdraws, or rescopes the headline claim, and it is not a retraction or EoC."}
+{"id":"VC_00820","verdict":"neither","rationale":"arXiv preprint (not peer-reviewed) benchmarking decadal climate emulation rather than disputing medium-range global weather forecasting."}
+{"id":"VC_00824","verdict":"neither","rationale":"arXiv preprint (not peer-reviewed) evaluating ML weather models on mesoscale tornado-favorable convective environments rather than replicating or critiquing global medium-range forecasting."}
+{"id":"VC_00850","verdict":"neither","rationale":"Commentary discussing Baxter et al.'s tests of AI climate models and low-frequency variability rather than disputing medium-range global weather forecasting."}
+{"id":"VC_00872","verdict":"neither","rationale":"Invited review surveying deep learning in single-molecule microscopy without testing or disputing BGnet's headline claim."}
+{"id":"VC_00877","verdict":"neither","rationale":"Empty-text correction notice with no text showing it changes, withdraws, or rescopes the headline claim, and it is not a retraction or EoC."}
+{"id":"VC_00878","verdict":"critique","rationale":"Peer-reviewed PNAS letter arguing that Xiao et al.'s inclusion of highly admixed genotypes prevents attributing introgression to early grapevine domestication and migration."}
+{"id":"VC_00879","verdict":"neither","rationale":"Author reply to Blanco-Pastor (with corrupted unrelated snippet text)."}
+{"id":"VC_00883","verdict":"neither","rationale":"Correction notice has no text, so it cannot be verified as affecting the headline claim rather than being a minor erratum."}
+{"id":"VC_00888","verdict":"neither","rationale":"Critiques a different paper (Scully et al. 2021 on corn ethanol carbon intensity), not the target soil carbon debt study."}
+{"id":"VC_00927","verdict":"neither","rationale":"Preprint analyzing the 2026 Iran conflict dust event rather than testing or critiquing the target Los Angeles COVID-19 study."}
+{"id":"VC_00947","verdict":"neither","rationale":"Author Correction notice has empty text, so it cannot be distinguished from a minor erratum."}
+{"id":"VC_00964","verdict":"neither","rationale":"General opinion essay on replication failures in biology without evaluating or critiquing the target study's headline claim."}
+{"id":"VC_00967","verdict":"neither","rationale":"arXiv preprint evaluating ENSO predictability in the SamudrACE emulator rather than testing the target study's CNN model."}
+{"id":"VC_00979","verdict":"neither","rationale":"Empty-text article whose title concerns GCM seasonal precipitation forecasts rather than evaluating the target deep-learning ENSO study."}
+{"id":"VC_00983","verdict":"neither","rationale":"Independent study of non-vertebrate tektins in Lygus hesperus that does not test or refute the target mouse/human DMT structural claims."}
+{"id":"VC_00995","verdict":"neither","rationale":"No candidate text is provided, and the title indicates a broad battery-lifetime prediction topic rather than a direct check of the target study."}
+{"id":"VC_01011","verdict":"neither","rationale":"Tests α4-α5 dimerization mutations in oncogenic RAS rather than checking the target study's multiscale modeling of lipid-dependent KRAS dynamics."}
+{"id":"VC_01032","verdict":"neither","rationale":"Empty candidate text; title suggests a future projection study rather than verifying or critiquing the target paper's headline claim."}
+{"id":"VC_01033","verdict":"neither","rationale":"SSRN preprint with empty text provides no evidence of the direction or substance of any check on the target study."}
+{"id":"VC_01038","verdict":"neither","rationale":"News or commentary-style highlight title in Nature with empty text rather than a substantive verification or critique."}
+{"id":"VC_01039","verdict":"neither","rationale":"Short news or highlight title in Nature Methods with no text provides no substantive check of the target claim."}
+{"id":"VC_01077","verdict":"neither","rationale":"Correction notice contains no text, so it cannot be determined whether it affects the headline claim or is a minor erratum."}
+{"id":"VC_01078","verdict":"neither","rationale":"Commentary-style title in PNAS with empty text provides no substantive verification, critique, or correction."}
+{"id":"VC_01081","verdict":"neither","rationale":"News-style highlight title in Nature with no text does not represent a substantive check, critique, or correction."}
+{"id":"VC_01089","verdict":"correction","rationale":"Author Correction reports a substantive data processing error affecting Fig. 3e and Extended Data Table 2."}
+{"id":"VC_01090","verdict":"neither","rationale":"Research-highlight title in Nature Reviews Genetics with empty text; news summaries are coded neither."}
+{"id":"VC_01091","verdict":"neither","rationale":"News or highlight title in Nature Biomedical Engineering with empty text provides no substantive check of the target claim."}
+{"id":"VC_01093","verdict":"neither","rationale":"Perspective highlight summarizing Wu et al. [1] and citing ML studies [2,3] rather than reporting a new check of the target study."}
+{"id":"VC_01096","verdict":"neither","rationale":"Preprint extending ML analysis to future fault frictional behavior windows rather than replicating or critiquing the target Kaggle competition study."}
+{"id":"VC_01097","verdict":"neither","rationale":"arXiv preprint investigating future fault frictional behavior prediction rather than replicating or critiquing the target Kaggle competition study."}
+{"id":"VC_01103","verdict":"neither","rationale":"News-style highlight title in Nature with no text; news items are coded neither."}
+{"id":"VC_01104","verdict":"neither","rationale":"Nature Reviews Nephrology highlight summarizing the target paper and a companion study, not an independent check or critique."}
+{"id":"VC_01105","verdict":"neither","rationale":"Empty-text Kidney International commentary-style title provides no substantive check, critique, or correction of the target study."}
+{"id":"VC_01108","verdict":"neither","rationale":"News-style highlight title in Nature with empty text does not represent a substantive check, critique, or correction."}
+{"id":"VC_01109","verdict":"neither","rationale":"Same-issue Cell Preview summarizing the target paper rather than independently testing, critiquing, or correcting it."}
+{"id":"VC_01110","verdict":"neither","rationale":"Current Biology news dispatch summarizing two new papers rather than conducting an independent check or critique."}
+{"id":"VC_01111","verdict":"neither","rationale":"Investigates embedding stability in predictive models of mouse visual cortex rather than checking the target monkey IT image-evolution study."}
+{"id":"VC_01115","verdict":"neither","rationale":"Data-availability letter objecting to missing atomic coordinates and trajectories without challenging the validity of the mechanistic headline claim."}
+{"id":"VC_01116","verdict":"neither","rationale":"Author reply addressing coordinate and trajectory sharing; replies are coded neither."}
+{"id":"VC_01119","verdict":"neither","rationale":"arXiv preprint on SQ-access dequantization vs. quantum state inputs that does not test or critique the target study's headline theorem."}
+{"id":"VC_01123","verdict":"neither","rationale":"Introduces a general convective cell-tracking evaluation framework without reporting a critique or confirmation of NowcastNet's headline claim."}
+{"id":"VC_01128","verdict":"neither","rationale":"Nature News & Views-style title with empty text; news highlights are coded neither."}
+{"id":"VC_01158","verdict":"neither","rationale":"Research Square preprint benchmarking GPT-5.1 on a different colloidal catalysis task rather than directly testing Coscientist's claims."}
+{"id":"VC_01182","verdict":"neither","rationale":"Addendum has empty text and is not a retraction or EoC, so no correction to the headline claim is evidenced."}
+{"id":"VC_01183","verdict":"neither","rationale":"Author Correction has empty text, so it cannot be verified as affecting the headline claim rather than being a minor erratum."}
+{"id":"VC_01184","verdict":"neither","rationale":"Nature news/highlight title with no text; news pieces are coded neither."}
+{"id":"VC_01185","verdict":"neither","rationale":"Editorial/news-style title in Nature with empty text provides no substantive scientific critique of the headline claim."}
+{"id":"VC_01189","verdict":"neither","rationale":"arXiv preprint by the original authors defending their study against critics rather than an independent critique or verification."}
+{"id":"VC_01198","verdict":"neither","rationale":"Field-wide audit of 50 PLBAP models (2021–2024) without stating whether PerSpect ML was audited or what outcome it received."}
+{"id":"VC_01203","verdict":"neither","rationale":"Duplicate entry of the target study itself rather than a post-publication check."}
+{"id":"VC_01204","verdict":"neither","rationale":"Perspective/highlight-style title in Biochemistry with empty text provides no check, critique, or correction."}
+{"id":"VC_01214","verdict":"neither","rationale":"Research Square preprint analyzing atom-level attribution agreement across seeds rather than checking the target study's halicin discovery claim."}
+{"id":"VC_01226","verdict":"neither","rationale":"Candidate text is empty, so it is impossible to tell whether the study confirmed, partially confirmed, or refuted halicin's activity against M. tuberculosis."}
+{"id":"VC_01227","verdict":"neither","rationale":"Unrelated observational study of gender and ethnic disparities in BMJ letters to the editor."}
+{"id":"VC_01228","verdict":"neither","rationale":"Erratum notice has empty text, so it cannot be distinguished from a minor typo or formatting fix."}
+{"id":"VC_01229","verdict":"critique","rationale":"Formal Science Technical Comment arguing Ahneman et al.'s design fails to distinguish chemical-feature models from random-feature controls."}
+{"id":"VC_01231","verdict":"neither","rationale":"Original authors' response defending their paper against a Technical Comment; replies are coded neither."}
+{"id":"VC_01234","verdict":"neither","rationale":"General review of challenges in ML reaction yield prediction without specifically critiquing the target study's headline claim."}
+{"id":"VC_01235","verdict":"neither","rationale":"Comment critiquing a different paper (van Gerwen et al. 2022 on reaction barrier heights), not the target study."}
+{"id":"VC_01237","verdict":"neither","rationale":"General methods paper addressing imbalanced yield distributions rather than checking or critiquing the target study's headline claim."}
+{"id":"VC_01240","verdict":"neither","rationale":"arXiv preprint benchmarking decadal climate emulation across AIMIP models rather than checking GraphCast's 10-day weather forecasting claim."}
+{"id":"VC_01289","verdict":"neither","rationale":"Minor publisher correction fixing only chemical structure formatting in Fig. 5, with no impact on the headline claim."}
+{"id":"VC_01290","verdict":"correction","rationale":"Author Correction fixes misidentification of compound 22, requiring substantive changes to Fig. 5, Extended Data Fig. 2, and the main text."}
+{"id":"VC_01291","verdict":"neither","rationale":"Candidate text is empty, so packet text does not show whether this item critiques, corrects, or confirms the target claim."}
+{"id":"VC_01298","verdict":"neither","rationale":"General conceptual article on governance rules for self-driving labs rather than a check or critique of the target study."}
+{"id":"VC_01302","verdict":"neither","rationale":"Empty candidate text and a review-style title provide no evidence of a check, critique, or correction of the target AIV study."}
+{"id":"VC_01308","verdict":"neither","rationale":"arXiv preprint evaluating general reproducibility of revPBE-D3 DFT liquid-water simulations rather than directly testing the target study's vdW-anomaly claim."}
+{"id":"VC_01313","verdict":"neither","rationale":"Empty candidate text and a title about first-principles vdW corrections provide no evidence of checking or critiquing the target water NN-potential study."}
+{"id":"VC_01316","verdict":"neither","rationale":"Analyzes band gap prediction errors in a simple non-SOTA GNN (Crystal-X) by space group rather than testing or critiquing the target study's SOTA periodicity claims."}
+{"id":"VC_01322","verdict":"neither","rationale":"Tests whether in vitro incubations replicate in vivo methane-emitter rankings rather than evaluating or critiquing the target study's core microbiome and ML claims."}
+{"id":"VC_01347","verdict":"neither","rationale":"Empty candidate text and a general title on lab automation reproducibility provide no evidence of checking or critiquing the target molecular-discovery study."}
+{"id":"VC_01353","verdict":"neither","rationale":"Examines dinosaur skull geometry and evolutionary optimality rather than testing or critiquing the target study's dental morphofunction and diet-classification claims."}
+{"id":"VC_01370","verdict":"critique","rationale":"Empirically tests AlphaFold2 on 98 fold-switching proteins and shows it misses one conformation in 94% while assigning moderate-to-high confidence to 74% of those residues."}
+{"id":"VC_01377","verdict":"neither","rationale":"Proposes a deterministic wrapper framework (DCL) for regulated workflows without testing or challenging the target study's AlphaFold2 accuracy or proteome-coverage claims."}
+{"id":"VC_01385","verdict":"confirmation_partial","rationale":"Compares AlphaFold predictions to crystallographic maps, confirming close matches in many cases while finding global and local errors even in very high-confidence predictions."}
+{"id":"VC_01396","verdict":"neither","rationale":"Reports experimental discrepancies for a single viral NS4B oligomeric model generated with AlphaFold rather than evaluating the target human-proteome study or AlphaFold2 systematically."}
+{"id":"VC_01408","verdict":"critique","rationale":"Systematically evaluates AlphaFold (AF3) under adversarial mutations and finds nonphysical structural invariance and unreliable confidence metrics correlated with template quality."}
+{"id":"VC_01411","verdict":"neither","rationale":"Empty candidate text and a title indicating an application to the monkeypox virus proteome provide no evidence of correcting, critiquing, or confirming the target study."}
+{"id":"VC_01412","verdict":"neither","rationale":"Unrelated clinical letter on monkeypox antiviral treatment with no connection to the target protein-structure study."}
+{"id":"VC_01413","verdict":"neither","rationale":"Offers general verification and reporting guidelines for density functional approximations in Libxc without evaluating or critiquing the target SyFES study."}
+{"id":"VC_01416","verdict":"neither","rationale":"Reviews sequence-based SARS-CoV-2 binding-affinity and expression predictors rather than evaluating or critiquing the target study's viral-escape language-model claims."}
+{"id":"VC_01429","verdict":"neither","rationale":"Provides a general review of chromatin compartment analysis methods and caveats without specifically testing or critiquing the target study."}
+{"id":"VC_01434","verdict":"neither","rationale":"Benchmarks five different generative ensemble models on intrinsically disordered proteins rather than testing or critiquing ESMFold or the target study."}
+{"id":"VC_01438","verdict":"neither","rationale":"Audits the pretrained TCR autoencoder inside pMTnet for immunogenicity prediction rather than evaluating or critiquing the target ESMFold study."}
+{"id":"VC_01445","verdict":"critique","rationale":"Directly tests ESM-2 (and other pLMs) under bijective amino-acid relabeling and shows contact predictions collapse, challenging claims they learn invariant coevolutionary statistics."}
+{"id":"VC_01459","verdict":"neither","rationale":"Measures pseudo-perplexity shifts in 8M ESM-2 under random substitutions and discusses biosecurity rather than testing or critiquing the target study's structure-prediction claims."}
+{"id":"VC_01465","verdict":"critique","rationale":"Evaluates four protein-folding tools on novel cancer fusion proteins and documents experimental divergences, failure modes, and unreliability of inter-tool agreement."}
+{"id":"VC_01478","verdict":"neither","rationale":"Audits refinement quality of PDB lysozyme crystal structures and recommends curation flags rather than evaluating or critiquing the target ESMFold study."}
+{"id":"VC_01492","verdict":"critique","rationale":"Directly audits AlphaFold and ESMFold under adversarial mutations, reporting nonphysical invariance, confidence failures, and imperfect mutational sensitivity in ESMFold."}
+{"id":"VC_01495","verdict":"neither","rationale":"Audits post-training quantization failures and aggregate validation metrics across five SciML domains including ESM-2 8M rather than testing the target study's unquantized structure-prediction claims."}
+{"id":"VC_01501","verdict":"neither","rationale":"Reviews noncanonical TF binding modes (including repeats) to challenge the one-TF-one-motif view rather than testing or critiquing the target study."}
+{"id":"VC_01502","verdict":"neither","rationale":"Reports no repeat-length bias for CLAMP/GAF at a specialized Drosophila histone locus rather than directly testing or critiquing the target study's STR-TF affinity model or neural networks."}
+{"id":"VC_01503","verdict":"neither","rationale":"Provides a broad tutorial review and critique of benchmark tasks across reservoir computing rather than evaluating or critiquing the target organic-transistor study."}
+{"id":"VC_01508","verdict":"critique","rationale":"Independently re-tests published and prospective AI-designed VHH binders, revealing low experimental reproducibility, nonspecific binding, and weaker kinetics than reported."}
+{"id":"VC_01512","verdict":"neither","rationale":"Presents a Monte Carlo negative-design method for non-homologous sequences rather than testing, confirming, or critiquing RFdiffusion."}
+{"id":"VC_01515","verdict":"neither","rationale":"Audits memorization and validation metrics in the authors' separate reaction-conditioned XenoFold model rather than testing or critiquing RFdiffusion."}
+{"id":"VC_01522","verdict":"neither","rationale":"Proposes scaffold-constrained DARPin sequence design (DARPinMPNN) and notes AF2/AF3 score discordance rather than directly testing or critiquing RFdiffusion."}
+{"id":"VC_01526","verdict":"correction","rationale":"Formal Publisher Correction notice issued in Nature for the target study."}
+{"id":"VC_01528","verdict":"neither","rationale":"Presents a standardized PETase expression and purification protocol without testing, confirming, or critiquing the target study's ML-engineered hydrolase claims."}
+{"id":"VC_01534","verdict":"critique","rationale":"Systematically critiques the exact class of cancer progression accumulation models in the target study, showing bulk sequencing and assumption violations severely limit trajectory inference."}
+{"id":"VC_01540","verdict":"critique","rationale":"Directly evaluates trRosetta (alongside other structure predictors) against experimental folding data and shows its trajectories perform worse than a trivial chain-length baseline."}
+{"id":"VC_01548","verdict":"neither","rationale":"Examines general methodological caveats of representational connectivity analysis rather than testing or critiquing the target study's visual recurrence claims."}
+{"id":"VC_01550","verdict":"neither","rationale":"Empty candidate text and a broad perspective-style title provide no evidence of critiquing or evaluating the target study's recurrence claims."}
+{"id":"VC_01553","verdict":"critique","rationale":"Formal Science Comment directly arguing that DM21's claimed generalization to strongly correlated systems does not follow from the published results."}
+{"id":"VC_01554","verdict":"neither","rationale":"Original authors' rebuttal defending DM21 against the Technical Comment, rather than a correction, independent confirmation, or critique of the target study."}
+{"id":"VC_01555","verdict":"critique","rationale":"Directly tests DM21 on transition metal chemistry and finds consistent SCF convergence failures, concluding it does not extrapolate despite B3LYP-comparable accuracy."}
+{"id":"VC_01557","verdict":"neither","rationale":"Aggregate meta-science audit of 133 ML-for-chemistry claims with no specific evaluation or critique of DM21 in the provided text."}
+{"id":"VC_01559","verdict":"neither","rationale":"Audits the pretrained TCR autoencoder inside pMTnet for immunogenicity prediction rather than evaluating or critiquing the target study's protein language model."}
+{"id":"VC_01561","verdict":"critique","rationale":"Tests protein language models (ESM-2, MSA Transformer, AMPLIFY) under bijective alphabet relabeling and shows contact maps collapse, challenging claims they learn invariant coevolutionary statistics."}
+{"id":"VC_01566","verdict":"critique","rationale":"Empirically shows existing PLMs consistently fail to recover phylogenetic structure under standard usage, challenging claims that evolutionary reasoning emerges from unsupervised sequence scaling."}
+{"id":"VC_01568","verdict":"critique","rationale":"Compares 11 latent spaces across 5 PLM families and shows PLMs do not converge with scale, agreeing mainly on disorder and detectable homology rather than a universal representation."}
+{"id":"VC_01569","verdict":"confirmation_partial","rationale":"Shows PLM embeddings (ESM2-3B) match homology transfer and complement it on common ECs and in blends, while failing to replace homology or significantly outperform it alone."}
+{"id":"VC_01580","verdict":"neither","rationale":"Domain-specific critical review and benchmark agenda for insect olfactory gene annotation that sets evidence standards without directly testing or critiquing the target study."}
+{"id":"VC_01581","verdict":"neither","rationale":"Conceptual review of epistemological limits across protein function prediction broadly, without empirically testing or specifically critiquing the target study."}
+{"id":"VC_01611","verdict":"neither","rationale":"Studies covariate bias and failures in human linear brain-phenotype models rather than evaluating or critiquing the target mouse LFP depression study."}
+{"id":"VC_01617","verdict":"neither","rationale":"Record contains only a bare DOI with empty text, venue, and year, providing no basis to classify as a correction, critique, or confirmation."}
+{"id":"VC_01634","verdict":"neither","rationale":"Models projected 21st-century drought resilience of Indian ecosystems using MDRI on NPP rather than testing or critiquing the target study's 2000-2020 global satellite-ML findings."}
+{"id":"VC_01657","verdict":"neither","rationale":"Empty candidate text and a broad perspective-style title provide no evidence of evaluating or critiquing the target BO-CNN cell-death study."}
+{"id":"VC_01664","verdict":"correction","rationale":"Formal Author Correction notice issued in Nature for the target A-Lab study."}
+{"id":"VC_01666","verdict":"neither","rationale":"Evaluates LLM-based computer-science AI Scientist systems rather than testing or critiquing the target A-Lab inorganic synthesis platform."}
+{"id":"VC_01667","verdict":"neither","rationale":"Explicitly critiques the separate Google DeepMind 'Scaling Deep Learning for Materials Discovery' article rather than evaluating A-Lab's autonomous synthesis claims in the provided text."}
+{"id":"VC_01672","verdict":"neither","rationale":"Presents a general conceptual framework for reproducibility in AI materials science without evaluating or critiquing the target A-Lab study."}
+{"id":"VC_01673","verdict":"neither","rationale":"Proposes a general evaluation workflow with no empirical results and no assessment or critique of the target A-Lab study."}
+{"id":"VC_01676","verdict":"neither","rationale":"Critical scoping review of 30 self-driving laboratory studies giving a conditional field-level assessment rather than directly evaluating or critiquing A-Lab's specific claims."}
+{"id":"VC_01677","verdict":"neither","rationale":"Aggregate meta-science audit of 133 ML-for-chemistry claims with no specific evaluation or critique of A-Lab in the provided text."}
+{"id":"VC_01679","verdict":"neither","rationale":"Proposes a conceptual failure-tracking architecture (EVAF) for self-driving labs broadly without testing or specifically critiquing the target A-Lab study."}
+{"id":"VC_01682","verdict":"neither","rationale":"Proposes a conceptual framework (NeGATE) for archiving negative results in autonomous materials labs without testing or critiquing the target A-Lab study."}
+{"id":"VC_01684","verdict":"neither","rationale":"Presents a conceptual failure analysis of explainability drift in materials AI workflows without addressing or testing the A-Lab synthesis study's claims."}
+{"id":"VC_01693","verdict":"neither","rationale":"Introduces the RetroCast benchmark for general search-based and sequence-based CASP algorithms without directly naming or evaluating the target study's MCTS model."}
+{"id":"VC_01698","verdict":"neither","rationale":"Quantifies failure modes of data-driven one-step retrosynthesis models generally rather than evaluating the target study's multistep MCTS system."}
+{"id":"VC_01704","verdict":"neither","rationale":"Introduces DARPinMPNN and compares AF2 and AF3 screening for DARPin binders without addressing the target study's trRosetta hallucination method."}
+{"id":"VC_01713","verdict":"neither","rationale":"Contains no body text, and the generic title provides no evidence of correcting, critiquing, or confirming the target study."}
+{"id":"VC_01714","verdict":"neither","rationale":"Proposes a phenomenological mean-field theory for URu2Si2 elastic properties rather than replicating or critiquing the target study's ultrasound measurements or ML framework."}
+{"id":"VC_01725","verdict":"neither","rationale":"Studies temporal bias in population-level co-expression in heat-stressed rice rather than testing or critiquing the target study's nitrogen-signaling ML network."}
+{"id":"VC_01737","verdict":"critique","rationale":"Directly benchmarks sGDML with fewer than 1,000 points on flexible azobenzene and exposes major local and transition-region errors due to intrinsic descriptor limitations."}
+{"id":"VC_01741","verdict":"neither","rationale":"Has no body text and its title indicates a broad review of ML interatomic potentials for materials rather than a check of the GDML study."}
+{"id":"VC_01742","verdict":"neither","rationale":"Evaluates DeePMD neural network potentials trained on MB-pol for water rather than testing or critiquing the target study's GDML molecular force field."}
+{"id":"VC_01757","verdict":"neither","rationale":"Reports a 20-year field experiment challenging the general C3-C4 elevated-CO2 paradigm without directly testing or critiquing the target study's LGM isotopic/CART analysis."}
+{"id":"VC_01774","verdict":"correction","rationale":"Formal PNAS correction notice explicitly issued for the target study."}
+{"id":"VC_01797","verdict":"correction","rationale":"Formal Nature publisher correction explicitly issued for the target study."}
+{"id":"VC_01800","verdict":"neither","rationale":"Evaluates phylogenetic tree reconstruction using protein language model embeddings and introduces Phyla without addressing the target study's variant pathogenicity predictions."}
+{"id":"VC_01804","verdict":"neither","rationale":"Characterizes failure modes of alignment-based conservation scores using AlphaMissense as a reference rather than critiquing the target study's deep generative model."}
+{"id":"VC_01805","verdict":"neither","rationale":"Contains no body text, and the title focuses on AlphaMissense rather than correcting, critiquing, or confirming the target study."}
+{"id":"VC_01806","verdict":"correction","rationale":"Formal PNAS correction notice explicitly issued for the target study."}
+{"id":"VC_01820","verdict":"neither","rationale":"Proposes architecture-selection and data-reduction methods for polymer sequence-property surrogates rather than critiquing or replicating the target study's results."}
+{"id":"VC_01822","verdict":"critique","rationale":"Empirically tests published degenerate pyloric circuit models matched to healthy rhythms against recorded temperature crashes, finding they fail failure-state criteria and fail to predict individual crashes."}
+{"id":"VC_01823","verdict":"neither","rationale":"Audits a residualization-based cross-modal fMRI decoding evaluation protocol rather than testing or critiquing the target study's encoding model claims."}
+{"id":"VC_01824","verdict":"neither","rationale":"Reports an independent EEG study of video-DNN predictability during naturalistic viewing rather than replicating or directly checking the target study's HCP fMRI encoding model."}
+{"id":"VC_01825","verdict":"correction","rationale":"Formal Nature author correction explicitly issued for the target study."}
+{"id":"VC_01826","verdict":"neither","rationale":"Contains no body text, and the open-ended commentary title does not establish a critique, correction, or confirmation of the target study."}
+{"id":"VC_01854","verdict":"neither","rationale":"Has no body text and its title concerns single-cell proteomics rather than checking the target study's immune-atlas or CellTypist claims."}
+{"id":"VC_01855","verdict":"neither","rationale":"Letter addresses an unrelated clinical paper on dupilumab prescription rather than the target study."}
+{"id":"VC_01857","verdict":"neither","rationale":"Audits reproducibility discrepancies among revPBE-D3 liquid-water DFT simulations rather than testing or critiquing the target study's hybrid-functional DFT claims."}
+{"id":"VC_01859","verdict":"neither","rationale":"Critiques DeePMD neural network potentials trained on MB-pol for water phase transferability without specifically targeting or testing the focal study's claims."}
+{"id":"VC_01866","verdict":"neither","rationale":"Discusses general reproducibility limits of MLCV free-energy surfaces and proposes a geometric representation without directly testing or critiquing the target study's specific results."}
+{"id":"VC_01874","verdict":"neither","rationale":"Introduces PWO to improve optimization of large autoregressive NQS rather than correcting, critiquing, or replicating the target study's foundational claims."}
+{"id":"VC_01882","verdict":"neither","rationale":"Analyzes global latitude-dependent vegetation controls using multi-layer soil moisture rather than testing or critiquing the target study's Amazon atmospheric-dryness finding."}
+{"id":"VC_01894","verdict":"neither","rationale":"Establishes convergence and impossibility theory for Koopman spectral learning rather than checking or critiquing the target study's SINDy method."}
+{"id":"VC_01897","verdict":"neither","rationale":"Evaluates an automated coding-agent replication workflow across four unnamed SciML papers without reporting results specific to the target study."}
+{"id":"VC_01903","verdict":"neither","rationale":"Audits state versus transported-field recovery in structured latent models of Hodgkin-Huxley data rather than testing or critiquing SINDy."}
+{"id":"VC_01928","verdict":"critique","rationale":"Stress-tests SINDy under sparse and noisy observations and historical data, reporting precision loss under sparsity, little benefit from Ensemble-SINDy, and a structural failure on Hudson Bay data."}
+{"id":"VC_01930","verdict":"neither","rationale":"Author response concerns an unrelated PGMRA genetics-of-personality study rather than SINDy."}
+{"id":"VC_01933","verdict":"neither","rationale":"Has no body text and responds to a different paper (Chujo et al.) rather than the target study."}
+{"id":"VC_01934","verdict":"neither","rationale":"Congratulates Chujo et al. (2026) on a separate geographic-atrophy paper rather than addressing the target study."}
+{"id":"VC_01938","verdict":"critique","rationale":"Directly benchmarks CellOracle on real, synthetic, and DepMap knock-outs and concludes its virtual knock-out rankings reflect network properties rather than causal effects of gene removal."}
+{"id":"VC_01955","verdict":"neither","rationale":"Has no body text and comments on an unrelated salivary DNA-methylation oral mucositis study rather than Scaden."}
+{"id":"VC_01961","verdict":"correction","rationale":"Formal PNAS correction notice explicitly issued for the supporting information of the target study."}
+{"id":"VC_01964","verdict":"neither","rationale":"Has no body text and is a Nature reply concerning a separate APP gene copy-number contamination debate rather than the target study."}
+{"id":"VC_01965","verdict":"neither","rationale":"Has no body text and addresses an unrelated APP gene copy-number contamination claim rather than the target study's mouse TbA-FUnC findings."}
+{"id":"VC_01968","verdict":"neither","rationale":"Replies to a comment on a separate reaction-barrier-height paper and does not test or directly critique the target study's unsupervised Transformer atom-mapping."}
+{"id":"VC_01969","verdict":"neither","rationale":"Reviews general ML challenges in chemical yield and condition prediction rather than evaluating or critiquing the target study's unsupervised atom-mapping method."}
+{"id":"VC_01970","verdict":"neither","rationale":"Quantifies failure modes of one-step retrosynthesis models rather than evaluating or critiquing the target study's unsupervised atom-mapping method."}
+{"id":"VC_01990","verdict":"neither","rationale":"Analyzes convergence and impossibility limits for Koopman spectral learning rather than testing or critiquing deep-learning early warning signals."}
+{"id":"VC_01992","verdict":"neither","rationale":"Tests conventional statistical EWS in experimental Daphnia epidemics and finds false positives without testing or critiquing the target study's deep-learning EWS method."}
+{"id":"VC_01993","verdict":"neither","rationale":"Evaluates conventional critical-slowing-down EWS indicators in honeybee hive temperatures without testing or critiquing the target study's deep-learning EWS method."}
+{"id":"VC_01994","verdict":"neither","rationale":"Title indicates an author reply to a comment rather than a correction, critique, or confirmation, and the provided text is mismatched microbial-communities text."}
+{"id":"VC_02021","verdict":"neither","rationale":"Audits frozen LLMs on executable representation discovery and non-Feynman equations without testing or critiquing AI Feynman's claims."}
+{"id":"VC_02025","verdict":"neither","rationale":"Shows subsecond striatal dopamine transients do not specify ongoing movement vigor rather than testing or critiquing the target study's action-learning claim."}
+{"id":"VC_02063","verdict":"neither","rationale":"Has no body text and its title concerns folic acid placebos in hydroxychloroquine trials rather than the target study's network-medicine drug-repurposing framework."}
+{"id":"VC_02065","verdict":"critique","rationale":"PubMed-linked Nature comment directly challenging the target study's deep-learning aftershock prediction approach against a single-neuron baseline (no body text provided)."}
+{"id":"VC_02067","verdict":"neither","rationale":"Has no body text and is an author reply to a comment rather than a correction, critique, or independent confirmation."}
+{"id":"VC_02068","verdict":"neither","rationale":"Has no body text and comments on a different paper (Terakawa et al., 2020) rather than the target study."}
+{"id":"VC_02095","verdict":"correction","rationale":"Formal PNAS correction notice explicitly issued for the target study."}
+{"id":"VC_02103","verdict":"neither","rationale":"Praises AlphaFold and RoseTTAFold accuracy while disagreeing with an editorial's claim that protein folding is solved rather than critiquing the target study's yeast complex models."}
+{"id":"VC_02106","verdict":"neither","rationale":"Tests state versus transported-field recovery in structured latent models of Hodgkin-Huxley data rather than checking or critiquing the target study's coordinate-and-equation discovery method."}
+{"id":"VC_02122","verdict":"critique","rationale":"Perspective directly examines the target article's claims and finds scant evidence that its proposed compounds fulfill novelty, credibility, and utility criteria."}
+{"id":"VC_02124","verdict":"neither","rationale":"Has no body text, and the title refers broadly to materials foundation models rather than providing evidence of checking or critiquing the target study."}
+{"id":"VC_02125","verdict":"neither","rationale":"Critiques crystal structure prediction generative datasets (carbon-24, perov-5, MP-20) and match-rate metrics rather than the focal study's graph-network crystal stability discovery claims."}
+{"id":"VC_02143","verdict":"neither","rationale":"Reports a general reproducibility audit of 100 biodiversity deep-learning publications without evaluating or attributing specific deficiencies to the focal camera-trap study."}
+{"id":"VC_02148","verdict":"neither","rationale":"Empty candidate text with a topic-level title on monitoring invasive species and diseases gives no evidence of a correction, critique, or confirmation."}
+{"id":"VC_02155","verdict":"critique","rationale":"Analyzes catastrophic forgetting failure modes in sequential neural-network learning for compositionally complex alloys, challenging the focal active-learning paradigm under sparse DFT-guided updates."}
+{"id":"VC_02156","verdict":"critique","rationale":"Explicitly critiques ensemble-variance uncertainty quantification in high-entropy alloy active learning, arguing violated statistical assumptions yield miscalibrated uncertainty and misleading guidance."}
+{"id":"VC_02159","verdict":"neither","rationale":"Empty candidate text with a title proposing an action plan for food plant diversity provides no evaluative outcome on the focal study."}
+{"id":"VC_02167","verdict":"correction","rationale":"Formal Nature publisher correction matching the focal study title verbatim."}
+{"id":"VC_02174","verdict":"confirmation_partial","rationale":"Directly tests GAP/SOAP alongside other ML force fields and confirms global 1 kcal/mol accuracy with under 1000 points, while finding large errors in transition regions due to descriptor limits."}
+{"id":"VC_02179","verdict":"neither","rationale":"Comments on and contradicts van Gerwen et al. (2022) on reaction barrier heights, a different paper than the focal study."}
+{"id":"VC_02181","verdict":"critique","rationale":"Critiques local-descriptor ML interatomic potentials—the focal model's core representation—showing truncation of long-range electrostatics causes systematic failures in charge-transfer-sensitive materials."}
+{"id":"VC_02195","verdict":"neither","rationale":"Benchmarks deep-learning perturbation-effect predictors against linear baselines, whereas the focal study is a Perturb-seq genetic interaction manifold analysis rather than a deep-learning predictor."}
+{"id":"VC_02202","verdict":"critique","rationale":"Tests DeePMD water potentials and reports a 'short blanket' failure to simultaneously capture liquid and vapor-liquid properties or learn underlying many-body interactions across state points."}
+{"id":"VC_02203","verdict":"confirmation_partial","rationale":"Tests DFT-trained MACE NNPs in aqueous MgCl2, accurately reproducing structure, ion pairing, diffusion, and exchange rates within an order of magnitude while significantly underestimating solvation free energy."}
+{"id":"VC_02214","verdict":"correction","rationale":"Formal PNAS correction matching the focal study title verbatim."}
+{"id":"VC_02235","verdict":"neither","rationale":"Evaluates strong-lens mass reconstruction using a free-form lensing technique on simulated lenses rather than testing the focal study's convolutional neural network method."}
+{"id":"VC_02240","verdict":"critique","rationale":"Highlights unintended failure modes in deep-learning molecular generation and optimization toward desired properties that evade detection by standard evaluation metrics."}
+{"id":"VC_02241","verdict":"critique","rationale":"Examines failure modes and evaluation shortcomings in goal-directed molecular generation and optimization models targeting bioactivity endpoints."}
+{"id":"VC_02243","verdict":"confirmation_partial","rationale":"Shows that previously reported failures in ML-guided goal-directed molecular generation stem from inadequate predictive models and can be resolved so generated molecules score well on control models too."}
+{"id":"VC_02247","verdict":"critique","rationale":"Critically reviews self-driving laboratory acceleration evidence, arguing reported speedups for tasks including phase mapping and synthesis shift when hidden costs, failures, and validation are included."}
+{"id":"VC_02250","verdict":"critique","rationale":"Tests deep-learning genomic oracles used to select designed regulatory elements and finds sequence effects fail to generalize across host loci, fail to predict MPRA specificity, and do not beat a simple Markov baseline."}
+{"id":"VC_02257","verdict":"neither","rationale":"Empty candidate text for a clinical in vivo CRISPR trial on transthyretin amyloidosis provides no evaluation of DeepSpCas9."}
+{"id":"VC_02258","verdict":"neither","rationale":"Empty candidate text leaves unclear whether this Bioinformatics letter critiques DeepSpCas9, cites it as a positive example, or addresses a different model."}
+{"id":"VC_02260","verdict":"neither","rationale":"Author response defending the focal study against Wei et al.'s Comment and asserting all original conclusions remain valid, not an independent check or correction."}
+{"id":"VC_02262","verdict":"critique","rationale":"Direct Comment challenging Lin et al.'s interpretation of a passive, strictly linear optical setup as an all-optical deep neural network framework."}
+{"id":"VC_02267","verdict":"neither","rationale":"Technical note examining elastic-versus-plastic data balance for ANN fitting of simple J2 and Drucker-Prager laws without testing or disputing the focal study's plasticity claims."}
+{"id":"VC_02284","verdict":"neither","rationale":"Estimates in vivo catalytic rates in yeast and notes weak correlation with in vitro kcat, without testing the focal study's claim on stability of E. coli in vivo kcats across knockouts."}
+{"id":"VC_02289","verdict":"neither","rationale":"Benchmarks protein stability (double-mutation epistasis) predictors rather than the focal study's inverse-folding sequence-design claims."}
+{"id":"VC_02291","verdict":"critique","rationale":"Independently benchmarks published and prospective AI-designed VHH antibodies, finding low hit rates, nonspecific binding, and overly optimistic reported affinities that expose a reproducibility gap."}
+{"id":"VC_02296","verdict":"neither","rationale":"Uses Monte Carlo simulation with C-alpha statistical potentials and AlphaFold2 to check fold reproducibility of non-homologous designs without testing ProteinMPNN."}
+{"id":"VC_02301","verdict":"neither","rationale":"Audits 133 ML-for-chemistry claims overall without reporting an outcome on ProteinMPNN specifically, and the truncated abstract notes protein design holds most validated claims."}
+{"id":"VC_02311","verdict":"correction","rationale":"Formal Science erratum matching the focal study title and author verbatim."}
+{"id":"VC_02316","verdict":"neither","rationale":"Provides only a bare DOI with empty candidate text, venue, and year, offering no textual evidence of a correction, critique, or confirmation."}
+{"id":"VC_02318","verdict":"critique","rationale":"Reports that DeePMD-based water neural network potentials fail to simultaneously capture liquid and vapor-liquid physics or learn many-body interactions, limiting prediction at untrained state points."}
+{"id":"VC_02334","verdict":"critique","rationale":"Quantifies failure modes of data-driven one-step retrosynthesis models used in multistep synthesis planning, showing declining accuracy and bias toward simpler reactions as complexity increases."}
+{"id":"VC_02343","verdict":"neither","rationale":"Reports that a newly proposed confidence-gated Greenwald penalty fails to replicate its surrogate gains in an LSTM, rather than testing or critiquing the focal study's predictor."}
+{"id":"VC_02355","verdict":"neither","rationale":"Discusses plant tree-ring delta-18O as a proxy for stomatal conductance, unrelated to the focal European precipitation isotope ML model."}
+{"id":"VC_02356","verdict":"neither","rationale":"Replies to Lin et al. (2022) in the tree-ring delta-18O stomatal conductance debate, unrelated to the focal precipitation isotope ML study."}
+{"id":"VC_02359","verdict":"neither","rationale":"Critiques E(3)-equivariant neural networks for magnetic ordering, whereas the focal abstract reports high-throughput first-principles calculations without equivariant networks."}
+{"id":"VC_02363","verdict":"neither","rationale":"Empty candidate text with a question-form benchmark title provides no outcome on neural operators or physics-informed DeepONets."}
+{"id":"VC_02367","verdict":"critique","rationale":"Argues that automatic differentiation—central to physics-informed machine learning including DeepONets—produces mathematically exact derivatives lacking essential physical structure."}
+{"id":"VC_02384","verdict":"neither","rationale":"Same authors' follow-up study extending their Nature 2018 hardware array to assess endurance and fabrication device failures, rather than an independent critique, correction, or replication."}
+{"id":"VC_02395","verdict":"neither","rationale":"Introduces the NanoFold benchmark for AlphaFold-style training studies with the abstract truncated before reporting any evaluation outcome on the focal network."}
+{"id":"VC_02425","verdict":"neither","rationale":"Evaluates crystal structure quality of PDB lysozyme deposits and recommends CAVEAT flags for AI training sets without testing or critiquing the focal protein structure predictor."}
+{"id":"VC_02435","verdict":"critique","rationale":"Science letter citing RoseTTAFold and AlphaFold that accepts their superior structure-prediction accuracy while disputing the editorial claim that the protein-folding problem is solved."}
+{"id":"VC_02436","verdict":"neither","rationale":"Empty candidate text for correspondence on biliary tract cancer treatment, completely unrelated to the focal protein structure prediction study."}
+{"id":"VC_02439","verdict":"neither","rationale":"Proposes a cell-tracking verification framework to evaluate convective rainfall development in nowcasting models without reporting any test or critique of the focal model's skill."}
+{"id":"VC_02448","verdict":"neither","rationale":"Benchmarks embedding reproducibility of PCA, TruncatedSVD, ICA, NMF, and scVI without testing the focal study's Geneformer model."}
+{"id":"VC_02449","verdict":"confirmation_partial","rationale":"Benchmarks 13 single-cell foundation models across over 50 datasets, confirming clear pretrained-embedding gains in low-label and transfer-learning settings while PCA stays competitive or better in others."}
+{"id":"VC_02450","verdict":"critique","rationale":"Benchmarks 20 perturbation prediction models including single-cell foundation model embeddings under out-of-distribution splits, finding severe degradation and no reliable gain over simpler baselines."}
+{"id":"VC_02452","verdict":"critique","rationale":"Compares five single-cell foundation models and two deep-learning models against simple linear baselines for gene perturbation prediction and finds none outperforms the baselines."}
+{"id":"VC_02455","verdict":"confirmation_partial","rationale":"Pre-registered external test of Geneformer (plus scGPT and UCE) finds all three clear capacity and row-identity controls yet none reliably beats the expression baseline under seed stability."}
+{"id":"VC_02457","verdict":"neither","rationale":"Empty candidate text for an author reply to a critique, providing no independent evaluative result or admitted correction."}
+{"id":"VC_02458","verdict":"critique","rationale":"Directly tests Geneformer among three zero-shot virtual knock-out methods on real, synthetic, and DepMap knock-outs, finding inconsistent tracking with token coverage and failure to recover causal genes."}
+{"id":"VC_02467","verdict":"neither","rationale":"Evaluates construct validity of 12 single-cell embedding metrics (such as CKA and SCC) rather than testing or critiquing Geneformer's transfer-learning claims."}
+{"id":"VC_02470","verdict":"critique","rationale":"Tests frozen Geneformer under a locked protocol and finds that despite passing an in-distribution informativeness gate on a depth-entangled endpoint, zero-shot transfer fails on both external screens below random-feature control."}
+{"id":"VC_02471","verdict":"critique","rationale":"Perspective reviewing evidence that deep and single-cell foundation models fail to beat simple perturbation controls and arguing a stricter falsification framework is needed to isolate mechanistic operator value."}
+{"id":"VC_02473","verdict":"neither","rationale":"Unrelated pulmonary fibrosis letter mentioning in passing that AI-assisted single-cell models may prioritize fibroblast states."}
+{"id":"VC_02474","verdict":"confirmation_partial","rationale":"Benchmarks protein side-chain packing methods on CASP datasets, finding strong performance on experimental backbones but failure to generalize to AlphaFold-generated backbones."}
+{"id":"VC_02494","verdict":"neither","rationale":"Compares protein language models with homology search and seven named EC predictors (excluding DeepEC), so it does not evaluate the focal CNN-based EC predictor."}
+{"id":"VC_02500","verdict":"neither","rationale":"Empty candidate text with a non-evaluative title on dense hydrogen's liquid-liquid transition provides no evidence of a correction, critique, or confirmation."}
+{"id":"VC_02501","verdict":"neither","rationale":"Author reply title with no abstract text provided, not a peer-reviewed critique or substantive correction."}
+{"id":"VC_02503","verdict":"neither","rationale":"Correction notice has no text showing whether it alters the headline claim or fixes only minor issues."}
+{"id":"VC_02505","verdict":"neither","rationale":"Author reply with a supportive title and no abstract text provided."}
+{"id":"VC_02506","verdict":"neither","rationale":"Un-peer-reviewed bioRxiv preprint benchmarking AI-designed VHH antibodies broadly rather than a peer-reviewed critique of Chroma."}
+{"id":"VC_02526","verdict":"neither","rationale":"Tests ResNet training-data diversification for behind-the-meter PV detection without disputing or confirming the global inventory."}
+{"id":"VC_02531","verdict":"neither","rationale":"Maps Chinese utility-scale PV at panel level and critiques unrefined inventories generally rather than disputing the global inventory's headline claim."}
+{"id":"VC_02542","verdict":"neither","rationale":"Studies embedding stability in mouse visual cortex models rather than primate V4 neural population control."}
+{"id":"VC_02543","verdict":"neither","rationale":"Conceptual title in a review journal with no abstract text discussing AI as biological models generally."}
+{"id":"VC_02548","verdict":"neither","rationale":"Unrelated EEG video-DNN study matched on the word 'correspondence' in the title."}
+{"id":"VC_02556","verdict":"neither","rationale":"General ICLR paper on self-explainable GNN faithfulness that does not test or dispute the antibiotic discovery claim."}
+{"id":"VC_02557","verdict":"neither","rationale":"Un-peer-reviewed Research Square preprint examining attribution agreement across random seeds."}
+{"id":"VC_02566","verdict":"neither","rationale":"Proves convergence and impossibility results for Koopman operator learning rather than disputing or confirming SINDy."}
+{"id":"VC_02571","verdict":"neither","rationale":"Non-peer-reviewed Zenodo benchmark deposit promoting a separate suite and method without evaluating SINDy."}
+{"id":"VC_02575","verdict":"neither","rationale":"Un-peer-reviewed arXiv preprint examining latent models on Hodgkin-Huxley data rather than a peer-reviewed critique of SINDy."}
+{"id":"VC_02600","verdict":"neither","rationale":"Un-peer-reviewed Research Square preprint evaluating SINDy, Neural ODEs, and PINNs under sparse and noisy observations."}
+{"id":"VC_02602","verdict":"neither","rationale":"Unrelated author response about human personality genetics (PGMRA) rather than SINDy."}
+{"id":"VC_02605","verdict":"neither","rationale":"Discusses general reproducibility and sensitivity challenges in materials informatics without disputing or confirming the failed-experiments discovery claim."}
+{"id":"VC_02627","verdict":"neither","rationale":"No abstract text provided; title describes a general reproducibility framework for ML in additive manufacturing."}
+{"id":"VC_02631","verdict":"neither","rationale":"Publisher correction only fixes chemical structure formatting in Fig. 5 without altering any scientific claim."}
+{"id":"VC_02632","verdict":"correction","rationale":"Substantive Author Correction revising Fig. 5, Extended Data Fig. 2, and the main text due to misidentification of compound 22."}
+{"id":"VC_02633","verdict":"neither","rationale":"Title reports a reinvestigation in Nature, but empty text leaves authorship and whether the claim was confirmed or disputed unknown."}
+{"id":"VC_02660","verdict":"confirmation_partial","rationale":"Peer-reviewed analysis independently confirms the five-planet three-body resonant chain in Kepler-80 (with caveats on two-body MMRs and TTV parameters) without testing Kepler-90 or the deep-learning method."}
+{"id":"VC_02663","verdict":"neither","rationale":"Short positive commentary summarizing Zhavoronkov et al. without independent validation or critique."}
+{"id":"VC_02669","verdict":"neither","rationale":"Author reply title with no abstract text provided."}
+{"id":"VC_02670","verdict":"neither","rationale":"General discussion of molecule-generation failure modes and metrics rather than a critique of the DDR1 experimental result."}
+{"id":"VC_02673","verdict":"neither","rationale":"General benchmark of generative optimization failure modes on JAK2, EGFR, and DRD2 rather than a critique of the DDR1 study."}
+{"id":"VC_02676","verdict":"neither","rationale":"Broad benchmark of 15 target-aware generative models rather than a direct critique or replication of the DDR1 GENTRL study."}
+{"id":"VC_02678","verdict":"neither","rationale":"Broad narrative review of AI drug discovery and clinical attrition rather than a direct dispute of the DDR1 study."}
+{"id":"VC_02680","verdict":"neither","rationale":"Broad review with no peer-reviewed venue listed, summarizing field-level benchmarks and clinical outcomes rather than disputing the DDR1 study."}
+{"id":"VC_02702","verdict":"neither","rationale":"Matches the original paper's own title, venue, and year with no correction or critique text."}
+{"id":"VC_02713","verdict":"neither","rationale":"Un-peer-reviewed Research Square preprint analyzing attribution agreement across random seeds rather than testing halicin discovery."}
+{"id":"VC_02715","verdict":"neither","rationale":"Non-peer-reviewed Zenodo meta-study auditing 133 chemistry ML claims rather than testing or disputing halicin directly."}
+{"id":"VC_02725","verdict":"neither","rationale":"Neutral title testing halicin against Mycobacterium tuberculosis with no abstract text showing whether activity was confirmed or disputed."}
+{"id":"VC_02726","verdict":"neither","rationale":"Unrelated observational study of BMJ letters to the editor."}
+{"id":"VC_02741","verdict":"neither","rationale":"General position paper advocating failure-inclusive benchmarks for ML potentials without disputing OC20's dataset claim."}
+{"id":"VC_02745","verdict":"critique","rationale":"Peer-reviewed evaluation showing AlphaFold2 misses the alternative conformation in 94% of 98 fold-switching proteins while giving moderate-to-high confidence to 74% of those residues."}
+{"id":"VC_02759","verdict":"neither","rationale":"Un-peer-reviewed bioRxiv preprint reproducing AF2Rank rather than disputing AlphaFold's headline claim."}
+{"id":"VC_02843","verdict":"neither","rationale":"Non-peer-reviewed Zenodo paper proposing deterministic execution frameworks without disputing AlphaFold's predictive accuracy."}
+{"id":"VC_02914","verdict":"neither","rationale":"Evaluates AlphaFold3 and ML docking tools on enzyme-substrate complexes rather than disputing AlphaFold's 2021 single-protein structure prediction claim."}
+{"id":"VC_02918","verdict":"critique","rationale":"Peer-reviewed evaluation against crystallographic maps showing even very high-confidence AlphaFold predictions can differ globally and locally and do not replace experiment."}
+{"id":"VC_03012","verdict":"neither","rationale":"Un-peer-reviewed bioRxiv preprint assessing folding pathways rather than final static structure prediction."}
+{"id":"VC_03023","verdict":"neither","rationale":"Un-peer-reviewed bioRxiv preprint evaluating four predictors on cancer fusion proteins."}
+{"id":"VC_03047","verdict":"neither","rationale":"Single-protein study of flavivirus NS4B oligomerization noting a discrepancy with an AlphaFold multimer model rather than disputing AlphaFold's headline claim."}
+{"id":"VC_03048","verdict":"neither","rationale":"Explicitly non-peer-reviewed Zenodo note reanalyzing Smithian Fold Theory rather than AlphaFold."}
+{"id":"VC_03052","verdict":"neither","rationale":"Unrelated author reply about automating epidemiology."}
+{"id":"VC_03097","verdict":"neither","rationale":"Evaluates ML conformational sampling for rigid protein-protein docking rather than disputing AlphaFold's static structure prediction claim."}
+{"id":"VC_03110","verdict":"neither","rationale":"Audits PDB lysozyme crystal structure quality rather than testing, confirming, or disputing AlphaFold."}
+{"id":"VC_03115","verdict":"neither","rationale":"Integrative cryoEM modeling study emphasizing synergy alongside validation caveats rather than disputing AlphaFold's headline claim."}
+{"id":"VC_03146","verdict":"neither","rationale":"Benchmarks third-party protein side-chain packing methods on AlphaFold backbones rather than disputing AlphaFold's headline claim."}
+{"id":"VC_03157","verdict":"neither","rationale":"Un-peer-reviewed bioRxiv preprint introducing a benchmark for single-site mutation-induced structural changes."}
+{"id":"VC_03262","verdict":"critique","rationale":"Peer-reviewed adversarial evaluation of AlphaFold (AF3) across 200 proteins finding invariance to up to 40% mutations and unreliable confidence metrics."}
+{"id":"VC_03287","verdict":"critique","rationale":"Peer-reviewed Nature letter whose title directly asserts that sequence clustering confounds AlphaFold2, though abstract text is absent."}
+{"id":"VC_03288","verdict":"neither","rationale":"Science letter praising AlphaFold's structure-prediction accuracy while disputing an editorial's broader claim that the protein-folding problem is solved."}
+{"id":"VC_03289","verdict":"neither","rationale":"Unrelated monkeypox virus molecular simulation letter."}
+{"id":"VC_03290","verdict":"neither","rationale":"Benchmarks FoldX and Rosetta stability predictors against deep mutational scans; matched on the word 'correspondence'."}
+{"id":"VC_03291","verdict":"neither","rationale":"Application letter predicting the monkeypox virus proteome for drug screening rather than validating or disputing AlphaFold."}
+{"id":"VC_03292","verdict":"neither","rationale":"Unrelated clinical report on monkeypox treatment."}
+{"id":"VC_03293","verdict":"neither","rationale":"Positive commentary letter presenting AlphaFold as an emerging tool for oral cancer drug development."}
+{"id":"VC_03294","verdict":"neither","rationale":"Unrelated SARS-CoV-2 antiviral letter."}
+{"id":"VC_03295","verdict":"neither","rationale":"Single-complex crystal structure reporting a flipped binding mode versus an AlphaFold2 prediction rather than disputing AlphaFold's headline claim."}
+{"id":"VC_03296","verdict":"neither","rationale":"This letter discusses G-quadruplex ligand docking in lung cancer and does not address AlphaFold."}
+{"id":"VC_03297","verdict":"neither","rationale":"With no candidate text provided, the title concerns AlphaMissense rather than correcting, critiquing, or confirming AlphaFold."}
+{"id":"VC_03298","verdict":"neither","rationale":"With no candidate text provided, the title only poses a question about AlphaFold in psychiatric drug discovery without reporting a check or critique."}
+{"id":"VC_03299","verdict":"neither","rationale":"This reply responds to a comment on a separate ion-channel variant pathogenicity study rather than AlphaFold."}
+{"id":"VC_03300","verdict":"neither","rationale":"With no candidate text provided, the title concerns AI in retroperitoneal sarcoma diagnosis and is unrelated to AlphaFold."}
+{"id":"VC_03301","verdict":"neither","rationale":"With no candidate text provided, this authors' reply title concerns AI in One Health spillover prediction rather than AlphaFold."}
+{"id":"VC_03302","verdict":"neither","rationale":"With no candidate text provided, the title reads as a general commentary on ML reaction optimization rather than a correction, critique, or confirmation."}
+{"id":"VC_03307","verdict":"neither","rationale":"This conceptual decision-theoretic article discusses predictive uncertainty in autonomous materials discovery without testing or critiquing the target chemical synthesis study."}
+{"id":"VC_03315","verdict":"correction","rationale":"This is a published Nature Author Correction matching the exact title of the target study."}
+{"id":"VC_03316","verdict":"neither","rationale":"This benchmark evaluates AIMIP decadal climate-emulation models on multi-decadal trends without mentioning or testing the target medium-range weather forecasting study."}
+{"id":"VC_03320","verdict":"confirmation_partial","rationale":"Evaluates 0.25-degree global ML weather models (including Pangu-Weather) over medium-range lead times on tornado-favorable environments, confirming strong skill on some parameters while finding variation across events and loss of extremes with lead time."}
+{"id":"VC_03336","verdict":"neither","rationale":"This paper applies an ANCOVA error-response diagnostic to GraphCast precipitation forecasts rather than evaluating or critiquing the target 3D neural network study."}
+{"id":"VC_03346","verdict":"neither","rationale":"This commentary summarizes a separate paper (Baxter et al.) on AI climate models rather than directly testing, critiquing, or correcting the target study."}
+{"id":"VC_03357","verdict":"neither","rationale":"This study evaluates FuXi and GraphCast on extreme precipitation over complex terrain and does not test the target 3D neural network model."}
+{"id":"VC_03361","verdict":"neither","rationale":"This position paper critiques computer-science paper-generating AI Scientist systems and does not evaluate or critique Coscientist or its autonomous chemistry claims."}
+{"id":"VC_03386","verdict":"neither","rationale":"This benchmark tests GPT-5.1 on a separate noisy 25-dimensional colloidal catalysis problem without referencing or directly testing Coscientist."}
+{"id":"VC_03411","verdict":"neither","rationale":"This benchmark evaluates AIMIP decadal climate-emulation models on multi-decadal trends without naming GraphCast or testing its medium-range forecasting claims."}
+{"id":"VC_03457","verdict":"confirmation_partial","rationale":"Directly evaluates GraphCast on extreme precipitation over complex terrain, confirming broad rainfall-region reproduction and lowest P95/P99 biases while finding structure deviations, weak small-scale variance, and localized-maxima errors."}
+{"id":"VC_03466","verdict":"neither","rationale":"This study evaluates phylogenetic reasoning from standard PLM embeddings and does not name or test ProGen's functional protein generation claims."}
+{"id":"VC_03468","verdict":"neither","rationale":"With no candidate text provided, this NEJM title on AI in molecular medicine does not indicate a check, critique, or correction of ProGen."}
+{"id":"VC_03470","verdict":"critique","rationale":"Directly examines the claims of the target Scaling Deep Learning for Materials Discovery article and reports finding scant evidence for compounds fulfilling novelty, credibility, and utility."}
+{"id":"VC_03472","verdict":"neither","rationale":"With no candidate text provided, it cannot be verified that this article evaluates or critiques the target materials discovery study."}
+{"id":"VC_03473","verdict":"neither","rationale":"This paper audits datasets and metrics for crystal structure prediction generative models (carbon-24, perov-5, MP-20) without mentioning or testing the target study."}
+{"id":"VC_03499","verdict":"correction","rationale":"This is a published Nature Author Correction matching the exact title of the target A-Lab study."}
+{"id":"VC_03508","verdict":"neither","rationale":"This Zenodo document proposes an evaluation workflow with no pilot result and does not test, critique, or confirm the target A-Lab study."}
+{"id":"VC_03511","verdict":"neither","rationale":"This critical review synthesizes evidentiary standards across 30 self-driving laboratory studies broadly without naming or specifically critiquing the target A-Lab study."}
+{"id":"VC_03512","verdict":"neither","rationale":"This meta-audit examines 133 ML-for-chemistry claims broadly without mentioning or specifically assessing the target A-Lab study."}
+{"id":"VC_03537","verdict":"neither","rationale":"This benchmark evaluates GPT-5.1 on a closed-loop colloidal catalysis experiment without referencing or testing ChemCrow or tool-augmented chemistry agents."}
+{"id":"VC_03554","verdict":"neither","rationale":"This benchmark evaluates AIMIP decadal climate-emulation models without naming or specifically evaluating NeuralGCM in the provided text."}
+{"id":"VC_03557","verdict":"confirmation_partial","rationale":"Directly compares NeuralGCM alongside other models, finding NeuralGCM retains summer land temperature memory better than ACE2 emulators while all tested AI models lose most soil-moisture precipitation memory."}
+{"id":"VC_03576","verdict":"neither","rationale":"This paper analyzes degenerate explanations in self-explainable GNNs generally and does not address antibiotics discovery or the target study."}
+{"id":"VC_03577","verdict":"neither","rationale":"This study compares Fingerprint RF and AttentiveFP attributions on an S. aureus screen without naming the target study or reporting conclusions in the provided text."}
+{"id":"VC_03601","verdict":"neither","rationale":"This study evaluates FuXi and GraphCast on extreme precipitation over complex terrain rather than testing the target probabilistic weather forecasting study."}
+{"id":"VC_03603","verdict":"neither","rationale":"With no candidate text provided, it cannot be verified that this article evaluates or critiques MatterGen."}
+{"id":"VC_03604","verdict":"neither","rationale":"This paper audits datasets and metrics for crystal structure prediction generative models (carbon-24, perov-5, MP-20) without mentioning or testing MatterGen."}
+{"id":"VC_03606","verdict":"neither","rationale":"This conceptual literature review analyzes failure modes of diffusion models for inverse materials design broadly without naming or empirically evaluating MatterGen."}

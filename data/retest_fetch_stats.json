@@ -1,0 +1,10 @@
+{
+  "in_scope_studies": 659,
+  "studies_with_usable_sample": 645,
+  "studies_404_or_no_doi": 14,
+  "studies_failed": 0,
+  "total_raw_s2_citations_scanned": 129733,
+  "sampled_citing_papers": 5125,
+  "sampled_with_context": 2476,
+  "sampled_with_abstract": 4823
+}

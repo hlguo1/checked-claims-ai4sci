@@ -1,0 +1,60 @@
+{"id":"ES2B_0121","verdict":"neither","rationale":"Boilerplate author correction stub gives no details on what changed, so text is insufficient to confirm a substantive claim change."}
+{"id":"ES2B_0122","verdict":"neither","rationale":"Author reply concerning a different study (Extended-DeepGS for soil water flow), not the target paper."}
+{"id":"ES2B_0123","verdict":"critique","rationale":"Peer-reviewed Science Comment directly names DM21 and disputes the target study's headline claim of generalization to strongly correlated systems."}
+{"id":"ES2B_0124","verdict":"neither","rationale":"Non-peer-reviewed ChemRxiv preprint, so it does not qualify as a peer-reviewed critique and does not confirm the target study."}
+{"id":"ES2B_0125","verdict":"neither","rationale":"Empty publisher correction notice provides insufficient text to verify any substantive change to a headline claim."}
+{"id":"ES2B_0126","verdict":"neither","rationale":"Non-peer-reviewed ESS Open Archive preprint studying near-future acoustic emission predictability without referencing or re-testing the target study."}
+{"id":"ES2B_0127","verdict":"neither","rationale":"Generic discussion of E(3)-equivariant network limits for magnetic ordering without naming NequIP or disputing its headline claims."}
+{"id":"ES2B_0128","verdict":"neither","rationale":"Non-peer-reviewed arXiv preprint auditing FAIRChem UMA OMol rather than referencing or testing NequIP."}
+{"id":"ES2B_0129","verdict":"neither","rationale":"Author reply concerning Francoeur et al. (2025) that only cites the target study in passing for further work."}
+{"id":"ES2B_0130","verdict":"neither","rationale":"Empty author correction notice provides insufficient text to verify any substantive change to a headline claim."}
+{"id":"ES2B_0131","verdict":"neither","rationale":"Candidate text is empty and the title alone does not establish a reference to or dispute of the target study."}
+{"id":"ES2B_0132","verdict":"neither","rationale":"Analyzes Ti-6Al-4V 2D diffractograms and favors simulated-data pre-training without referencing or re-testing the target Sr-Li-Al-O study."}
+{"id":"ES2B_0133","verdict":"neither","rationale":"Generic failure-mode essay on GNNs for metastable formation energies without naming or disputing the target carbon phase diagram study."}
+{"id":"ES2B_0134","verdict":"neither","rationale":"Discusses inter-family generalization limits of unnamed existing DL RNA models, providing insufficient text to confirm it specifically tests or disputes the target study."}
+{"id":"ES2B_0135","verdict":"neither","rationale":"Empty publisher correction notice provides insufficient text to verify any substantive change to a headline claim."}
+{"id":"ES2B_0136","verdict":"neither","rationale":"Empty publisher correction notice provides insufficient text to verify any substantive change to a headline claim."}
+{"id":"ES2B_0137","verdict":"neither","rationale":"Empty author correction notice provides insufficient text to verify any substantive change to a headline claim."}
+{"id":"ES2B_0138","verdict":"neither","rationale":"Comment explicitly targets van Gerwen et al. (2022) in MLST, not the target Rad-6 chemical reaction space study."}
+{"id":"ES2B_0139","verdict":"neither","rationale":"General failure-mode paper on locality in ML interatomic potentials without naming NequIP or disputing its headline claims."}
+{"id":"ES2B_0140","verdict":"neither","rationale":"Empty commentary record provides insufficient text to determine whether it disputes or re-tests ProtGPT2's headline claims."}
+{"id":"ES2B_0141","verdict":"neither","rationale":"Empty author reply concerning a GNN maximum-independent-set debate rather than the target DIRAC spin glass study."}
+{"id":"ES2B_0142","verdict":"neither","rationale":"Empty author correction notice provides insufficient text to verify any substantive change to a headline claim."}
+{"id":"ES2B_0143","verdict":"neither","rationale":"Non-peer-reviewed Research Square preprint benchmarking linear models on Tahoe-100M without naming or re-testing TranSiGen."}
+{"id":"ES2B_0144","verdict":"neither","rationale":"Science Comment explicitly disputes Ota et al. ('Ghost cytometry'), a different study from the target paper."}
+{"id":"ES2B_0145","verdict":"neither","rationale":"Empty author correction notice provides insufficient text to verify any substantive change to a headline claim."}
+{"id":"ES2B_0146","verdict":"neither","rationale":"Empty author correction notice provides insufficient text to verify any substantive change to a headline claim."}
+{"id":"ES2B_0147","verdict":"neither","rationale":"Empty author correction notice provides insufficient text to verify any substantive change to a headline claim."}
+{"id":"ES2B_0148","verdict":"neither","rationale":"Non-peer-reviewed Zenodo preprint evaluating single-compound tissue nominations without mentioning or re-testing BATCHIE."}
+{"id":"ES2B_0149","verdict":"neither","rationale":"Author correction only adds a missing funding acknowledgement, not a substantive change to any scientific claim."}
+{"id":"ES2B_0150","verdict":"neither","rationale":"Empty author correction notice provides insufficient text to verify any substantive change to a headline claim."}
+{"id":"ES2B_0151","verdict":"neither","rationale":"Empty author correction notice provides insufficient text to verify any substantive change to a headline claim."}
+{"id":"ES2B_0152","verdict":"neither","rationale":"Stub correction notice containing only a DOI link gives insufficient text to verify any substantive claim change."}
+{"id":"ES2B_0153","verdict":"neither","rationale":"Non-peer-reviewed ChemRxiv preprint analyzing short MD label noise and a random forest rather than re-testing the target multi-task GNN."}
+{"id":"ES2B_0154","verdict":"neither","rationale":"Empty author correction notice provides insufficient text to verify any substantive change to a headline claim."}
+{"id":"ES2B_0155","verdict":"neither","rationale":"Assesses 2003–2018 deep ocean warming via variational merging and does not reference or re-test the target study's 1960–1990 cooling headline claim."}
+{"id":"ES2B_0156","verdict":"neither","rationale":"Benchmarks unnamed stability models on double-mutant epistasis without mentioning Stability Oracle or disputing its single-mutant headline claim."}
+{"id":"ES2B_0157","verdict":"neither","rationale":"Non-peer-reviewed arXiv preprint studying near-future acoustic emission predictability without referencing or re-testing the target study."}
+{"id":"ES2B_0158","verdict":"neither","rationale":"Tests unnamed ML-assisted Monte Carlo samplers on random-graph Potts coloring rather than referencing or disputing DIRAC on spin glasses."}
+{"id":"ES2B_0159","verdict":"neither","rationale":"Candidate text is empty, providing insufficient evidence that it references or disputes the target study's headline claim."}
+{"id":"ES2B_0160","verdict":"neither","rationale":"Non-peer-reviewed arXiv preprint that does not name AILA or AFMBench and does not re-test the target study's headline claim."}
+{"id":"ES2B_0161","verdict":"neither","rationale":"Non-peer-reviewed ChemRxiv preprint evaluating Uni-Mol on autophagy modulators without referencing or re-testing TranSiGen."}
+{"id":"ES2B_0162","verdict":"neither","rationale":"Author reply concerning a different study on reaction barrier heights, not the target G2S structure-prediction paper."}
+{"id":"ES2B_0163","verdict":"neither","rationale":"Tests unnamed ML models on synthetic RNA data and discusses generic caveats without naming or directly disputing the target study."}
+{"id":"ES2B_0164","verdict":"neither","rationale":"Unrelated letter on TGF-beta pulmonary fibrosis biology with no reference to Geneformer or its headline claims."}
+{"id":"ES2B_0165","verdict":"neither","rationale":"Non-peer-reviewed Research Square preprint analyzing XenoFold memorization rather than referencing or re-testing RFdiffusion."}
+{"id":"ES2B_0166","verdict":"neither","rationale":"Empty author correction notice provides insufficient text to verify any substantive change to a headline claim."}
+{"id":"ES2B_0167","verdict":"neither","rationale":"Empty author correction notice provides insufficient text to verify any substantive change to a headline claim."}
+{"id":"ES2B_0168","verdict":"neither","rationale":"Empty publisher correction notice provides insufficient text to verify any substantive change to a headline claim."}
+{"id":"ES2B_0169","verdict":"neither","rationale":"General CSP dataset and match-rate metric critique (carbon-24, perov-5, MP-20) that never names CrystaLLM or disputes its headline claim."}
+{"id":"ES2B_0170","verdict":"neither","rationale":"Evaluates DeePMD-based neural network potentials for water rather than referencing or testing the target NequIP study."}
+{"id":"ES2B_0171","verdict":"neither","rationale":"Non-peer-reviewed arXiv preprint benchmarking 16 unnamed scRNA-seq imputation methods without mentioning scGNN."}
+{"id":"ES2B_0172","verdict":"neither","rationale":"Empty author correction notice provides insufficient text to verify any substantive change to a headline claim."}
+{"id":"ES2B_0173","verdict":"neither","rationale":"Empty author correction notice provides insufficient text to verify any substantive change to a headline claim."}
+{"id":"ES2B_0174","verdict":"neither","rationale":"Non-peer-reviewed arXiv preprint auditing commercial EV BMS state-of-health reporting rather than the target EIS coin-cell study."}
+{"id":"ES2B_0175","verdict":"neither","rationale":"Estimates capacity from early 180 s discharge voltage on 12 NASA/CALCE cells without referencing or re-testing the target voltage-relaxation study."}
+{"id":"ES2B_0176","verdict":"neither","rationale":"Boilerplate publisher correction stub gives no details on what changed, so text is insufficient to confirm a substantive claim change."}
+{"id":"ES2B_0177","verdict":"neither","rationale":"Evaluates offline OOD uncertainty calibration for active learning on property datasets without referencing or disputing the target closed-loop synthesis study."}
+{"id":"ES2B_0178","verdict":"neither","rationale":"Purely conceptual essay on transfer-learning boundaries with no empirical validation and no reference to the target study."}
+{"id":"ES2B_0179","verdict":"neither","rationale":"Meta-analysis of 19 unnamed studies on abundance–ubiquitination correlation does not reference or dispute the target DIA-MS profiling workflow's headline claim."}
+{"id":"ES2B_0180","verdict":"neither","rationale":"Author response defending the original study against a comment, excluded as an author reply rather than a correction, critique, or independent confirmation."}

@@ -1,0 +1,60 @@
+{"id":"ES2B_0121","verdict":"neither","rationale":"Bare amendment notice provides no text showing whether a headline claim changed."}
+{"id":"ES2B_0122","verdict":"neither","rationale":"Author reply concerning a different paper on soil water flow equations."}
+{"id":"ES2B_0123","verdict":"critique","rationale":"Peer-reviewed Science Comment by non-authors explicitly disputing DM21's generalization claim for strongly correlated systems."}
+{"id":"ES2B_0124","verdict":"neither","rationale":"ChemRxiv preprint, which is excluded from critique/confirmation labels."}
+{"id":"ES2B_0125","verdict":"neither","rationale":"Empty Publisher Correction notice lacks text indicating any headline claim change."}
+{"id":"ES2B_0126","verdict":"neither","rationale":"ESS Open Archive preprint, which is excluded from critique/confirmation labels."}
+{"id":"ES2B_0127","verdict":"neither","rationale":"Addresses out-of-scope magnetic ordering for E(3)-equivariant networks generally without disputing the study's non-magnetic accuracy or data-efficiency claims."}
+{"id":"ES2B_0128","verdict":"neither","rationale":"arXiv preprint evaluating a different model (FAIRChem UMA), excluded by preprint rule."}
+{"id":"ES2B_0129","verdict":"neither","rationale":"Author reply about a different paper (Francoeur et al. 2025) that only briefly mentions this study."}
+{"id":"ES2B_0130","verdict":"neither","rationale":"Empty Author Correction notice lacks text indicating any headline claim change."}
+{"id":"ES2B_0131","verdict":"neither","rationale":"Empty candidate text provides insufficient information to assess the relationship."}
+{"id":"ES2B_0132","verdict":"neither","rationale":"Case study on Ti-6Al-4V diffractograms supports simulated-data pretraining rather than disputing or reproducing the study's Sr-Li-Al-O phase-identification claim."}
+{"id":"ES2B_0133","verdict":"neither","rationale":"General failure-mode discussion of GNN formation-energy models on metastable phases without testing or disputing the study's carbon phase-diagram workflow."}
+{"id":"ES2B_0134","verdict":"critique","rationale":"Peer-reviewed Bioinformatics study by non-authors providing inter-family cross-validation evidence that many existing deep learning RNA secondary structure models fail to generalize."}
+{"id":"ES2B_0135","verdict":"neither","rationale":"Empty Publisher Correction notice lacks text indicating any headline claim change."}
+{"id":"ES2B_0136","verdict":"neither","rationale":"Empty Publisher Correction notice lacks text indicating any headline claim change."}
+{"id":"ES2B_0137","verdict":"neither","rationale":"Empty Author Correction notice lacks text indicating any headline claim change."}
+{"id":"ES2B_0138","verdict":"neither","rationale":"Comment explicitly targeting a different paper (van Gerwen et al. 2022) on reaction barrier heights."}
+{"id":"ES2B_0139","verdict":"neither","rationale":"General failure-mode study of locality in ML potentials for charge-transfer materials without disputing the study's specific headline claims."}
+{"id":"ES2B_0140","verdict":"neither","rationale":"Empty CommentIn text provides insufficient information to classify as critique or confirmation."}
+{"id":"ES2B_0141","verdict":"neither","rationale":"Empty author reply concerning a different topic (graph neural networks for maximum independent set)."}
+{"id":"ES2B_0142","verdict":"neither","rationale":"Empty Author Correction notice lacks text indicating any headline claim change."}
+{"id":"ES2B_0143","verdict":"neither","rationale":"Research Square preprint, which is excluded from critique/confirmation labels."}
+{"id":"ES2B_0144","verdict":"neither","rationale":"Editorial Comment targeting a different paper (Ota et al. 2018 on ghost cytometry)."}
+{"id":"ES2B_0145","verdict":"neither","rationale":"Empty Author Correction notice lacks text indicating any headline claim change."}
+{"id":"ES2B_0146","verdict":"neither","rationale":"Empty Author Correction notice lacks text indicating any headline claim change."}
+{"id":"ES2B_0147","verdict":"neither","rationale":"Empty Author Correction notice lacks text indicating any headline claim change."}
+{"id":"ES2B_0148","verdict":"neither","rationale":"Zenodo preprint, which is excluded from critique/confirmation labels."}
+{"id":"ES2B_0149","verdict":"neither","rationale":"Author Correction only adds a missing funding acknowledgement."}
+{"id":"ES2B_0150","verdict":"neither","rationale":"Empty Author Correction notice lacks text indicating any headline claim change."}
+{"id":"ES2B_0151","verdict":"neither","rationale":"Empty Author Correction notice lacks text indicating any headline claim change."}
+{"id":"ES2B_0152","verdict":"neither","rationale":"Bare correction link provides no text showing whether a headline claim changed."}
+{"id":"ES2B_0153","verdict":"neither","rationale":"ChemRxiv preprint, which is excluded from critique/confirmation labels."}
+{"id":"ES2B_0154","verdict":"neither","rationale":"Empty Author Correction notice lacks text indicating any headline claim change."}
+{"id":"ES2B_0155","verdict":"neither","rationale":"Variational analysis of 2003-2018 deep ocean warming does not re-test or dispute the study's 1946-2019 ANN reconstruction or 1960-1990 cooling claim."}
+{"id":"ES2B_0156","verdict":"neither","rationale":"Evaluates double-point mutation epistasis across models generally while acknowledging single-point advances, without disputing the study's headline claims."}
+{"id":"ES2B_0157","verdict":"neither","rationale":"arXiv preprint, which is excluded from critique/confirmation labels."}
+{"id":"ES2B_0158","verdict":"neither","rationale":"Tests ML-assisted Monte Carlo sampling on Potts/graph-coloring problems rather than the study's deep RL solver for Edwards-Anderson spin glass ground states."}
+{"id":"ES2B_0159","verdict":"neither","rationale":"Empty candidate text provides insufficient information to determine whether this study's headline claims are disputed."}
+{"id":"ES2B_0160","verdict":"neither","rationale":"arXiv preprint, which is excluded from critique/confirmation labels."}
+{"id":"ES2B_0161","verdict":"neither","rationale":"ChemRxiv preprint, which is excluded from critique/confirmation labels."}
+{"id":"ES2B_0162","verdict":"neither","rationale":"Author reply concerning a different paper on physics-based representations for chemical reactions."}
+{"id":"ES2B_0163","verdict":"neither","rationale":"Synthetic-data study noting general caveats (such as quadratic base-pair scaling) for unspecified RNA ML models that still capture many properties."}
+{"id":"ES2B_0164","verdict":"neither","rationale":"Letter concerning pulmonary fibrosis biology with a general mention of AI-assisted single-cell models."}
+{"id":"ES2B_0165","verdict":"neither","rationale":"Research Square preprint, which is excluded from critique/confirmation labels."}
+{"id":"ES2B_0166","verdict":"neither","rationale":"Empty Author Correction notice lacks text indicating any headline claim change."}
+{"id":"ES2B_0167","verdict":"neither","rationale":"Empty Author Correction notice lacks text indicating any headline claim change."}
+{"id":"ES2B_0168","verdict":"neither","rationale":"Empty Publisher Correction notice lacks text indicating any headline claim change."}
+{"id":"ES2B_0169","verdict":"neither","rationale":"General critique of carbon-24, perov-5, MP-20 benchmarks and match-rate metrics not cited in the study's abstract."}
+{"id":"ES2B_0170","verdict":"neither","rationale":"Evaluates DeePMD neural network potentials on water rather than the study's E(3)-equivariant GNN architecture."}
+{"id":"ES2B_0171","verdict":"neither","rationale":"arXiv preprint, which is excluded from critique/confirmation labels."}
+{"id":"ES2B_0172","verdict":"neither","rationale":"Empty Author Correction notice lacks text indicating any headline claim change."}
+{"id":"ES2B_0173","verdict":"neither","rationale":"Empty Author Correction notice lacks text indicating any headline claim change."}
+{"id":"ES2B_0174","verdict":"neither","rationale":"arXiv preprint, which is excluded from critique/confirmation labels."}
+{"id":"ES2B_0175","verdict":"neither","rationale":"Uses early discharge-onset voltage on NASA/CALCE cells rather than the study's voltage-relaxation method or commercial cell datasets."}
+{"id":"ES2B_0176","verdict":"neither","rationale":"Bare amendment notice provides no text showing whether a headline claim changed."}
+{"id":"ES2B_0177","verdict":"neither","rationale":"General study of OOD uncertainty calibration in benchmark property prediction without disputing the study's autonomous active-learning synthesis platform."}
+{"id":"ES2B_0178","verdict":"neither","rationale":"Conceptual discussion paper without empirical validation that does not dispute the study's specific transfer-learning results."}
+{"id":"ES2B_0179","verdict":"neither","rationale":"Meta-analysis finding no protein-abundance to ubiquitination correlation does not dispute or reproduce the study's DIA-MS profiling workflow."}
+{"id":"ES2B_0180","verdict":"neither","rationale":"Author response defending the original paper, which is excluded from critique labels."}

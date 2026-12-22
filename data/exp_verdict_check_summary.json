@@ -1,0 +1,28 @@
+{
+  "target_studies": 2086,
+  "total_dedup_candidates": 2043,
+  "by_group": {
+    "2024_25": {
+      "total": 729,
+      "by_route": {
+        "citing_screen": 688,
+        "crossref": 10,
+        "letter_route": 4,
+        "pubmed": 27
+      },
+      "direct_stage2": 23,
+      "to_stage1": 706
+    },
+    "ncomms": {
+      "total": 1314,
+      "by_route": {
+        "citing_screen": 1235,
+        "crossref": 63,
+        "letter_route": 11,
+        "pubmed": 5
+      },
+      "direct_stage2": 86,
+      "to_stage1": 1228
+    }
+  }
+}

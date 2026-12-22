@@ -1,0 +1,85 @@
+{"id":"EIND_0082","verdict":"neither","rationale":"Background citation about AI-driven synthesis robustness without disputing, correcting, or re-testing the target study's headline claim."}
+{"id":"EIND_0084","verdict":"neither","rationale":"Neutrally mentions decade-scale SAR flood climatologies as context and critiques fixed thresholds rather than the target study's deep learning headline claim."}
+{"id":"EIND_0012","verdict":"neither","rationale":"Author correction only adds a missing author affiliation without affecting the headline claim."}
+{"id":"EIND_0069","verdict":"neither","rationale":"Unreviewed arXiv review neutrally citing the target study as an example using dynamical forecasts as inputs."}
+{"id":"EIND_0067","verdict":"neither","rationale":"Truncated novelty contrast distinguishing the Elegant distribution from prior Fritz-distribution experiments without disputing the target study's nonclassicality claim."}
+{"id":"EIND_0081","verdict":"neither","rationale":"Cites target work only for a CD measurement protocol without venue confirmation, dispute, or re-test of the headline claim."}
+{"id":"EIND_0054","verdict":"neither","rationale":"Adopts the target study's rooftop area fraction assumption rather than disputing, correcting, or re-testing its headline claim."}
+{"id":"EIND_0030","verdict":"neither","rationale":"Publisher correction contains only a generic amendment link stub with insufficient text to assess any headline-claim impact."}
+{"id":"EIND_0036","verdict":"neither","rationale":"Author correction clarifies Methods architecture details and equation typos while explicitly stating that results and conclusions are unaffected."}
+{"id":"EIND_0024","verdict":"neither","rationale":"Publisher correction fixes a minor caption shift between Fig. 2b and 2c without altering the headline claim."}
+{"id":"EIND_0008","verdict":"neither","rationale":"Author correction only adds an omitted funding grant and acknowledgement text."}
+{"id":"EIND_0064","verdict":"neither","rationale":"Positive background citation noting ML forecasting methods can enhance prediction capabilities without dispute or re-test."}
+{"id":"EIND_0049","verdict":"neither","rationale":"Truncated context fragment with no venue provides insufficient text to establish a peer-reviewed dispute of the headline claim."}
+{"id":"EIND_0028","verdict":"neither","rationale":"Publisher correction only fixes a punctuation typo in an author name (E. Zhou to E Zhou)."}
+{"id":"EIND_0011","verdict":"neither","rationale":"Author correction only updates an author's affiliation."}
+{"id":"EIND_0018","verdict":"neither","rationale":"Author correction contains only a generic amendment link stub with insufficient text to evaluate headline-claim impact."}
+{"id":"EIND_0053","verdict":"neither","rationale":"Methodological framing moves beyond static PV efficiency assumptions across four cited studies without disputing or re-testing the target study's global estimate."}
+{"id":"EIND_0077","verdict":"neither","rationale":"Fusion plasma diagnostic context does not refer to the target insect wing hinge study."}
+{"id":"EIND_0061","verdict":"neither","rationale":"Background citation about manually adjusting 3D printing parameters without disputing, correcting, or re-testing the target study."}
+{"id":"EIND_0058","verdict":"neither","rationale":"bioRxiv preprint discusses chemical extraction of microbial communities, which is neither peer-reviewed nor aimed at the target study's soil carbon mapping claim."}
+{"id":"EIND_0047","verdict":"neither","rationale":"Cites the target study only to define the crosstalk metric without disputing or re-testing its headline claim."}
+{"id":"EIND_0042","verdict":"neither","rationale":"Correction removes an erroneous ΔRD1 label from a strain name without indicating any change to results or the headline claim."}
+{"id":"EIND_0026","verdict":"neither","rationale":"Publisher correction fixes datapoint labels in Figure 3e and 3f without stating any change to the headline claim."}
+{"id":"EIND_0041","verdict":"neither","rationale":"Correction replaces an incorrectly appearing Fig. 6 with no text indicating any change or rescoping of the headline claim."}
+{"id":"EIND_0010","verdict":"neither","rationale":"Author correction replaces an inadvertently duplicated Fig. 2 image without affecting the headline claim."}
+{"id":"EIND_0048","verdict":"neither","rationale":"Uses and fine-tunes AutoRT as a benchmarking tool without disputing or re-testing the target study's neoantigen prioritization claim."}
+{"id":"EIND_0038","verdict":"neither","rationale":"Candidate abstract describes the Willow quantum memory experiment and does not refer to the target error-decoding study."}
+{"id":"EIND_0021","verdict":"neither","rationale":"Author correction replaces a duplicated panel image in Fig. 3f without altering the headline claim."}
+{"id":"EIND_0079","verdict":"neither","rationale":"Cites target work supportively regarding AlphaFold confidence errors rather than disputing or re-testing Cfold's headline claim."}
+{"id":"EIND_0050","verdict":"neither","rationale":"bioRxiv preprint notes general DL ion mobility improvements and spectral-library tool gaps without disputing or re-testing the target CCS prediction claim."}
+{"id":"EIND_0013","verdict":"neither","rationale":"Author correction only adds omitted grant numbers to the Acknowledgements section."}
+{"id":"EIND_0016","verdict":"neither","rationale":"Author correction only adds omitted page numbers in the reference list."}
+{"id":"EIND_0009","verdict":"neither","rationale":"Author correction fixes a single PDB ID text error (1G9B to 1U6B) in Methods without altering the headline claim."}
+{"id":"EIND_0001","verdict":"neither","rationale":"Author correction only adds an omitted funding grant acknowledgement."}
+{"id":"EIND_0017","verdict":"neither","rationale":"Author correction only restores an omitted scale bar in Fig. 4."}
+{"id":"EIND_0051","verdict":"neither","rationale":"Context about prediabetes reversibility does not refer to the target peptide collisional cross-section study."}
+{"id":"EIND_0031","verdict":"neither","rationale":"Publisher correction only adds two omitted corresponding authors."}
+{"id":"EIND_0044","verdict":"neither","rationale":"Author reply defending the original study against Song et al., explicitly excluded under the checklist."}
+{"id":"EIND_0075","verdict":"neither","rationale":"Neutral review mention that public datasets were used to develop glycopeptide fragmentation models without dispute or re-test."}
+{"id":"EIND_0040","verdict":"neither","rationale":"Erratum text is empty, providing insufficient information to assess any headline-claim impact."}
+{"id":"EIND_0015","verdict":"neither","rationale":"Author correction replaces an older uploaded version of Fig. 5 and its source data without stating any change to the headline claim."}
+{"id":"EIND_0005","verdict":"neither","rationale":"Author correction only adds an omitted grant acknowledgement."}
+{"id":"EIND_0004","verdict":"neither","rationale":"Author correction only fixes three Fig. 5 to Fig. 4 cross-reference typos while keeping all numerical findings unchanged."}
+{"id":"EIND_0066","verdict":"neither","rationale":"bioRxiv preprint cites the target protein expression finding as supporting analogy in a different domain rather than re-testing it."}
+{"id":"EIND_0035","verdict":"neither","rationale":"Author correction only adds a missing software reference (Rackers et al.)."}
+{"id":"EIND_0006","verdict":"neither","rationale":"Author correction only fixes the spelling of an author's name (Jingang Lan to Jinggang Lan)."}
+{"id":"EIND_0039","verdict":"neither","rationale":"Cites target work as an example of muscle-activity recording needed to test the beetle paper's own conclusions rather than critiquing or re-testing the fly study."}
+{"id":"EIND_0062","verdict":"neither","rationale":"bioRxiv preprint mentions a general biomarker-artifact caveat across aging studies rather than presenting a peer-reviewed dispute of the target headline claim."}
+{"id":"EIND_0052","verdict":"neither","rationale":"Critique sentence concerns the NEP model's water compressibility error and does not clearly refer to the target SCFNN study."}
+{"id":"EIND_0019","verdict":"neither","rationale":"Author correction only updates an author's affiliation."}
+{"id":"EIND_0033","verdict":"neither","rationale":"Benchmark abstract evaluates ten scRNA-seq batch correction methods without naming DESC or reporting whether/how it was tested."}
+{"id":"EIND_0057","verdict":"neither","rationale":"bioRxiv preprint neutrally lists the study among viral genome reanalysis papers without disputing or re-testing PHAMB's headline claim."}
+{"id":"EIND_0078","verdict":"neither","rationale":"Review article gives general methodological recommendations citing the study without disputing, correcting, or re-testing it."}
+{"id":"EIND_0020","verdict":"neither","rationale":"Author correction only restores a missing table in the lower half of Fig. 7 without altering the headline claim."}
+{"id":"EIND_0027","verdict":"neither","rationale":"Publisher correction contains only a generic amendment link stub with insufficient text to evaluate headline-claim impact."}
+{"id":"EIND_0063","verdict":"neither","rationale":"IP3R2 structural study cites prior IP3R1/IP3R3 conformations as consistent context rather than re-testing the target study's headline claim."}
+{"id":"EIND_0007","verdict":"neither","rationale":"Author correction only changes the designated corresponding author."}
+{"id":"EIND_0003","verdict":"neither","rationale":"Author correction updates omitted authorship, affiliations, funding, contributions, and a supplementary data-collection year typo without affecting the headline claim."}
+{"id":"EIND_0002","verdict":"neither","rationale":"Author correction only adds an omitted prior-work reference in the Introduction."}
+{"id":"EIND_0076","verdict":"neither","rationale":"Cites target work among studies reporting issues in structure-based generative models rather than disputing or re-testing the target study's headline claim."}
+{"id":"EIND_0065","verdict":"neither","rationale":"Only generically cites AI/ML forecasting methods [45,46] in a GMOC study without critiquing or re-testing the IOD prediction claim."}
+{"id":"EIND_0068","verdict":"neither","rationale":"Passing positive background citation of AI-authentication systems for PUFs, with no dispute or re-test of the target study."}
+{"id":"EIND_0023","verdict":"neither","rationale":"Publisher correction only replaces an uncorrected proof PDF with no stated change to the headline claim."}
+{"id":"EIND_0045","verdict":"neither","rationale":"Author reply defending the target study's findings and methodology against Brandes et al., excluded from corrections and non-author critiques."}
+{"id":"EIND_0055","verdict":"neither","rationale":"Cites [18] only as background motivation accepting that missing data can fool topological-phase classifiers, without disputing or re-testing the target study."}
+{"id":"EIND_0060","verdict":"neither","rationale":"Perspective article with a generic grouped citation [99,159] on distribution shifts, without specifically critiquing or re-testing the target study."}
+{"id":"EIND_0037","verdict":"neither","rationale":"Author correction fixes a spike-extraction bug and increases unit counts in updated figures, but states all results, effect sizes, and conclusions remain unchanged with no headline-claim change or rescoping."}
+{"id":"EIND_0056","verdict":"neither","rationale":"Only notes a methodological choice (not defining regions from histological annotations) without disputing or re-testing the triple-axis headline claim."}
+{"id":"EIND_0074","verdict":"neither","rationale":"arXiv preprint (not peer-reviewed) making a general grouped remark about AF3 and related methods [1,5,6] without specifically disputing or re-testing RFAA's headline claim."}
+{"id":"EIND_0034","verdict":"neither","rationale":"Corrigendum only adds a missing funding acknowledgement, excluded from substantive corrections."}
+{"id":"EIND_0046","verdict":"neither","rationale":"Erratum replaces mislabeled sample names in supplementary Data S1 sheet 1 and states authors' conclusions are unaffected, with no change to the headline claim."}
+{"id":"EIND_0080","verdict":"neither","rationale":"bioRxiv preprint on Archaea merely citing a branch-filtering script [15], with no critique or re-test of the bacterial oxygen-adaptation headline claim."}
+{"id":"EIND_0083","verdict":"neither","rationale":"Review article with a generic grouped citation [29,30] on input-data biases, without critiquing or re-testing the target study."}
+{"id":"EIND_0043","verdict":"neither","rationale":"Correction replaces Fig. 2 and its legend without specifying the error or any substantive change to the headline claim (insufficient text)."}
+{"id":"EIND_0029","verdict":"neither","rationale":"Stub publisher correction notice linking to an amendment with no details of what changed (insufficient text)."}
+{"id":"EIND_0014","verdict":"neither","rationale":"Minor figure axis-label typo ('N' instead of 'S' in Fig. 3) with no effect on the headline claim."}
+{"id":"EIND_0070","verdict":"neither","rationale":"Grouped positive background citation [22-25] in a soil-moisture forecasting paper, with no dispute or re-test of the ABC headline claim."}
+{"id":"EIND_0085","verdict":"neither","rationale":"Only cites (Liu et al., 2025) for ERA5-Land input rationale, with no dispute or re-test of the global riverine phosphorus flux claim."}
+{"id":"EIND_0071","verdict":"neither","rationale":"bioRxiv preprint (not peer-reviewed) making a general grouped caution about cross-validated rescoring [17-20] without specifically disputing or re-testing MSBooster."}
+{"id":"EIND_0059","verdict":"neither","rationale":"General forward-looking remark citing (Schlüter et al. 2022) on image-processing algorithms, with no dispute or re-test of the target soil-carbon claim."}
+{"id":"EIND_0022","verdict":"neither","rationale":"Publisher correction only fixes mistaken hyperlinks to Figs. 3 and 4 with no change to the scientific results or headline claim."}
+{"id":"EIND_0032","verdict":"neither","rationale":"Publisher correction only updates the copyright holder statement, with no impact on the scientific claims."}
+{"id":"EIND_0072","verdict":"neither","rationale":"Grouped citation [28-32] noting a general, non-altering PAM-site limitation of SGE screens in an IL2RG study, without disputing or re-testing DDX3X."}
+{"id":"EIND_0073","verdict":"neither","rationale":"Review snippet with grouped citations on 3D vs. sequence representations and no abstract, showing no dispute or re-test of RFAA."}
+{"id":"EIND_0025","verdict":"neither","rationale":"Publisher correction only fixes minor spacing in a Methods PDF code snippet (HTML was already correct), with no effect on headline claims."}

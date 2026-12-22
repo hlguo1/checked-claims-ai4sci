@@ -1,0 +1,1196 @@
+{"id": "W4411085599", "scope": "in", "reason": "primary ML phage protein structure modeling", "c1": 1, "c2d": 0, "c3a": 2, "c3i": 0, "c4": 0}
+{"id": "W4413946394", "scope": "out", "reason": "optimization_only", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4404955830", "scope": "in", "reason": "primary ML materials phase transition simulation", "c1": 1, "c2d": 0, "c3a": 0, "c3i": 0, "c4": 0}
+{"id": "W4409725225", "scope": "out", "reason": "human_social", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4403092215", "scope": "in", "reason": "primary DL de novo RNA splicing design", "c1": 1, "c2d": 2, "c3a": 2, "c3i": 0, "c4": 1}
+{"id": "W4391952897", "scope": "out", "reason": "human_social", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4399940417", "scope": "out", "reason": "non_primary", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4411763885", "scope": "out", "reason": "insufficient", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4417002169", "scope": "in", "reason": "primary DL enhanced molecular pathway sampling", "c1": 2, "c2d": 0, "c3a": 0, "c3i": 1, "c4": 0}
+{"id": "W4411336038", "scope": "out", "reason": "non_primary", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4407762195", "scope": "in", "reason": "primary ML MEG temporal autocorrelation age", "c1": 1, "c2d": 0, "c3a": 1, "c3i": 0, "c4": 0}
+{"id": "W4407764706", "scope": "out", "reason": "clinical", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4409284903", "scope": "in", "reason": "primary ML-guided robotic mouse craniotomy", "c1": 1, "c2d": 0, "c3a": 2, "c3i": 2, "c4": 0}
+{"id": "W4407392305", "scope": "in", "reason": "primary ML battery electrolyte salt discovery", "c1": 1, "c2d": 2, "c3a": 2, "c3i": 0, "c4": 0}
+{"id": "W4411085887", "scope": "in", "reason": "primary AI myofibroblast drug combination screen", "c1": 1, "c2d": 2, "c3a": 2, "c3i": 1, "c4": 0}
+{"id": "W4405967836", "scope": "in", "reason": "primary DL filter-free fluorescence microscopy", "c1": 1, "c2d": 0, "c3a": 2, "c3i": 0, "c4": 0}
+{"id": "W4406794696", "scope": "in", "reason": "primary multiagent AI alloy design", "c1": 1, "c2d": 1, "c3a": 0, "c3i": 1, "c4": 0}
+{"id": "W4416956299", "scope": "in", "reason": "primary generative AI de novo enzyme design", "c1": 2, "c2d": 2, "c3a": 2, "c3i": 0, "c4": 1}
+{"id": "W4411272772", "scope": "out", "reason": "no_ml", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4416714798", "scope": "out", "reason": "human_social", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4413755949", "scope": "in", "reason": "primary DL NMR Laplace inversion reconstruction", "c1": 1, "c2d": 0, "c3a": 0, "c3i": 0, "c4": 0}
+{"id": "W4408358081", "scope": "in", "reason": "primary ML pressure sensor typing auth", "c1": 1, "c2d": 0, "c3a": 2, "c3i": 2, "c4": 0}
+{"id": "W4416515598", "scope": "out", "reason": "pure_ai", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4407169115", "scope": "out", "reason": "pure_ai", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4403588199", "scope": "out", "reason": "no_ml", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4390604183", "scope": "in", "reason": "primary active learning protein condensate physics", "c1": 1, "c2d": 1, "c3a": 0, "c3i": 1, "c4": 0}
+{"id": "W4414690449", "scope": "out", "reason": "no_ml", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4410030884", "scope": "out", "reason": "human_social", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4399118353", "scope": "out", "reason": "no_ml", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4403824387", "scope": "out", "reason": "clinical", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4415285962", "scope": "in", "reason": "primary DL ocean chlorophyll trend analysis", "c1": 1, "c2d": 0, "c3a": 1, "c3i": 0, "c4": 0}
+{"id": "W4407010912", "scope": "in", "reason": "primary AI neoepitope discovery in mice", "c1": 1, "c2d": 2, "c3a": 2, "c3i": 0, "c4": 0}
+{"id": "W4410886461", "scope": "in", "reason": "primary MLMD davemaoite superionicity simulation", "c1": 2, "c2d": 0, "c3a": 0, "c3i": 0, "c4": 0}
+{"id": "W4408358313", "scope": "in", "reason": "primary FNO heat flux closure Landau damping", "c1": 2, "c2d": 0, "c3a": 0, "c3i": 0, "c4": 2}
+{"id": "W4412490772", "scope": "out", "reason": "insufficient", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4402438386", "scope": "in", "reason": "primary ML potential MD water contact layer", "c1": 2, "c2d": 0, "c3a": 0, "c3i": 1, "c4": 0}
+{"id": "W4392529715", "scope": "in", "reason": "primary DL T cell calcium signaling prediction", "c1": 1, "c2d": 0, "c3a": 1, "c3i": 0, "c4": 0}
+{"id": "W4407956700", "scope": "out", "reason": "clinical", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4403062871", "scope": "out", "reason": "no_ml", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4400449793", "scope": "out", "reason": "human_social", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4399529347", "scope": "out", "reason": "clinical", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4392602545", "scope": "out", "reason": "no_ml", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4390959363", "scope": "out", "reason": "pure_ai", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4416515339", "scope": "out", "reason": "clinical", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4393187650", "scope": "out", "reason": "human_social", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4414941471", "scope": "in", "reason": "primary DL Mars dust devil wind tracking", "c1": 1, "c2d": 0, "c3a": 1, "c3i": 0, "c4": 0}
+{"id": "W4393038230", "scope": "in", "reason": "primary NN primate proprioception dynamics", "c1": 1, "c2d": 0, "c3a": 1, "c3i": 0, "c4": 0}
+{"id": "W4403405969", "scope": "out", "reason": "non_primary", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4411336097", "scope": "out", "reason": "human_social", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4402186921", "scope": "out", "reason": "pure_ai", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4416955839", "scope": "out", "reason": "human_social", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4402454700", "scope": "out", "reason": "no_ml", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4414003396", "scope": "out", "reason": "human_social", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4409157280", "scope": "in", "reason": "primary active learning OER catalyst discovery", "c1": 1, "c2d": 2, "c3a": 2, "c3i": 1, "c4": 1}
+{"id": "W4391824284", "scope": "in", "reason": "primary ML first-principles thermal conductivity", "c1": 1, "c2d": 0, "c3a": 0, "c3i": 0, "c4": 0}
+{"id": "W4416222349", "scope": "in", "reason": "primary plasmonic ANN optical signal processing", "c1": 1, "c2d": 0, "c3a": 2, "c3i": 0, "c4": 0}
+{"id": "W4410776475", "scope": "in", "reason": "primary ML-assisted aaRS evolution in mice", "c1": 1, "c2d": 2, "c3a": 2, "c3i": 0, "c4": 1}
+{"id": "W4411948293", "scope": "out", "reason": "human_social", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4391563878", "scope": "in", "reason": "primary AF2 proteome homo-oligomer atlas", "c1": 1, "c2d": 2, "c3a": 2, "c3i": 0, "c4": 0}
+{"id": "W4417439479", "scope": "out", "reason": "insufficient", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4410816436", "scope": "in", "reason": "primary DL global lake surface seasonality", "c1": 1, "c2d": 0, "c3a": 1, "c3i": 0, "c4": 0}
+{"id": "W4400279533", "scope": "out", "reason": "no_ml", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4391418260", "scope": "out", "reason": "clinical", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4414857975", "scope": "out", "reason": "pure_ai", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4411932262", "scope": "out", "reason": "human_social", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4406440058", "scope": "in", "reason": "primary ESM3 generative fluorescent protein", "c1": 1, "c2d": 2, "c3a": 2, "c3i": 0, "c4": 1}
+{"id": "W4398201937", "scope": "in", "reason": "primary DNN Drosophila neural population code", "c1": 1, "c2d": 0, "c3a": 1, "c3i": 0, "c4": 1}
+{"id": "W4403243536", "scope": "out", "reason": "non_primary", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4410809629", "scope": "in", "reason": "primary active learning SARS-CoV-2 inhibitor", "c1": 2, "c2d": 2, "c3a": 2, "c3i": 1, "c4": 1}
+{"id": "W4402303007", "scope": "out", "reason": "clinical", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4400978439", "scope": "out", "reason": "non_primary", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4402966422", "scope": "in", "reason": "primary ML genomic structural variation", "c1": 1, "c2d": 0, "c3a": 2, "c3i": 0, "c4": 0}
+{"id": "W4408348215", "scope": "out", "reason": "no_ml", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4392903550", "scope": "in", "reason": "primary ML rice yield climate prediction", "c1": 1, "c2d": 0, "c3a": 1, "c3i": 0, "c4": 0}
+{"id": "W4407956939", "scope": "out", "reason": "no_ml", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4399376491", "scope": "out", "reason": "pure_ai", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4417436019", "scope": "out", "reason": "optimization_only", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4416775273", "scope": "out", "reason": "no_ml", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4417251398", "scope": "out", "reason": "pure_ai", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4403510769", "scope": "in", "reason": "primary ML global forest fire emissions", "c1": 1, "c2d": 0, "c3a": 1, "c3i": 0, "c4": 0}
+{"id": "W4416965523", "scope": "in", "reason": "primary ML proteome IDR condensation prediction", "c1": 1, "c2d": 0, "c3a": 1, "c3i": 0, "c4": 0}
+{"id": "W4414957828", "scope": "in", "reason": "primary generative ML GFDT forced response", "c1": 2, "c2d": 0, "c3a": 0, "c3i": 0, "c4": 0}
+{"id": "W4393180737", "scope": "out", "reason": "human_social", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4392094125", "scope": "out", "reason": "human_social", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4399803256", "scope": "out", "reason": "pure_ai", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4404105438", "scope": "out", "reason": "clinical", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4399425567", "scope": "out", "reason": "no_ml", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4408361081", "scope": "out", "reason": "no_ml", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4403511027", "scope": "out", "reason": "human_social", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4390590981", "scope": "in", "reason": "primary DeepONet 3D acoustic wave emulation", "c1": 2, "c2d": 0, "c3a": 0, "c3i": 0, "c4": 0}
+{"id": "W4408345644", "scope": "out", "reason": "clinical", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4416293944", "scope": "out", "reason": "no_ml", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4414152979", "scope": "out", "reason": "pure_ai", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4411208761", "scope": "out", "reason": "clinical", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4396789611", "scope": "in", "reason": "primary DL mass spec mosquito age prediction", "c1": 1, "c2d": 0, "c3a": 2, "c3i": 0, "c4": 0}
+{"id": "W4391163943", "scope": "in", "reason": "primary mechanistic ML fibroblast signaling", "c1": 2, "c2d": 0, "c3a": 2, "c3i": 0, "c4": 2}
+{"id": "W4409493956", "scope": "out", "reason": "pure_ai", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4414938342", "scope": "in", "reason": "primary SE3 GNN enzyme specificity prediction", "c1": 2, "c2d": 0, "c3a": 1, "c3i": 0, "c4": 2}
+{"id": "W4408780429", "scope": "out", "reason": "non_primary", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4403483246", "scope": "out", "reason": "non_primary", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4390569759", "scope": "in", "reason": "primary ML 100-km quantum key distribution", "c1": 1, "c2d": 0, "c3a": 2, "c3i": 2, "c4": 0}
+{"id": "W4405517091", "scope": "in", "reason": "primary AI lower-limb exoskeleton control", "c1": 1, "c2d": 0, "c3a": 2, "c3i": 2, "c4": 0}
+{"id": "W4408695482", "scope": "in", "reason": "primary transformer metasurface hologram design", "c1": 1, "c2d": 1, "c3a": 0, "c3i": 0, "c4": 2}
+{"id": "W4406167408", "scope": "out", "reason": "no_ml", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4415671971", "scope": "out", "reason": "non_primary", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4409725222", "scope": "out", "reason": "pure_ai", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4405610868", "scope": "out", "reason": "human_social", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4411690475", "scope": "out", "reason": "non_primary", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4409723582", "scope": "out", "reason": "no_ml", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4416179022", "scope": "out", "reason": "pure_ai", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4417091407", "scope": "in", "reason": "primary ML protein-glycan cross-chiral binding", "c1": 2, "c2d": 2, "c3a": 2, "c3i": 0, "c4": 0}
+{"id": "W4409796714", "scope": "out", "reason": "pure_ai", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4411193869", "scope": "in", "reason": "primary ML human kidney lipid atlas", "c1": 1, "c2d": 0, "c3a": 2, "c3i": 0, "c4": 0}
+{"id": "W4412604982", "scope": "out", "reason": "pure_ai", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4416965420", "scope": "in", "reason": "primary DL comparative X-ray crystallography", "c1": 2, "c2d": 0, "c3a": 1, "c3i": 0, "c4": 1}
+{"id": "W7117329996", "scope": "in", "reason": "primary diffusion Perturb-seq response prediction", "c1": 1, "c2d": 0, "c3a": 1, "c3i": 0, "c4": 0}
+{"id": "W4414499039", "scope": "in", "reason": "primary DL human proteome PPI prediction", "c1": 2, "c2d": 1, "c3a": 1, "c3i": 0, "c4": 1}
+{"id": "W4416752539", "scope": "out", "reason": "human_social", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4408612780", "scope": "in", "reason": "primary DL structural discovery of PASK domains", "c1": 1, "c2d": 0, "c3a": 2, "c3i": 0, "c4": 0}
+{"id": "W4411193878", "scope": "in", "reason": "primary ML Abeta42 nucleation energetics", "c1": 1, "c2d": 0, "c3a": 2, "c3i": 0, "c4": 0}
+{"id": "W4412483209", "scope": "in", "reason": "primary ML EIS cellular dynamics monitoring", "c1": 1, "c2d": 0, "c3a": 2, "c3i": 0, "c4": 0}
+{"id": "W4411209042", "scope": "in", "reason": "primary DNN mouse dopamine learning signals", "c1": 1, "c2d": 0, "c3a": 2, "c3i": 0, "c4": 0}
+{"id": "W4414161799", "scope": "out", "reason": "insufficient", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4410553526", "scope": "in", "reason": "primary AI biomimetic compound-eye camera", "c1": 1, "c2d": 0, "c3a": 2, "c3i": 0, "c4": 0}
+{"id": "W4417439398", "scope": "out", "reason": "pure_ai", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4415401252", "scope": "in", "reason": "ml_deep_tissue_imaging", "c1": 1, "c2d": 0, "c3a": 2, "c3i": 0, "c4": 0}
+{"id": "W4414857930", "scope": "in", "reason": "ml_functional_protein_design", "c1": 1, "c2d": 2, "c3a": 2, "c3i": 0, "c4": 0}
+{"id": "W4397023436", "scope": "in", "reason": "ml_spectrometer_device", "c1": 1, "c2d": 0, "c3a": 2, "c3i": 0, "c4": 0}
+{"id": "W4405031167", "scope": "in", "reason": "ml_weather_forecasting", "c1": 1, "c2d": 0, "c3a": 1, "c3i": 0, "c4": 0}
+{"id": "W4402580356", "scope": "in", "reason": "ml_atomic_hydrogen_imaging", "c1": 1, "c2d": 0, "c3a": 1, "c3i": 0, "c4": 0}
+{"id": "W4410809575", "scope": "out", "reason": "ml_not_central", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4410427870", "scope": "out", "reason": "clinical_epidemiology", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4410361425", "scope": "out", "reason": "ml_not_central", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4394892157", "scope": "in", "reason": "ml_insect_wing_hinge_mechanics", "c1": 1, "c2d": 0, "c3a": 2, "c3i": 0, "c4": 0}
+{"id": "W4391163891", "scope": "out", "reason": "pure_method", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4401944655", "scope": "out", "reason": "ml_not_central", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4401358564", "scope": "in", "reason": "ml_4dstem_cdw_transition", "c1": 1, "c2d": 0, "c3a": 2, "c3i": 0, "c4": 0}
+{"id": "W4413755812", "scope": "out", "reason": "human_social", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4401793915", "scope": "out", "reason": "pure_ai", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4391629231", "scope": "out", "reason": "ml_not_central", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4412628293", "scope": "out", "reason": "human_social", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4404742440", "scope": "in", "reason": "ml_enzymatic_collective_variables", "c1": 1, "c2d": 0, "c3a": 1, "c3i": 0, "c4": 0}
+{"id": "W4416507893", "scope": "out", "reason": "ml_not_central", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4400578758", "scope": "out", "reason": "human_social", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4407096235", "scope": "out", "reason": "ml_not_central", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4409126834", "scope": "out", "reason": "pure_math", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4402186771", "scope": "in", "reason": "ml_spatial_gene_expression_atlas", "c1": 1, "c2d": 0, "c3a": 1, "c3i": 0, "c4": 0}
+{"id": "W4399562726", "scope": "out", "reason": "clinical_behavior", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4411763978", "scope": "in", "reason": "ml_plant_stress_wearable_sensor", "c1": 1, "c2d": 0, "c3a": 2, "c3i": 0, "c4": 0}
+{"id": "W4406758684", "scope": "out", "reason": "human_social", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4403122979", "scope": "out", "reason": "pure_ai", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4408657432", "scope": "in", "reason": "ml_end_to_end_weather_prediction", "c1": 1, "c2d": 0, "c3a": 1, "c3i": 0, "c4": 0}
+{"id": "W4412021904", "scope": "in", "reason": "ml_diffractive_quantum_gate", "c1": 2, "c2d": 2, "c3a": 2, "c3i": 0, "c4": 2}
+{"id": "W4412494133", "scope": "out", "reason": "clinical_prognosis", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4414309870", "scope": "out", "reason": "human_social", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4412856310", "scope": "in", "reason": "ml_dusty_plasma_force_laws", "c1": 2, "c2d": 0, "c3a": 2, "c3i": 0, "c4": 2}
+{"id": "W4404577932", "scope": "in", "reason": "ml_active_learning_directed_evolution", "c1": 1, "c2d": 2, "c3a": 2, "c3i": 1, "c4": 0}
+{"id": "W4403532948", "scope": "in", "reason": "ml_olfactory_toxic_gas_sensor_network", "c1": 1, "c2d": 2, "c3a": 2, "c3i": 2, "c4": 0}
+{"id": "W4410638676", "scope": "out", "reason": "ml_not_central", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4411472678", "scope": "out", "reason": "ml_not_central", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4414162346", "scope": "in", "reason": "ml_physics_informed_miniscope", "c1": 2, "c2d": 0, "c3a": 2, "c3i": 0, "c4": 1}
+{"id": "W4403052248", "scope": "out", "reason": "ml_not_central", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4410809633", "scope": "in", "reason": "ml_chemical_reaction_prediction", "c1": 1, "c2d": 0, "c3a": 2, "c3i": 0, "c4": 0}
+{"id": "W4408045618", "scope": "in", "reason": "ml_md_graphene_rippling", "c1": 2, "c2d": 0, "c3a": 0, "c3i": 0, "c4": 0}
+{"id": "W4416651790", "scope": "in", "reason": "ml_light_field_calcium_imaging", "c1": 2, "c2d": 0, "c3a": 2, "c3i": 0, "c4": 1}
+{"id": "W4414312485", "scope": "in", "reason": "ml_wildfire_emissions_radiative_forcing", "c1": 1, "c2d": 0, "c3a": 1, "c3i": 0, "c4": 0}
+{"id": "W4414312165", "scope": "out", "reason": "epidemiology_mortality", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4394874494", "scope": "out", "reason": "animal_behavior_theory", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4391418271", "scope": "out", "reason": "pure_ai", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4405517013", "scope": "out", "reason": "clinical_prognosis", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4393306590", "scope": "out", "reason": "ml_not_central", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4414402510", "scope": "in", "reason": "ml_de_novo_toxin_minibinders", "c1": 2, "c2d": 2, "c3a": 2, "c3i": 0, "c4": 1}
+{"id": "W4407370381", "scope": "out", "reason": "insufficient", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4408149873", "scope": "in", "reason": "ml_mechanistic_hypertrophy_pathways", "c1": 2, "c2d": 2, "c3a": 2, "c3i": 0, "c4": 2}
+{"id": "W4411336064", "scope": "out", "reason": "economics_game_theory", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4414110324", "scope": "out", "reason": "clinical_treatment", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4399881436", "scope": "out", "reason": "human_social", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4411259040", "scope": "in", "reason": "ml_negative_data_reaction_prediction", "c1": 1, "c2d": 0, "c3a": 1, "c3i": 0, "c4": 0}
+{"id": "W4413342659", "scope": "out", "reason": "pure_method", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4410140373", "scope": "in", "reason": "ml_deep_potential_md_carbonic_acid", "c1": 2, "c2d": 0, "c3a": 0, "c3i": 0, "c4": 0}
+{"id": "W4407695356", "scope": "out", "reason": "language_human", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4416432803", "scope": "in", "reason": "ml_seismicity_magmatic_dike", "c1": 1, "c2d": 0, "c3a": 1, "c3i": 0, "c4": 0}
+{"id": "W4416075932", "scope": "out", "reason": "ml_not_central", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4404568941", "scope": "out", "reason": "ml_not_central", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4401574109", "scope": "out", "reason": "ml_not_central", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4413980023", "scope": "out", "reason": "not_primary_research", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4403918171", "scope": "out", "reason": "pure_ai", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4416372931", "scope": "in", "reason": "ml_noncoding_regulatory_element_cnn", "c1": 1, "c2d": 0, "c3a": 2, "c3i": 0, "c4": 0}
+{"id": "W4404577685", "scope": "out", "reason": "ml_not_central", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4411472663", "scope": "in", "reason": "ml_memristive_fno_hardware", "c1": 2, "c2d": 0, "c3a": 2, "c3i": 0, "c4": 0}
+{"id": "W4416222335", "scope": "in", "reason": "ml_3d_flash_synapse_hardware", "c1": 0, "c2d": 0, "c3a": 0, "c3i": 0, "c4": 0}
+{"id": "W4390496917", "scope": "in", "reason": "ml_digital_lamp_assay", "c1": 1, "c2d": 0, "c3a": 2, "c3i": 0, "c4": 0}
+{"id": "W4413946390", "scope": "in", "reason": "ml_dna_neural_network_learning", "c1": 2, "c2d": 0, "c3a": 2, "c3i": 0, "c4": 2}
+{"id": "W4409157192", "scope": "out", "reason": "insufficient", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4411336089", "scope": "out", "reason": "human_social", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4405127286", "scope": "out", "reason": "not_primary_research", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4413785803", "scope": "out", "reason": "language_human", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4404469928", "scope": "out", "reason": "ml_not_central", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4408570921", "scope": "out", "reason": "economics_optimization", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4399281666", "scope": "out", "reason": "pure_ai", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4415881794", "scope": "in", "reason": "ml_protein_ligand_gnn_ensembles", "c1": 2, "c2d": 0, "c3a": 1, "c3i": 0, "c4": 0}
+{"id": "W4414910647", "scope": "out", "reason": "pure_ai", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4412490680", "scope": "out", "reason": "not_primary_research", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4392094159", "scope": "in", "reason": "ml_cryoem_hcmv_tegument", "c1": 1, "c2d": 0, "c3a": 2, "c3i": 0, "c4": 0}
+{"id": "W4392862716", "scope": "in", "reason": "ml_photonic_quantum_walk_tomography", "c1": 2, "c2d": 0, "c3a": 2, "c3i": 0, "c4": 2}
+{"id": "W4402826776", "scope": "out", "reason": "ml_not_central", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4406948064", "scope": "in", "reason": "ml_rl_hologram_3d_display", "c1": 2, "c2d": 2, "c3a": 2, "c3i": 1, "c4": 1}
+{"id": "W4416702275", "scope": "out", "reason": "ml_not_central", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4412165554", "scope": "in", "reason": "ml_forearc_seismic_belt", "c1": 1, "c2d": 0, "c3a": 1, "c3i": 0, "c4": 0}
+{"id": "W4414427187", "scope": "in", "reason": "ml_plm_convergent_evolution", "c1": 1, "c2d": 0, "c3a": 1, "c3i": 0, "c4": 0}
+{"id": "W4413138347", "scope": "out", "reason": "ml_not_central", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4414281281", "scope": "out", "reason": "pure_ai", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4407762318", "scope": "out", "reason": "pure_ai", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4414033397", "scope": "in", "reason": "ml_interneuron_classifier_connectivity", "c1": 1, "c2d": 0, "c3a": 2, "c3i": 0, "c4": 0}
+{"id": "W4408293619", "scope": "out", "reason": "ml_not_central", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4399562719", "scope": "in", "reason": "ml_diffractive_hiding_camera", "c1": 2, "c2d": 1, "c3a": 0, "c3i": 0, "c4": 2}
+{"id": "W4391885724", "scope": "out", "reason": "pure_ai", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4392504765", "scope": "out", "reason": "not_primary_research", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4391383720", "scope": "out", "reason": "insufficient", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4412122867", "scope": "out", "reason": "not_primary_research", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4411948212", "scope": "in", "reason": "ml_tactile_sensor_super_resolution", "c1": 1, "c2d": 2, "c3a": 2, "c3i": 0, "c4": 0}
+{"id": "W4409666358", "scope": "in", "reason": "ml_crispr_cas9_pam_engineering", "c1": 1, "c2d": 1, "c3a": 2, "c3i": 0, "c4": 0}
+{"id": "W4417457510", "scope": "in", "reason": "ml_meta_learning_ecosystems", "c1": 1, "c2d": 0, "c3a": 0, "c3i": 0, "c4": 0}
+{"id": "W4412493834", "scope": "out", "reason": "clinical_diagnosis", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4403052425", "scope": "in", "reason": "ml_protein_design_pp2a_inhibitor", "c1": 2, "c2d": 2, "c3a": 2, "c3i": 0, "c4": 0}
+{"id": "W4401944742", "scope": "in", "reason": "ml_idp_variant_design", "c1": 1, "c2d": 2, "c3a": 2, "c3i": 0, "c4": 0}
+{"id": "W4412021672", "scope": "in", "reason": "ml_autonomous_robotic_semiconductor_probe", "c1": 1, "c2d": 2, "c3a": 2, "c3i": 2, "c4": 0}
+{"id": "W4400449787", "scope": "out", "reason": "ml_not_central", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4416714820", "scope": "out", "reason": "pure_math", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4415482059", "scope": "in", "reason": "ml_active_learning_phenotypic_screen", "c1": 1, "c2d": 2, "c3a": 2, "c3i": 1, "c4": 0}
+{"id": "W4412604998", "scope": "in", "reason": "ml_protein_abundance_sequence_code", "c1": 1, "c2d": 2, "c3a": 2, "c3i": 0, "c4": 0}
+{"id": "W4399726883", "scope": "out", "reason": "pure_ai_metadata_mismatch", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4399127776", "scope": "in", "reason": "ml_nnp_prebiotic_rna_chemistry", "c1": 2, "c2d": 0, "c3a": 0, "c3i": 0, "c4": 0}
+{"id": "W4403925091", "scope": "in", "reason": "ml_protein_domain_encyclopedia", "c1": 1, "c2d": 0, "c3a": 1, "c3i": 0, "c4": 0}
+{"id": "W4411336022", "scope": "out", "reason": "not_primary_research", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4409147637", "scope": "out", "reason": "pure_ai", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4394933489", "scope": "out", "reason": "not_primary_research", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4416717052", "scope": "in", "reason": "ml_glasses_free_3d_display", "c1": 1, "c2d": 0, "c3a": 2, "c3i": 0, "c4": 0}
+{"id": "W4396950434", "scope": "out", "reason": "ml_not_central", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4398761506", "scope": "in", "reason": "ml_gnn_metallic_glass_slm", "c1": 2, "c2d": 0, "c3a": 0, "c3i": 0, "c4": 0}
+{"id": "W4399999384", "scope": "in", "reason": "ml_2dir_dynamic_protein_structures", "c1": 1, "c2d": 0, "c3a": 1, "c3i": 0, "c4": 0}
+{"id": "W4414280145", "scope": "in", "reason": "ml_in_materia_physical_computing", "c1": 2, "c2d": 0, "c3a": 2, "c3i": 2, "c4": 2}
+{"id": "W4394951183", "scope": "out", "reason": "pure_ai", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4405632764", "scope": "in", "reason": "ml_nmr_protein_aromatic_resolution", "c1": 1, "c2d": 0, "c3a": 2, "c3i": 0, "c4": 0}
+{"id": "W4391756883", "scope": "out", "reason": "pure_ai", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4407392290", "scope": "out", "reason": "ml_not_central", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4401728970", "scope": "in", "reason": "ml_alphafold_frustration_motions", "c1": 2, "c2d": 0, "c3a": 1, "c3i": 0, "c4": 1}
+{"id": "W4411272806", "scope": "out", "reason": "clinical_diagnosis", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4409157160", "scope": "out", "reason": "clinical_diagnosis", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4411413721", "scope": "in", "reason": "ml_enhancer_mutagenesis_mapping", "c1": 1, "c2d": 0, "c3a": 2, "c3i": 0, "c4": 0}
+{"id": "W4399999619", "scope": "in", "reason": "protein-design-diffusion", "c1": 1, "c2d": 1, "c3a": 0, "c3i": 0, "c4": 0}
+{"id": "W4402437891", "scope": "in", "reason": "fly-connectome-neural-activity", "c1": 2, "c2d": 0, "c3a": 1, "c3i": 0, "c4": 2}
+{"id": "W4390535614", "scope": "in", "reason": "satellite-marine-vessel-mapping", "c1": 1, "c2d": 0, "c3a": 1, "c3i": 0, "c4": 0}
+{"id": "W4401947055", "scope": "in", "reason": "closed-loop-photostability-chem", "c1": 1, "c2d": 2, "c3a": 2, "c3i": 1, "c4": 1}
+{"id": "W4399940222", "scope": "out", "reason": "non-primary", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4414758783", "scope": "out", "reason": "non-primary", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4391839305", "scope": "in", "reason": "rl-actin-metamaterials", "c1": 1, "c2d": 1, "c3a": 0, "c3i": 1, "c4": 0}
+{"id": "W4406790418", "scope": "in", "reason": "pm25-air-quality-ml", "c1": 1, "c2d": 0, "c3a": 1, "c3i": 0, "c4": 0}
+{"id": "W4390967721", "scope": "out", "reason": "clinical", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4391363046", "scope": "out", "reason": "no-ml", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4417283879", "scope": "in", "reason": "riverine-phosphorus-flux-ml", "c1": 1, "c2d": 0, "c3a": 1, "c3i": 0, "c4": 0}
+{"id": "W4413138800", "scope": "in", "reason": "fusion-ignition-pidl", "c1": 2, "c2d": 0, "c3a": 2, "c3i": 0, "c4": 0}
+{"id": "W4408853193", "scope": "out", "reason": "no-ml", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4408865267", "scope": "out", "reason": "clinical", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4415935228", "scope": "out", "reason": "human-social", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4414085140", "scope": "out", "reason": "non-primary", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4408224884", "scope": "out", "reason": "pure-ai", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4405429717", "scope": "in", "reason": "thermodynamic-maps-phase-trans", "c1": 2, "c2d": 0, "c3a": 0, "c3i": 0, "c4": 0}
+{"id": "W4409157029", "scope": "in", "reason": "ahtech-electrochem-battery-ml", "c1": 1, "c2d": 0, "c3a": 2, "c3i": 0, "c4": 0}
+{"id": "W4408098781", "scope": "in", "reason": "cnt-mechanical-properties-gnn", "c1": 2, "c2d": 0, "c3a": 0, "c3i": 0, "c4": 0}
+{"id": "W4414735346", "scope": "out", "reason": "non-primary", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4408853186", "scope": "out", "reason": "no-ml", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4417284201", "scope": "out", "reason": "pure-ai", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4392529756", "scope": "out", "reason": "no-ml", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4417134435", "scope": "out", "reason": "human-social", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4415159118", "scope": "out", "reason": "human-social", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4392388672", "scope": "out", "reason": "human-social", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4417474771", "scope": "in", "reason": "photonic-generative-chip", "c1": 2, "c2d": 0, "c3a": 2, "c3i": 0, "c4": 0}
+{"id": "W4411932279", "scope": "in", "reason": "mouse-ai-interbrain-dynamics", "c1": 0, "c2d": 0, "c3a": 2, "c3i": 0, "c4": 0}
+{"id": "W4414010754", "scope": "out", "reason": "no-ml", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4414535495", "scope": "in", "reason": "phage-arg-discovery-ml", "c1": 1, "c2d": 2, "c3a": 2, "c3i": 0, "c4": 0}
+{"id": "W4415222802", "scope": "out", "reason": "human-social", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4412856183", "scope": "out", "reason": "clinical", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4407447967", "scope": "out", "reason": "non-primary", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4411178498", "scope": "out", "reason": "pure-ai", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4416956235", "scope": "in", "reason": "enzyme-design-riff-diff", "c1": 2, "c2d": 1, "c3a": 0, "c3i": 0, "c4": 0}
+{"id": "W4405967751", "scope": "in", "reason": "llm-accelerator-tuning", "c1": 0, "c2d": 1, "c3a": 0, "c3i": 1, "c4": 0}
+{"id": "W4412110741", "scope": "out", "reason": "clinical", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4407010955", "scope": "in", "reason": "adaptive-hybrid-dft-qml", "c1": 2, "c2d": 0, "c3a": 0, "c3i": 0, "c4": 1}
+{"id": "W4400680445", "scope": "out", "reason": "non-primary", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4396730857", "scope": "out", "reason": "clinical", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4413785692", "scope": "out", "reason": "human-social", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4411193884", "scope": "in", "reason": "rf-photonic-onn-processor", "c1": 2, "c2d": 0, "c3a": 2, "c3i": 0, "c4": 0}
+{"id": "W4403245162", "scope": "in", "reason": "rna-virosphere-discovery-dl", "c1": 1, "c2d": 2, "c3a": 2, "c3i": 0, "c4": 0}
+{"id": "W4391992464", "scope": "in", "reason": "cosmology-multiscale-flow", "c1": 2, "c2d": 0, "c3a": 0, "c3i": 0, "c4": 0}
+{"id": "W4414280302", "scope": "out", "reason": "human-social", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4405514802", "scope": "out", "reason": "non-primary", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4400933992", "scope": "in", "reason": "proboscidean-speciation-bnn", "c1": 2, "c2d": 0, "c3a": 1, "c3i": 0, "c4": 0}
+{"id": "W4410816414", "scope": "in", "reason": "reversible-md-ml-forcefield", "c1": 2, "c2d": 0, "c3a": 0, "c3i": 0, "c4": 0}
+{"id": "W4399394887", "scope": "out", "reason": "non-primary", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4412622866", "scope": "in", "reason": "mpa-fishing-vessel-ai", "c1": 1, "c2d": 0, "c3a": 1, "c3i": 0, "c4": 0}
+{"id": "W4396950431", "scope": "out", "reason": "human-social", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4401169065", "scope": "in", "reason": "wheat-drought-rf-ml", "c1": 1, "c2d": 0, "c3a": 1, "c3i": 0, "c4": 0}
+{"id": "W4415035276", "scope": "in", "reason": "quantum-attention-complexity", "c1": 2, "c2d": 0, "c3a": 1, "c3i": 0, "c4": 2}
+{"id": "W4411997291", "scope": "in", "reason": "spectroscopy-cloud-detection", "c1": 1, "c2d": 0, "c3a": 1, "c3i": 0, "c4": 0}
+{"id": "W4414694589", "scope": "in", "reason": "synthetic-gene-circuit-ml", "c1": 1, "c2d": 2, "c3a": 2, "c3i": 0, "c4": 0}
+{"id": "W4408221001", "scope": "out", "reason": "pure-ai", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4405515030", "scope": "in", "reason": "spatial-transcriptomic-clocks", "c1": 1, "c2d": 0, "c3a": 2, "c3i": 0, "c4": 0}
+{"id": "W4403243618", "scope": "out", "reason": "no-ml", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4414462228", "scope": "in", "reason": "neuromorphic-gas-sensor-snn", "c1": 1, "c2d": 0, "c3a": 2, "c3i": 0, "c4": 0}
+{"id": "W4416222433", "scope": "out", "reason": "clinical", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4415256372", "scope": "in", "reason": "tcr-peptide-design-hermes", "c1": 1, "c2d": 1, "c3a": 1, "c3i": 0, "c4": 0}
+{"id": "W4403680773", "scope": "out", "reason": "pure-ai", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4399940408", "scope": "in", "reason": "protein-interaction-pairing-plm", "c1": 1, "c2d": 0, "c3a": 1, "c3i": 0, "c4": 0}
+{"id": "W4408896215", "scope": "out", "reason": "clinical", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4416293937", "scope": "in", "reason": "archean-biogenicity-gcms-ml", "c1": 1, "c2d": 0, "c3a": 2, "c3i": 0, "c4": 0}
+{"id": "W4402039953", "scope": "in", "reason": "cesar-docking-transcriptomics", "c1": 2, "c2d": 1, "c3a": 1, "c3i": 1, "c4": 1}
+{"id": "W4393853187", "scope": "in", "reason": "memristor-audio-snn-hardware", "c1": 1, "c2d": 0, "c3a": 2, "c3i": 0, "c4": 0}
+{"id": "W4395447845", "scope": "in", "reason": "chemoproteomics-ligand-ml", "c1": 1, "c2d": 0, "c3a": 2, "c3i": 0, "c4": 0}
+{"id": "W4407219228", "scope": "out", "reason": "human-social", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4399426804", "scope": "out", "reason": "human-social", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4395676927", "scope": "in", "reason": "tcr-sequence-ssl-transformer", "c1": 1, "c2d": 0, "c3a": 1, "c3i": 0, "c4": 0}
+{"id": "W4417283859", "scope": "in", "reason": "dale-constrained-rnn-calcium", "c1": 2, "c2d": 0, "c3a": 1, "c3i": 0, "c4": 2}
+{"id": "W4406167406", "scope": "in", "reason": "virtual-gram-staining-dl", "c1": 1, "c2d": 0, "c3a": 2, "c3i": 0, "c4": 0}
+{"id": "W4404304451", "scope": "in", "reason": "fecal-microbial-load-ml", "c1": 1, "c2d": 0, "c3a": 1, "c3i": 0, "c4": 0}
+{"id": "W4412600587", "scope": "out", "reason": "human-social", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4417399949", "scope": "out", "reason": "human-social", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4407722181", "scope": "out", "reason": "no-ml", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4404526413", "scope": "out", "reason": "no-ml", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4417274342", "scope": "out", "reason": "human-social", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4411948297", "scope": "out", "reason": "human-social", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4415523121", "scope": "in", "reason": "epimodulation-outbreak-forecast", "c1": 2, "c2d": 0, "c3a": 1, "c3i": 0, "c4": 0}
+{"id": "W4410026625", "scope": "in", "reason": "ai-control-squeezed-vacuum", "c1": 1, "c2d": 2, "c3a": 2, "c3i": 2, "c4": 0}
+{"id": "W4410203344", "scope": "out", "reason": "no-ml", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4413312139", "scope": "out", "reason": "human-social", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4400351892", "scope": "out", "reason": "pure-math", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4401567771", "scope": "in", "reason": "memristor-cim-cam-hardware", "c1": 0, "c2d": 0, "c3a": 2, "c3i": 0, "c4": 0}
+{"id": "W4399150390", "scope": "out", "reason": "no-ml", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4414941470", "scope": "in", "reason": "microdroplet-co2-reduction-ml", "c1": 1, "c2d": 2, "c3a": 2, "c3i": 0, "c4": 0}
+{"id": "W4416156118", "scope": "in", "reason": "mammal-recombination-desert-dl", "c1": 1, "c2d": 0, "c3a": 1, "c3i": 0, "c4": 0}
+{"id": "W4410362734", "scope": "out", "reason": "human-social", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4416775280", "scope": "out", "reason": "insufficient", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4411177374", "scope": "in", "reason": "earth-radiative-forcing-ml", "c1": 1, "c2d": 0, "c3a": 1, "c3i": 0, "c4": 0}
+{"id": "W4407695220", "scope": "out", "reason": "clinical", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4411932255", "scope": "out", "reason": "human-social", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4402217553", "scope": "in", "reason": "protein-nmr-assignment-nn", "c1": 1, "c2d": 0, "c3a": 0, "c3i": 0, "c4": 1}
+{"id": "W4402220812", "scope": "out", "reason": "no-ml", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4399167792", "scope": "out", "reason": "human-social", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4414938108", "scope": "out", "reason": "human-social", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4417465985", "scope": "out", "reason": "pure-ai", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4417465992", "scope": "out", "reason": "pure-ai", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4404470099", "scope": "out", "reason": "human-social", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4402313092", "scope": "out", "reason": "non-primary", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4392242805", "scope": "in", "reason": "bandit-reaction-conditions", "c1": 0, "c2d": 1, "c3a": 1, "c3i": 1, "c4": 0}
+{"id": "W4407010998", "scope": "in", "reason": "optical-noma-onn-hardware", "c1": 0, "c2d": 0, "c3a": 2, "c3i": 0, "c4": 0}
+{"id": "W4416424397", "scope": "out", "reason": "human-social", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4400235625", "scope": "in", "reason": "analog-transistor-clln-hardware", "c1": 0, "c2d": 0, "c3a": 2, "c3i": 0, "c4": 0}
+{"id": "W4415052757", "scope": "out", "reason": "non-primary", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4405318628", "scope": "in", "reason": "3dem-nanoparticle-transport-ml", "c1": 1, "c2d": 0, "c3a": 2, "c3i": 0, "c4": 0}
+{"id": "W4410886483", "scope": "out", "reason": "no-ml", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4414310309", "scope": "in", "reason": "dl-endolysosome-er-junctions", "c1": 1, "c2d": 0, "c3a": 2, "c3i": 0, "c4": 0}
+{"id": "W4407241465", "scope": "out", "reason": "pure-ai", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4414286657", "scope": "out", "reason": "human-social", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4411085083", "scope": "out", "reason": "human-social", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4411977715", "scope": "in", "reason": "local-recurrent-spiking-predict", "c1": 2, "c2d": 0, "c3a": 0, "c3i": 0, "c4": 2}
+{"id": "W4403976595", "scope": "out", "reason": "no-ml", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4392510988", "scope": "in", "reason": "yeast-proteome-cell-cycle-cnn", "c1": 1, "c2d": 0, "c3a": 1, "c3i": 0, "c4": 0}
+{"id": "W4401211187", "scope": "in", "reason": "phai-crystallographic-phase", "c1": 1, "c2d": 0, "c3a": 0, "c3i": 0, "c4": 0}
+{"id": "W4396721167", "scope": "in", "reason": "alphafold3-biomolecular-struct", "c1": 1, "c2d": 0, "c3a": 1, "c3i": 0, "c4": 0}
+{"id": "W4414112333", "scope": "out", "reason": "non-primary", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4411299206", "scope": "in", "reason": "adk-enzymology-semisup-plm", "c1": 1, "c2d": 0, "c3a": 2, "c3i": 0, "c4": 0}
+{"id": "W4403276743", "scope": "out", "reason": "no-ml", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4414011110", "scope": "out", "reason": "clinical", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4401947350", "scope": "out", "reason": "human-social", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4414348073", "scope": "in", "reason": "nn-dft-xc-functionals", "c1": 2, "c2d": 0, "c3a": 0, "c3i": 0, "c4": 0}
+{"id": "W4392908526", "scope": "out", "reason": "non-primary article (news/commentary)", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4409317333", "scope": "in", "reason": "DL extracts pelvic phenotypes for evolutionary genetics", "c1": 1, "c2d": 0, "c3a": 1, "c3i": 0, "c4": 0}
+{"id": "W4391741188", "scope": "out", "reason": "clinical prognosis/diagnosis", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4406167375", "scope": "out", "reason": "no ML/AI method central", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4414857958", "scope": "in", "reason": "ML potential energy surface for CaCO3 MD", "c1": 2, "c2d": 0, "c3a": 0, "c3i": 0, "c4": 0}
+{"id": "W4392242814", "scope": "in", "reason": "SOM neural maps of SARS-CoV-2 haplotypes", "c1": 0, "c2d": 0, "c3a": 1, "c3i": 0, "c4": 0}
+{"id": "W4416012160", "scope": "out", "reason": "pure AI/social/language evaluation", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4410203230", "scope": "in", "reason": "physics-informed ML for PAH SERS detection", "c1": 1, "c2d": 0, "c3a": 1, "c3i": 0, "c4": 1}
+{"id": "W4415668505", "scope": "out", "reason": "no ML/AI method central", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4399665495", "scope": "in", "reason": "Fourier-optics ONN for scattering imaging", "c1": 2, "c2d": 0, "c3a": 2, "c3i": 0, "c4": 2}
+{"id": "W4392015292", "scope": "in", "reason": "deep RL tokamak tearing avoidance", "c1": 1, "c2d": 1, "c3a": 1, "c3i": 2, "c4": 0}
+{"id": "W4414884059", "scope": "out", "reason": "non-primary article (editorial/commentary)", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4409157178", "scope": "out", "reason": "AI method/segmentation benchmark on retinal images", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4406017601", "scope": "out", "reason": "pure AI theory/method", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4409284902", "scope": "in", "reason": "wireless EMG bracelet ML motor-intent decoding", "c1": 1, "c2d": 0, "c3a": 2, "c3i": 2, "c4": 0}
+{"id": "W7117306729", "scope": "in", "reason": "ML maps spatial mouse RGC transcriptomics", "c1": 1, "c2d": 0, "c3a": 2, "c3i": 0, "c4": 0}
+{"id": "W4411983830", "scope": "in", "reason": "ML identifies proliferating hippocampal progenitors", "c1": 1, "c2d": 0, "c3a": 2, "c3i": 0, "c4": 0}
+{"id": "W4412124977", "scope": "out", "reason": "clinical immunotherapy study; ML used for segmentation", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4401117035", "scope": "out", "reason": "no ML/AI method (theoretical neuroscience)", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4415748430", "scope": "in", "reason": "VAE ML ensemble global weather forecasting", "c1": 1, "c2d": 0, "c3a": 1, "c3i": 0, "c4": 0}
+{"id": "W4412600825", "scope": "in", "reason": "ML maps global mycorrhizal fungal richness", "c1": 1, "c2d": 0, "c3a": 1, "c3i": 0, "c4": 0}
+{"id": "W4393032906", "scope": "out", "reason": "no ML/AI method central", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4416715751", "scope": "out", "reason": "no ML/AI method central (monkey neuroscience)", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4412399917", "scope": "in", "reason": "optomechanical physical reservoir computing", "c1": 2, "c2d": 0, "c3a": 0, "c3i": 0, "c4": 2}
+{"id": "W4404674885", "scope": "in", "reason": "trained RNN models monkey PFC dynamics", "c1": 0, "c2d": 0, "c3a": 2, "c3i": 0, "c4": 0}
+{"id": "W4396240398", "scope": "out", "reason": "no ML/AI method central", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4405632819", "scope": "out", "reason": "pure AI interpretability metric/method", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4414498855", "scope": "out", "reason": "non-primary article (news)", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4403664683", "scope": "out", "reason": "pure AI/SNN learning algorithm", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4409485811", "scope": "in", "reason": "ML-guided spatial proteomics of AATD liver", "c1": 1, "c2d": 0, "c3a": 2, "c3i": 0, "c4": 0}
+{"id": "W4416590006", "scope": "out", "reason": "human/social behavior and cognition", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4390904519", "scope": "in", "reason": "ML manifold embedding of mouse visual neurons", "c1": 1, "c2d": 0, "c3a": 2, "c3i": 0, "c4": 0}
+{"id": "W4406170795", "scope": "out", "reason": "pure AI method/benchmark", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4390604000", "scope": "out", "reason": "no ML/AI method central", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4415002823", "scope": "in", "reason": "AI bird-vocalization analysis of solar eclipse", "c1": 1, "c2d": 0, "c3a": 1, "c3i": 0, "c4": 0}
+{"id": "W4404305449", "scope": "in", "reason": "in-the-loop DNN exoskeleton joint-moment control", "c1": 1, "c2d": 0, "c3a": 2, "c3i": 2, "c4": 0}
+{"id": "W4396544408", "scope": "in", "reason": "ML 3D histology maps pancreatic precancers", "c1": 1, "c2d": 0, "c3a": 2, "c3i": 0, "c4": 0}
+{"id": "W4399665917", "scope": "in", "reason": "fabricated ECRAM array for analog DL training", "c1": 1, "c2d": 0, "c3a": 2, "c3i": 0, "c4": 1}
+{"id": "W4404469899", "scope": "in", "reason": "multitask LSTM reconstructs US river phosphorus", "c1": 1, "c2d": 0, "c3a": 1, "c3i": 0, "c4": 0}
+{"id": "W4412737113", "scope": "in", "reason": "LLM designs functional CRISPR-Cas genome editor", "c1": 0, "c2d": 2, "c3a": 2, "c3i": 0, "c4": 0}
+{"id": "W4402903892", "scope": "in", "reason": "RF maps lithium brine resources with new samples", "c1": 1, "c2d": 0, "c3a": 2, "c3i": 0, "c4": 0}
+{"id": "W4406950095", "scope": "in", "reason": "MLFF MD reveals CaSiO3 perovskite softening", "c1": 2, "c2d": 0, "c3a": 0, "c3i": 0, "c4": 0}
+{"id": "W4408221130", "scope": "in", "reason": "LLM designs and validates potent AMPs", "c1": 0, "c2d": 2, "c3a": 2, "c3i": 0, "c4": 0}
+{"id": "W4409784293", "scope": "in", "reason": "ML classifies fibroblast senescence subtypes", "c1": 1, "c2d": 0, "c3a": 2, "c3i": 0, "c4": 0}
+{"id": "W4392155415", "scope": "in", "reason": "GNN builds atomic models from cryo-EM maps", "c1": 2, "c2d": 0, "c3a": 1, "c3i": 0, "c4": 0}
+{"id": "W4414310288", "scope": "out", "reason": "no ML/AI method central (DMS assay)", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4409283531", "scope": "in", "reason": "digital twin tests mouse visual connectome", "c1": 1, "c2d": 0, "c3a": 1, "c3i": 0, "c4": 0}
+{"id": "W4411087037", "scope": "out", "reason": "clinical diagnosis/disorder detection", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4413107862", "scope": "out", "reason": "clinical diagnosis", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4390569755", "scope": "in", "reason": "AI optimizes anti-infection catheter geometry", "c1": 1, "c2d": 2, "c3a": 2, "c3i": 0, "c4": 0}
+{"id": "W4391429371", "scope": "in", "reason": "H-CNN predicts protein mutation stability/binding", "c1": 2, "c2d": 0, "c3a": 1, "c3i": 0, "c4": 0}
+{"id": "W4398250357", "scope": "out", "reason": "human language comprehension/cognition", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4402039616", "scope": "out", "reason": "no ML/AI method central", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4405023061", "scope": "in", "reason": "physics-guided DL models global wind-waves", "c1": 1, "c2d": 0, "c3a": 1, "c3i": 0, "c4": 1}
+{"id": "W4414309942", "scope": "in", "reason": "NN inverse problem discovers elastoplasticity", "c1": 2, "c2d": 0, "c3a": 1, "c3i": 0, "c4": 1}
+{"id": "W4414195098", "scope": "in", "reason": "DL parametrically guided beta-barrel design", "c1": 2, "c2d": 1, "c3a": 0, "c3i": 0, "c4": 1}
+{"id": "W4407897763", "scope": "out", "reason": "clinical/neurocognitive aging biomarker", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4414533008", "scope": "out", "reason": "no ML/AI method central (dynamical systems)", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4405514957", "scope": "in", "reason": "DNN maps RNase P RNA conformations from AFM", "c1": 1, "c2d": 0, "c3a": 2, "c3i": 0, "c4": 0}
+{"id": "W4410631568", "scope": "out", "reason": "ML not central (hardware DRAM demo only)", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4408245641", "scope": "in", "reason": "memristor-SRAM mixed-precision AI chip", "c1": 1, "c2d": 0, "c3a": 0, "c3i": 0, "c4": 0}
+{"id": "W4411238259", "scope": "out", "reason": "clinical disease risk prediction (PRS)", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4404182513", "scope": "in", "reason": "pathway-integrated DL deconvolves tumor RNA-seq", "c1": 2, "c2d": 0, "c3a": 1, "c3i": 0, "c4": 1}
+{"id": "W4391992121", "scope": "out", "reason": "human social behavior/empathy/cognition", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4408929094", "scope": "in", "reason": "iterative ML/structure design optimizes antibody", "c1": 2, "c2d": 2, "c3a": 2, "c3i": 1, "c4": 1}
+{"id": "W4416515853", "scope": "out", "reason": "pure AI/NLP benchmark", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4392763022", "scope": "in", "reason": "CNN nominates Z-DNA for AIRE gene targeting", "c1": 0, "c2d": 2, "c3a": 2, "c3i": 0, "c4": 0}
+{"id": "W4410140357", "scope": "in", "reason": "nanofiber acoustics with NN direction sensing", "c1": 1, "c2d": 0, "c3a": 2, "c3i": 0, "c4": 0}
+{"id": "W4403294356", "scope": "out", "reason": "non-primary article (news)", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4394963750", "scope": "out", "reason": "pure math/optimization theory", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4396541925", "scope": "out", "reason": "no ML/AI model central (autodiff on kinetic ODE)", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4408021211", "scope": "in", "reason": "SPINN integrates SDEs for particle tracking", "c1": 2, "c2d": 0, "c3a": 0, "c3i": 1, "c4": 1}
+{"id": "W4410886471", "scope": "out", "reason": "human cognition/intuitive physics", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4400407946", "scope": "in", "reason": "ML classifies Hadean zircon geochemistry", "c1": 1, "c2d": 0, "c3a": 1, "c3i": 0, "c4": 0}
+{"id": "W4411237432", "scope": "in", "reason": "cVAE predicts causal gene sets for traits", "c1": 1, "c2d": 1, "c3a": 1, "c3i": 0, "c4": 0}
+{"id": "W4416775306", "scope": "out", "reason": "pure AI output/embedding analysis", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4403092647", "scope": "out", "reason": "benchmark of DL input strategies", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4392910533", "scope": "out", "reason": "general ML/information-theory method (no system result)", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4394727977", "scope": "in", "reason": "ML quantifies global soil inorganic carbon", "c1": 1, "c2d": 0, "c3a": 1, "c3i": 0, "c4": 0}
+{"id": "W4393065875", "scope": "in", "reason": "memristor hardware neuro-fuzzy AI chip", "c1": 2, "c2d": 0, "c3a": 2, "c3i": 0, "c4": 2}
+{"id": "W4406028047", "scope": "in", "reason": "NN recommends DFT-stable inorganic compounds", "c1": 1, "c2d": 1, "c3a": 0, "c3i": 1, "c4": 0}
+{"id": "W4413759512", "scope": "out", "reason": "no ML/AI method (biological neural networks)", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4413257724", "scope": "in", "reason": "VAE/GA generates validated de novo antibiotics", "c1": 1, "c2d": 2, "c3a": 2, "c3i": 0, "c4": 0}
+{"id": "W4409284780", "scope": "in", "reason": "LLM mines validated mRNA capping enzymes", "c1": 0, "c2d": 2, "c3a": 2, "c3i": 0, "c4": 0}
+{"id": "W4407762158", "scope": "out", "reason": "ML longitudinal image-analysis method", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4405280554", "scope": "in", "reason": "DPMD MLFF characterizes saline water diffusion", "c1": 2, "c2d": 0, "c3a": 0, "c3i": 0, "c4": 0}
+{"id": "W4404306028", "scope": "out", "reason": "clinical diagnosis/surgical detection", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4412741575", "scope": "in", "reason": "automated ML organoid drug-regimen discovery", "c1": 1, "c2d": 2, "c3a": 2, "c3i": 1, "c4": 0}
+{"id": "W4402831140", "scope": "in", "reason": "DL deconvolves MA-XRF painting spectra", "c1": 1, "c2d": 0, "c3a": 1, "c3i": 0, "c4": 0}
+{"id": "W4405022457", "scope": "in", "reason": "ML+MC+DFT designs strong ductile Al-RHEAs", "c1": 2, "c2d": 2, "c3a": 2, "c3i": 0, "c4": 1}
+{"id": "W4417474777", "scope": "out", "reason": "non-primary article / science policy", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4391215093", "scope": "out", "reason": "legal/regulatory policy study", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4411258922", "scope": "in", "reason": "AlphaFold+inverse-folding epitope prediction", "c1": 2, "c2d": 0, "c3a": 1, "c3i": 0, "c4": 0}
+{"id": "W4406168947", "scope": "out", "reason": "clinical precision oncology model", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4400810399", "scope": "out", "reason": "AI inductive bias / cognitive behavior modeling", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4395447546", "scope": "in", "reason": "explainable DL decodes transcription initiation", "c1": 0, "c2d": 0, "c3a": 1, "c3i": 0, "c4": 0}
+{"id": "W4409284783", "scope": "in", "reason": "closed-loop BO tunes soft back exosuit", "c1": 1, "c2d": 2, "c3a": 2, "c3i": 1, "c4": 1}
+{"id": "W4405306574", "scope": "out", "reason": "no ML/AI method (synthetic protein circuit)", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4414082245", "scope": "in", "reason": "DRL maximizes Rayleigh-Benard heat transfer", "c1": 1, "c2d": 1, "c3a": 0, "c3i": 1, "c4": 0}
+{"id": "W4416121281", "scope": "in", "reason": "ML links healthy histology to imageQTLs/expression", "c1": 1, "c2d": 0, "c3a": 1, "c3i": 0, "c4": 0}
+{"id": "W4417439426", "scope": "out", "reason": "ML not central (soft acoustic hardware paper)", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4408399319", "scope": "in", "reason": "PINN infers Antarctic ice-shelf flow law", "c1": 2, "c2d": 0, "c3a": 1, "c3i": 0, "c4": 1}
+{"id": "W4414003983", "scope": "in", "reason": "ML expands Campi Flegrei earthquake catalog", "c1": 1, "c2d": 0, "c3a": 1, "c3i": 0, "c4": 0}
+{"id": "W4411024752", "scope": "in", "reason": "distributional RL explains mouse dopamine tuning", "c1": 0, "c2d": 0, "c3a": 2, "c3i": 0, "c4": 0}
+{"id": "W4390940873", "scope": "out", "reason": "no ML/AI method (DNA tile self-assembly)", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4411336320", "scope": "out", "reason": "non-primary perspective on human cooperation", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4404789378", "scope": "in", "reason": "temperature-aware LM designs protein mutants", "c1": 1, "c2d": 2, "c3a": 2, "c3i": 0, "c4": 1}
+{"id": "W4411360144", "scope": "out", "reason": "human emotion cognition (MEG study)", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4411627418", "scope": "out", "reason": "society/policy bibliometric study of AI", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4409252567", "scope": "out", "reason": "general ML software tool; no specific physical finding", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4411238124", "scope": "out", "reason": "no ML/AI method central", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4412934502", "scope": "in", "reason": "zero-shot ML identifies IR reaction intermediates", "c1": 1, "c2d": 0, "c3a": 1, "c3i": 0, "c4": 0}
+{"id": "W4414494553", "scope": "in", "reason": "4D-STEM and ML potential reveal GeSiSn order", "c1": 2, "c2d": 0, "c3a": 2, "c3i": 0, "c4": 0}
+{"id": "W4414161678", "scope": "in", "reason": "active-learning GPR couples MD-continuum friction", "c1": 2, "c2d": 1, "c3a": 0, "c3i": 1, "c4": 0}
+{"id": "W4403244126", "scope": "out", "reason": "no ML/AI method central", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4401948126", "scope": "in", "reason": "ML resolves Treg transcription factor framework", "c1": 1, "c2d": 1, "c3a": 2, "c3i": 0, "c4": 0}
+{"id": "W4415935274", "scope": "in", "reason": "ML+LIDAR quantifies Southern Ocean CO2 flux", "c1": 1, "c2d": 0, "c3a": 1, "c3i": 0, "c4": 0}
+{"id": "W4407160027", "scope": "in", "reason": "latent diffusion+MD designs validated AMPs", "c1": 2, "c2d": 2, "c3a": 2, "c3i": 0, "c4": 1}
+{"id": "W4402455827", "scope": "out", "reason": "non-primary article (news/commentary)", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4406500402", "scope": "in", "reason": "MoS2 CTM physical reservoir computing device", "c1": 2, "c2d": 0, "c3a": 1, "c3i": 0, "c4": 2}
+{"id": "W4402580824", "scope": "out", "reason": "clinical EHR NLP / social determinants", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4409283616", "scope": "out", "reason": "clinical differential diagnosis", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4411078250", "scope": "out", "reason": "clinical/mHealth color diagnostics", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4394706986", "scope": "out", "reason": "clinical prognosis (neurodevelopmental deficit)", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4414162114", "scope": "in", "reason": "ML+ab initio simulates SrTiO3 THz quantum dynamics", "c1": 2, "c2d": 0, "c3a": 0, "c3i": 0, "c4": 0}
+{"id": "W4402216818", "scope": "out", "reason": "ml_not_central", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4390673572", "scope": "in", "reason": "cell_mechanics_ml", "c1": 2, "c2d": 0, "c3a": 1, "c3i": 0, "c4": 1}
+{"id": "W4407574570", "scope": "out", "reason": "human_behavior", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4392019326", "scope": "out", "reason": "ml_not_central", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4409729644", "scope": "in", "reason": "fly_biomech_rl_sim", "c1": 2, "c2d": 0, "c3a": 0, "c3i": 0, "c4": 2}
+{"id": "W4417008198", "scope": "out", "reason": "not_primary", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4399567508", "scope": "out", "reason": "not_primary", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4403244131", "scope": "out", "reason": "ml_not_central", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4413342662", "scope": "in", "reason": "enzyme_function_ml", "c1": 1, "c2d": 0, "c3a": 1, "c3i": 0, "c4": 0}
+{"id": "W4404566610", "scope": "in", "reason": "quantum_error_decoding", "c1": 1, "c2d": 0, "c3a": 1, "c3i": 0, "c4": 0}
+{"id": "W4405280194", "scope": "out", "reason": "clinical", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4402217380", "scope": "in", "reason": "metasurface_optical_imaging", "c1": 1, "c2d": 0, "c3a": 2, "c3i": 0, "c4": 0}
+{"id": "W4391467070", "scope": "out", "reason": "ml_not_central", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4411141381", "scope": "in", "reason": "viral_fitness_active_learning", "c1": 2, "c2d": 1, "c3a": 1, "c3i": 1, "c4": 1}
+{"id": "W4408423560", "scope": "in", "reason": "reflectometry_sbi", "c1": 2, "c2d": 0, "c3a": 0, "c3i": 0, "c4": 1}
+{"id": "W4402832330", "scope": "in", "reason": "porous_media_fracture", "c1": 2, "c2d": 0, "c3a": 0, "c3i": 0, "c4": 0}
+{"id": "W4401809436", "scope": "out", "reason": "clinical", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4396541948", "scope": "out", "reason": "not_primary", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4416966038", "scope": "in", "reason": "antigen_protein_design", "c1": 1, "c2d": 1, "c3a": 0, "c3i": 0, "c4": 0}
+{"id": "W4391809157", "scope": "out", "reason": "ml_not_central", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4398250212", "scope": "out", "reason": "human_behavior", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4401752000", "scope": "in", "reason": "quantum_excited_states_vmc", "c1": 2, "c2d": 0, "c3a": 0, "c3i": 0, "c4": 2}
+{"id": "W4413786633", "scope": "in", "reason": "generative_mrna_design", "c1": 1, "c2d": 2, "c3a": 2, "c3i": 0, "c4": 0}
+{"id": "W4405306572", "scope": "in", "reason": "closed_loop_solar_htm", "c1": 1, "c2d": 2, "c3a": 2, "c3i": 1, "c4": 0}
+{"id": "W4404913029", "scope": "out", "reason": "ml_not_central", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4411419285", "scope": "out", "reason": "not_primary", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4416965432", "scope": "in", "reason": "flapping_robot_tube_mpc", "c1": 2, "c2d": 0, "c3a": 2, "c3i": 2, "c4": 2}
+{"id": "W4408218745", "scope": "in", "reason": "bns_gw_inference", "c1": 1, "c2d": 0, "c3a": 1, "c3i": 0, "c4": 0}
+{"id": "W4409982803", "scope": "out", "reason": "clinical", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4410362117", "scope": "in", "reason": "qudit_qec_rl", "c1": 1, "c2d": 0, "c3a": 2, "c3i": 1, "c4": 0}
+{"id": "W4413055558", "scope": "in", "reason": "ai_enzyme_discovery", "c1": 1, "c2d": 2, "c3a": 2, "c3i": 0, "c4": 0}
+{"id": "W4413258439", "scope": "out", "reason": "ml_not_central", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4409157309", "scope": "in", "reason": "single_tcell_dl", "c1": 1, "c2d": 0, "c3a": 1, "c3i": 0, "c4": 0}
+{"id": "W4400002042", "scope": "in", "reason": "polya_regulatory_dnn", "c1": 1, "c2d": 0, "c3a": 2, "c3i": 0, "c4": 0}
+{"id": "W4410706171", "scope": "in", "reason": "dynamic_protein_design", "c1": 1, "c2d": 2, "c3a": 2, "c3i": 0, "c4": 0}
+{"id": "W4405022561", "scope": "out", "reason": "ml_not_central", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4396214062", "scope": "out", "reason": "ml_not_central", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4410890062", "scope": "out", "reason": "human_social", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4414537814", "scope": "in", "reason": "plasmonic_protein_sensing", "c1": 2, "c2d": 0, "c3a": 2, "c3i": 0, "c4": 1}
+{"id": "W4400810358", "scope": "out", "reason": "pure_ai_method", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4408186145", "scope": "in", "reason": "fly_visual_motion_nn", "c1": 1, "c2d": 0, "c3a": 2, "c3i": 0, "c4": 0}
+{"id": "W4406385633", "scope": "in", "reason": "denovo_antivenom_proteins", "c1": 1, "c2d": 2, "c3a": 2, "c3i": 0, "c4": 0}
+{"id": "W4416590098", "scope": "out", "reason": "ml_not_central", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4414195114", "scope": "in", "reason": "multireference_mlp_wasp", "c1": 2, "c2d": 0, "c3a": 0, "c3i": 0, "c4": 1}
+{"id": "W4409317426", "scope": "in", "reason": "ai_peptide_citrus_hlb", "c1": 1, "c2d": 2, "c3a": 2, "c3i": 0, "c4": 0}
+{"id": "W4400526223", "scope": "out", "reason": "ml_not_central", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4414384802", "scope": "in", "reason": "riverine_heatwaves_lstm", "c1": 1, "c2d": 0, "c3a": 1, "c3i": 0, "c4": 0}
+{"id": "W4408363016", "scope": "out", "reason": "ml_not_central", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4408345728", "scope": "in", "reason": "drosophila_sleep_dl", "c1": 1, "c2d": 0, "c3a": 2, "c3i": 0, "c4": 0}
+{"id": "W4415256657", "scope": "in", "reason": "protein_ligand_affinity_dl", "c1": 2, "c2d": 0, "c3a": 1, "c3i": 0, "c4": 0}
+{"id": "W4407574534", "scope": "out", "reason": "pure_ai_method", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4413112014", "scope": "in", "reason": "robot_tomato_pollination", "c1": 1, "c2d": 0, "c3a": 2, "c3i": 2, "c4": 0}
+{"id": "W4396779996", "scope": "in", "reason": "ultralow_field_mri_dl", "c1": 1, "c2d": 0, "c3a": 2, "c3i": 0, "c4": 0}
+{"id": "W4399529541", "scope": "in", "reason": "active_matter_score_dl", "c1": 2, "c2d": 0, "c3a": 0, "c3i": 0, "c4": 0}
+{"id": "W4399205937", "scope": "out", "reason": "ml_not_central", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4399940412", "scope": "out", "reason": "pure_ai_method", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4401752529", "scope": "in", "reason": "soil_microbial_carbon_ml", "c1": 1, "c2d": 0, "c3a": 1, "c3i": 0, "c4": 0}
+{"id": "W4399534689", "scope": "in", "reason": "virtual_rodent_rl", "c1": 2, "c2d": 0, "c3a": 1, "c3i": 0, "c4": 2}
+{"id": "W4415058297", "scope": "out", "reason": "ml_not_central", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4417091303", "scope": "out", "reason": "not_primary", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4408854342", "scope": "out", "reason": "ml_not_central", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4391629229", "scope": "in", "reason": "protein_mechanical_diffusion", "c1": 1, "c2d": 1, "c3a": 0, "c3i": 0, "c4": 0}
+{"id": "W4390734451", "scope": "out", "reason": "clinical", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4406500375", "scope": "in", "reason": "preclinical_transcriptomics_dl", "c1": 1, "c2d": 0, "c3a": 1, "c3i": 0, "c4": 0}
+{"id": "W4391885812", "scope": "out", "reason": "pure_ai_method", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4403181150", "scope": "out", "reason": "ml_not_central", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4409539151", "scope": "out", "reason": "not_primary", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4399770367", "scope": "in", "reason": "plant_cisreg_dl_design", "c1": 1, "c2d": 1, "c3a": 1, "c3i": 0, "c4": 0}
+{"id": "W4399567248", "scope": "out", "reason": "clinical", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4415929054", "scope": "in", "reason": "brain_histology_atlas_ai", "c1": 1, "c2d": 0, "c3a": 1, "c3i": 0, "c4": 0}
+{"id": "W4408348028", "scope": "out", "reason": "clinical", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4391952776", "scope": "out", "reason": "ml_not_central", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4405967781", "scope": "in", "reason": "brain_dnam_variants_dl", "c1": 1, "c2d": 0, "c3a": 1, "c3i": 0, "c4": 0}
+{"id": "W4402827382", "scope": "out", "reason": "ml_not_central", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4415746930", "scope": "out", "reason": "human_social", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4391629221", "scope": "in", "reason": "climate_invariant_ml", "c1": 2, "c2d": 0, "c3a": 0, "c3i": 0, "c4": 2}
+{"id": "W4414857915", "scope": "in", "reason": "perovskite_thermal_mlp", "c1": 2, "c2d": 0, "c3a": 2, "c3i": 0, "c4": 0}
+{"id": "W4414761504", "scope": "out", "reason": "ml_not_central", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4396541929", "scope": "out", "reason": "clinical", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4415707428", "scope": "in", "reason": "gnn_urethanase_discovery", "c1": 2, "c2d": 2, "c3a": 2, "c3i": 0, "c4": 0}
+{"id": "W4401992817", "scope": "out", "reason": "ml_not_central", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4393899196", "scope": "out", "reason": "not_primary", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4414161428", "scope": "out", "reason": "ml_not_central", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4408348207", "scope": "out", "reason": "ml_not_central", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4412489572", "scope": "out", "reason": "ml_not_central", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4411472395", "scope": "out", "reason": "human_social", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4392282912", "scope": "in", "reason": "vocal_learning_enhancers_ml", "c1": 1, "c2d": 0, "c3a": 2, "c3i": 0, "c4": 0}
+{"id": "W4403863303", "scope": "out", "reason": "human_social", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4414499020", "scope": "out", "reason": "ml_not_central", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4391308485", "scope": "in", "reason": "protein_stability_mpnn", "c1": 2, "c2d": 0, "c3a": 1, "c3i": 0, "c4": 0}
+{"id": "W4410189222", "scope": "in", "reason": "light_microscopy_connectomics", "c1": 1, "c2d": 0, "c3a": 2, "c3i": 0, "c4": 0}
+{"id": "W4415196144", "scope": "in", "reason": "spatial_metabolic_gradients_dl", "c1": 1, "c2d": 0, "c3a": 2, "c3i": 0, "c4": 0}
+{"id": "W4391215091", "scope": "in", "reason": "closed_loop_photocatalysis", "c1": 1, "c2d": 2, "c3a": 2, "c3i": 1, "c4": 0}
+{"id": "W4413980032", "scope": "in", "reason": "ligo_deep_loop_shaping", "c1": 1, "c2d": 0, "c3a": 2, "c3i": 2, "c4": 1}
+{"id": "W4402186587", "scope": "in", "reason": "single_cell_trajectory_vae", "c1": 1, "c2d": 0, "c3a": 1, "c3i": 0, "c4": 0}
+{"id": "W4403976632", "scope": "out", "reason": "human_social", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4414494515", "scope": "out", "reason": "not_primary", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4401628244", "scope": "in", "reason": "plasma_catalysis_h2o2_ml", "c1": 1, "c2d": 1, "c3a": 2, "c3i": 0, "c4": 0}
+{"id": "W4407199625", "scope": "out", "reason": "not_primary", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4401876309", "scope": "in", "reason": "groundwater_crop_yield_ml", "c1": 1, "c2d": 0, "c3a": 1, "c3i": 0, "c4": 0}
+{"id": "W4411977988", "scope": "in", "reason": "spin_informed_gnn_magnetism", "c1": 2, "c2d": 0, "c3a": 0, "c3i": 0, "c4": 2}
+{"id": "W4408423734", "scope": "in", "reason": "steroidogenesis_bioage_dnn", "c1": 2, "c2d": 0, "c3a": 1, "c3i": 0, "c4": 1}
+{"id": "W4393381811", "scope": "in", "reason": "active_particle_foraging_rl", "c1": 2, "c2d": 0, "c3a": 0, "c3i": 0, "c4": 2}
+{"id": "W4414274945", "scope": "out", "reason": "clinical", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4403533147", "scope": "in", "reason": "ribosome_pausing_ml", "c1": 1, "c2d": 0, "c3a": 1, "c3i": 0, "c4": 0}
+{"id": "W4410948436", "scope": "in", "reason": "ocean_dms_emissions_ml", "c1": 1, "c2d": 0, "c3a": 1, "c3i": 0, "c4": 0}
+{"id": "W4404105372", "scope": "in", "reason": "ai2bmd_ab_initio_md", "c1": 2, "c2d": 0, "c3a": 0, "c3i": 0, "c4": 1}
+{"id": "W4410851723", "scope": "in", "reason": "promoter_mutation_dl", "c1": 1, "c2d": 2, "c3a": 2, "c3i": 0, "c4": 0}
+{"id": "W4412021915", "scope": "out", "reason": "clinical", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4414857924", "scope": "out", "reason": "insufficient", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4409872539", "scope": "in", "reason": "auditory_cortex_dnn_encoding", "c1": 1, "c2d": 0, "c3a": 2, "c3i": 0, "c4": 0}
+{"id": "W4412695667", "scope": "out", "reason": "pure_ai_method", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4390743263", "scope": "out", "reason": "not_primary", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4406385470", "scope": "in", "reason": "neosurface_protein_design", "c1": 2, "c2d": 2, "c3a": 2, "c3i": 0, "c4": 0}
+{"id": "W4405023296", "scope": "out", "reason": "human_social", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4409094329", "scope": "out", "reason": "pure_ai_method", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4412777826", "scope": "out", "reason": "not_primary", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4392242192", "scope": "out", "reason": "ml_not_central", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4390941816", "scope": "out", "reason": "not_primary", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4399375446", "scope": "in", "reason": "tcr_epitope_tulip_lm", "c1": 1, "c2d": 0, "c3a": 1, "c3i": 0, "c4": 0}
+{"id": "W4411141228", "scope": "in", "reason": "plant_dna_lm_cross_species", "c1": 1, "c2d": 0, "c3a": 1, "c3i": 0, "c4": 0}
+{"id": "W4396977868", "scope": "in", "reason": "closed_loop_organic_lasers", "c1": 1, "c2d": 2, "c3a": 2, "c3i": 1, "c4": 0}
+{"id": "W4406237360", "scope": "out", "reason": "ml_not_central", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4414152939", "scope": "out", "reason": "ml_not_central", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4396780652", "scope": "in", "reason": "em_neurotransmitter_cnn", "c1": 1, "c2d": 0, "c3a": 1, "c3i": 0, "c4": 0}
+{"id": "W4401633555", "scope": "in", "reason": "population genetics/paleoanthropology", "c1": 2, "c2d": 0, "c3a": 1, "c3i": 0, "c4": 0}
+{"id": "W4392946437", "scope": "in", "reason": "protein nanomaterial design", "c1": 1, "c2d": 2, "c3a": 2, "c3i": 0, "c4": 0}
+{"id": "W4406047891", "scope": "out", "reason": "pure AI method", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4392152719", "scope": "out", "reason": "human cognition/no ML", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4402042824", "scope": "in", "reason": "ML for condensed matter NA-MD", "c1": 2, "c2d": 0, "c3a": 0, "c3i": 0, "c4": 0}
+{"id": "W4390604658", "scope": "out", "reason": "pure AI method", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4407764678", "scope": "out", "reason": "not primary research", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4402860189", "scope": "out", "reason": "pure math/computation", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4407150461", "scope": "out", "reason": "clinical prognosis", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4417076749", "scope": "out", "reason": "human behaviour/politics", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4417054761", "scope": "in", "reason": "peptide immunogenicity prediction", "c1": 1, "c2d": 0, "c3a": 1, "c3i": 0, "c4": 0}
+{"id": "W4409530112", "scope": "in", "reason": "global soil pollution mapping", "c1": 1, "c2d": 0, "c3a": 1, "c3i": 0, "c4": 0}
+{"id": "W4403277496", "scope": "out", "reason": "economics/policy", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4417274023", "scope": "out", "reason": "insufficient", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4393187101", "scope": "in", "reason": "surrogate for stochastic reaction networks", "c1": 1, "c2d": 0, "c3a": 0, "c3i": 0, "c4": 0}
+{"id": "W4411078163", "scope": "out", "reason": "clinical/healthcare", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4401910836", "scope": "out", "reason": "human cognition/no ML", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4407950229", "scope": "in", "reason": "aortic pressure waveform reconstruction", "c1": 1, "c2d": 0, "c3a": 2, "c3i": 0, "c4": 0}
+{"id": "W4404349982", "scope": "in", "reason": "genomic foundation model and design", "c1": 1, "c2d": 1, "c3a": 1, "c3i": 0, "c4": 0}
+{"id": "W4407938219", "scope": "out", "reason": "society/media/politics", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4391991729", "scope": "in", "reason": "fly brain electrophysiology sleep classification", "c1": 1, "c2d": 0, "c3a": 2, "c3i": 0, "c4": 0}
+{"id": "W4404566604", "scope": "out", "reason": "review/perspective", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4414090318", "scope": "in", "reason": "wildfire PM2.5 quantification", "c1": 2, "c2d": 0, "c3a": 1, "c3i": 0, "c4": 0}
+{"id": "W4402220065", "scope": "out", "reason": "clinical diagnosis/prognosis", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4405178226", "scope": "in", "reason": "wearable NIR muscle motion sensing", "c1": 1, "c2d": 0, "c3a": 2, "c3i": 0, "c4": 0}
+{"id": "W4400449814", "scope": "out", "reason": "human behaviour/cognition", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4417201382", "scope": "out", "reason": "ML not central", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4403664679", "scope": "out", "reason": "human behaviour/social media", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4407010921", "scope": "in", "reason": "chromatin conformation generation", "c1": 1, "c2d": 0, "c3a": 1, "c3i": 0, "c4": 0}
+{"id": "W4414857965", "scope": "out", "reason": "review/perspective", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4407736299", "scope": "out", "reason": "human cognition", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4414694752", "scope": "out", "reason": "no ML method", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4410638674", "scope": "in", "reason": "sample-specific tumor GRN inference", "c1": 1, "c2d": 0, "c3a": 1, "c3i": 0, "c4": 0}
+{"id": "W4408029997", "scope": "in", "reason": "ferroelectric synaptic resistor AI circuit", "c1": 2, "c2d": 0, "c3a": 2, "c3i": 2, "c4": 0}
+{"id": "W4410031503", "scope": "in", "reason": "missense variant protein effect prediction", "c1": 1, "c2d": 0, "c3a": 1, "c3i": 0, "c4": 0}
+{"id": "W4417436770", "scope": "out", "reason": "not primary research", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4412741011", "scope": "out", "reason": "human cognition/clinical", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4407394502", "scope": "out", "reason": "insufficient", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4410631600", "scope": "out", "reason": "clinical treatment response", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4406669382", "scope": "in", "reason": "tropical cyclone RI forecasting", "c1": 1, "c2d": 0, "c3a": 1, "c3i": 0, "c4": 0}
+{"id": "W4408224376", "scope": "out", "reason": "human behaviour/politics", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4396730910", "scope": "in", "reason": "FLIM-ML stem cell fate tracking", "c1": 1, "c2d": 0, "c3a": 2, "c3i": 0, "c4": 0}
+{"id": "W4416386075", "scope": "in", "reason": "genomic LM de novo gene design", "c1": 1, "c2d": 2, "c3a": 2, "c3i": 0, "c4": 0}
+{"id": "W4399367032", "scope": "in", "reason": "ML antimicrobial peptide discovery", "c1": 1, "c2d": 2, "c3a": 2, "c3i": 0, "c4": 0}
+{"id": "W4401387454", "scope": "in", "reason": "LLM protein phase transition prediction", "c1": 1, "c2d": 0, "c3a": 1, "c3i": 0, "c4": 0}
+{"id": "W4413116358", "scope": "in", "reason": "deep learning global ocean modeling", "c1": 1, "c2d": 0, "c3a": 1, "c3i": 0, "c4": 0}
+{"id": "W4414538012", "scope": "in", "reason": "DL reconstruction for protein NMR", "c1": 2, "c2d": 0, "c3a": 1, "c3i": 0, "c4": 0}
+{"id": "W4414348063", "scope": "in", "reason": "RNN modeling of monkey VPC dynamics", "c1": 0, "c2d": 0, "c3a": 2, "c3i": 0, "c4": 0}
+{"id": "W4409263722", "scope": "in", "reason": "transfer learning climate projection", "c1": 1, "c2d": 0, "c3a": 1, "c3i": 0, "c4": 0}
+{"id": "W4399667425", "scope": "out", "reason": "not primary research", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4408647755", "scope": "out", "reason": "clinical diagnosis", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4411078045", "scope": "out", "reason": "ML not central", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4394874537", "scope": "in", "reason": "VO2 neuromorphic one-shot learning", "c1": 2, "c2d": 0, "c3a": 2, "c3i": 0, "c4": 0}
+{"id": "W4410553569", "scope": "in", "reason": "ML neoantigen peptide discovery", "c1": 1, "c2d": 2, "c3a": 2, "c3i": 0, "c4": 0}
+{"id": "W4403917933", "scope": "in", "reason": "RL enhanced sampling for proteins/reactions", "c1": 2, "c2d": 0, "c3a": 0, "c3i": 0, "c4": 0}
+{"id": "W4413362281", "scope": "in", "reason": "sensor and DL flow detection", "c1": 1, "c2d": 0, "c3a": 2, "c3i": 2, "c4": 0}
+{"id": "W7116755151", "scope": "out", "reason": "pure AI method", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4402673137", "scope": "out", "reason": "human behaviour/cognition", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4400578712", "scope": "in", "reason": "neuromorphic hardware backpropagation", "c1": 2, "c2d": 0, "c3a": 2, "c3i": 0, "c4": 0}
+{"id": "W4406728167", "scope": "in", "reason": "ML de novo peptide binder design", "c1": 1, "c2d": 2, "c3a": 2, "c3i": 0, "c4": 0}
+{"id": "W4396544325", "scope": "out", "reason": "ML not central", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4411948285", "scope": "in", "reason": "ML stability of 2D III-V semiconductors", "c1": 2, "c2d": 1, "c3a": 0, "c3i": 0, "c4": 0}
+{"id": "W4415881651", "scope": "out", "reason": "no ML method", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4413759448", "scope": "in", "reason": "optical generative model hardware", "c1": 2, "c2d": 0, "c3a": 2, "c3i": 0, "c4": 0}
+{"id": "W4403664677", "scope": "out", "reason": "humanities/history", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4413020503", "scope": "in", "reason": "ML design of adhesive hydrogels", "c1": 1, "c2d": 2, "c3a": 2, "c3i": 0, "c4": 0}
+{"id": "W4403243992", "scope": "in", "reason": "ML homology detection for protein IDRs", "c1": 1, "c2d": 0, "c3a": 1, "c3i": 0, "c4": 0}
+{"id": "W4403181137", "scope": "out", "reason": "no ML/method only", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4394677501", "scope": "out", "reason": "clinical diagnosis", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4401751997", "scope": "out", "reason": "economics/policy", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4409176305", "scope": "in", "reason": "ML dating of bacterial oxygen adaptation", "c1": 1, "c2d": 0, "c3a": 1, "c3i": 0, "c4": 0}
+{"id": "W4411020658", "scope": "in", "reason": "SBI for cryo-EM conformation inference", "c1": 2, "c2d": 0, "c3a": 1, "c3i": 0, "c4": 0}
+{"id": "W4396732620", "scope": "out", "reason": "no ML method/theory review", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4415823398", "scope": "in", "reason": "ML design of protein nanoparticle scaffolds", "c1": 2, "c2d": 1, "c3a": 0, "c3i": 0, "c4": 0}
+{"id": "W4411086934", "scope": "out", "reason": "public health/food security", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4400945020", "scope": "in", "reason": "ML analysis of dust and cyclone rainfall", "c1": 1, "c2d": 0, "c3a": 1, "c3i": 0, "c4": 0}
+{"id": "W4392383419", "scope": "in", "reason": "transfer learning cell reprogramming design", "c1": 1, "c2d": 1, "c3a": 1, "c3i": 0, "c4": 0}
+{"id": "W4413054611", "scope": "out", "reason": "clinical treatment optimization", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4407504178", "scope": "in", "reason": "DL comparison of amniote enhancer codes", "c1": 1, "c2d": 0, "c3a": 2, "c3i": 0, "c4": 0}
+{"id": "W4409283527", "scope": "in", "reason": "foundation model of mouse neural activity", "c1": 1, "c2d": 0, "c3a": 2, "c3i": 0, "c4": 0}
+{"id": "W4396732497", "scope": "in", "reason": "AI holography metasurface AR display", "c1": 2, "c2d": 2, "c3a": 2, "c3i": 0, "c4": 0}
+{"id": "W4406237323", "scope": "in", "reason": "spintronic physical reservoir computing", "c1": 2, "c2d": 0, "c3a": 2, "c3i": 0, "c4": 0}
+{"id": "W4392563908", "scope": "in", "reason": "ML prediction of protein properties", "c1": 1, "c2d": 0, "c3a": 1, "c3i": 0, "c4": 0}
+{"id": "W4414462222", "scope": "out", "reason": "public health/epidemiology", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4411413353", "scope": "in", "reason": "ML design of FeNiCoAlTa alloys", "c1": 1, "c2d": 2, "c3a": 2, "c3i": 0, "c4": 0}
+{"id": "W4400038706", "scope": "out", "reason": "no ML method", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4410490426", "scope": "in", "reason": "DL ultralow-light bioimaging", "c1": 1, "c2d": 0, "c3a": 2, "c3i": 0, "c4": 0}
+{"id": "W4400729278", "scope": "in", "reason": "NN prediction of plant activation domains", "c1": 1, "c2d": 0, "c3a": 2, "c3i": 0, "c4": 0}
+{"id": "W4417399959", "scope": "in", "reason": "physics-informed ML polaritonic design", "c1": 2, "c2d": 1, "c3a": 0, "c3i": 0, "c4": 0}
+{"id": "W7116675588", "scope": "out", "reason": "no ML method", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4409784306", "scope": "in", "reason": "MLIP shock phase evolution of coesite", "c1": 2, "c2d": 0, "c3a": 2, "c3i": 0, "c4": 0}
+{"id": "W4414857988", "scope": "out", "reason": "review", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4411472741", "scope": "out", "reason": "insufficient", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4393246019", "scope": "in", "reason": "RL model of zebra finch birdsong", "c1": 1, "c2d": 0, "c3a": 1, "c3i": 0, "c4": 0}
+{"id": "W4417076522", "scope": "out", "reason": "human behaviour/politics", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4392869450", "scope": "out", "reason": "human behaviour/economics", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4390533686", "scope": "in", "reason": "rheology-informed NN constitutive relations", "c1": 2, "c2d": 0, "c3a": 1, "c3i": 0, "c4": 0}
+{"id": "W4414760252", "scope": "out", "reason": "biosecurity software/policy", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4412605013", "scope": "out", "reason": "human behaviour/politics", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4416012203", "scope": "out", "reason": "society/social media", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4402349667", "scope": "out", "reason": "society/social media", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4401728500", "scope": "in", "reason": "ML-MD of superionic iron hydride", "c1": 2, "c2d": 0, "c3a": 0, "c3i": 0, "c4": 0}
+{"id": "W4413342678", "scope": "in", "reason": "ML simulation of interfacial water dissociation", "c1": 2, "c2d": 0, "c3a": 0, "c3i": 0, "c4": 0}
+{"id": "W4412483147", "scope": "out", "reason": "no ML method", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4406439964", "scope": "out", "reason": "not primary research", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4407722307", "scope": "in", "reason": "DL design of transmembrane proteins", "c1": 2, "c2d": 2, "c3a": 2, "c3i": 0, "c4": 0}
+{"id": "W4409357569", "scope": "out", "reason": "pure AI theory", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4412622989", "scope": "in", "reason": "ML design of pMHC minibinders", "c1": 1, "c2d": 2, "c3a": 2, "c3i": 0, "c4": 1}
+{"id": "W4412990187", "scope": "in", "reason": "ML potentials for water glasses", "c1": 2, "c2d": 0, "c3a": 0, "c3i": 0, "c4": 0}
+{"id": "W4408865121", "scope": "in", "reason": "ML peptide self-assembly phase prediction", "c1": 1, "c2d": 0, "c3a": 1, "c3i": 0, "c4": 0}
+{"id": "W4409357074", "scope": "in", "reason": "diffusion model for DNA methylome", "c1": 2, "c2d": 0, "c3a": 1, "c3i": 0, "c4": 0}
+{"id": "W4408279424", "scope": "in", "reason": "ML estimate of microplastic photosynthesis loss", "c1": 1, "c2d": 0, "c3a": 1, "c3i": 0, "c4": 0}
+{"id": "W4402513645", "scope": "in", "reason": "ICA decomposition of cyanobacterial TRN", "c1": 1, "c2d": 0, "c3a": 1, "c3i": 0, "c4": 0}
+{"id": "W4415123123", "scope": "out", "reason": "LLM/human judgment benchmark", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4416112218", "scope": "out", "reason": "clinical diagnosis", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4409486606", "scope": "out", "reason": "review/perspective", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4405366043", "scope": "in", "reason": "spintronic self-learning Hopfield NN", "c1": 2, "c2d": 0, "c3a": 2, "c3i": 0, "c4": 0}
+{"id": "W4393278999", "scope": "out", "reason": "insufficient", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4406728206", "scope": "in", "reason": "RL model of mouse cortex RPE", "c1": 0, "c2d": 0, "c3a": 2, "c3i": 0, "c4": 0}
+{"id": "W4410229834", "scope": "out", "reason": "language/LLM cognition", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4414280333", "scope": "in", "reason": "DL discovery of rat neural dynamics", "c1": 1, "c2d": 0, "c3a": 2, "c3i": 0, "c4": 0}
+{"id": "W4392189536", "scope": "in", "reason": "ML global yeast biogeography", "c1": 1, "c2d": 0, "c3a": 1, "c3i": 0, "c4": 0}
+{"id": "W4404166462", "scope": "in", "reason": "nanophotonic optical neural network", "c1": 2, "c2d": 0, "c3a": 2, "c3i": 0, "c4": 0}
+{"id": "W4399940186", "scope": "out", "reason": "editorial/intro", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4415746960", "scope": "in", "reason": "self-supervised synaptic consolidation model", "c1": 1, "c2d": 0, "c3a": 0, "c3i": 0, "c4": 0}
+{"id": "W4400770295", "scope": "in", "reason": "dl_protein_binder_design", "c1": 2, "c2d": 2, "c3a": 2, "c3i": 0, "c4": 1}
+{"id": "W4412073615", "scope": "in", "reason": "bo_alloy_water_splitting", "c1": 1, "c2d": 2, "c3a": 2, "c3i": 1, "c4": 1}
+{"id": "W4391991760", "scope": "out", "reason": "not_ml_central", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4411193876", "scope": "in", "reason": "al_peptide_self_assembly", "c1": 0, "c2d": 2, "c3a": 2, "c3i": 1, "c4": 0}
+{"id": "W4392544739", "scope": "out", "reason": "pure_ai_method", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4410019366", "scope": "out", "reason": "not_ml_central", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4401016418", "scope": "out", "reason": "pure_ai_method", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4409357552", "scope": "in", "reason": "ml_supercooled_liquid_op", "c1": 1, "c2d": 0, "c3a": 0, "c3i": 0, "c4": 0}
+{"id": "W4413258184", "scope": "in", "reason": "bo_plasmonic_nanoparticles", "c1": 2, "c2d": 1, "c3a": 0, "c3i": 1, "c4": 0}
+{"id": "W4410858013", "scope": "in", "reason": "mlp_md_polyhydride_synthesis", "c1": 2, "c2d": 0, "c3a": 0, "c3i": 0, "c4": 0}
+{"id": "W4404577752", "scope": "in", "reason": "ml_catalyst_metal_support", "c1": 1, "c2d": 2, "c3a": 2, "c3i": 0, "c4": 0}
+{"id": "W4411360148", "scope": "out", "reason": "social_science", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4394581831", "scope": "out", "reason": "human_cognition", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4412741583", "scope": "in", "reason": "ai_microfluidic_flow_design", "c1": 1, "c2d": 2, "c3a": 2, "c3i": 1, "c4": 0}
+{"id": "W4417201384", "scope": "out", "reason": "not_ml_central", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4392984771", "scope": "in", "reason": "ai_extreme_flood_forecast", "c1": 1, "c2d": 0, "c3a": 1, "c3i": 0, "c4": 0}
+{"id": "W4402574238", "scope": "out", "reason": "not_ml_central", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4405940733", "scope": "in", "reason": "ai_codon_usage_prediction", "c1": 0, "c2d": 0, "c3a": 1, "c3i": 0, "c4": 0}
+{"id": "W4410140330", "scope": "out", "reason": "pure_ai_method", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4416332310", "scope": "out", "reason": "not_ml_central", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4407169207", "scope": "out", "reason": "not_ml_central", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4402592545", "scope": "out", "reason": "pure_ai_method", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4392729099", "scope": "out", "reason": "not_ml_central", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4412459307", "scope": "out", "reason": "human_cognition", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4414161374", "scope": "out", "reason": "not_ml_central", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4411272807", "scope": "out", "reason": "human_behavior_social", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4414941469", "scope": "in", "reason": "dl_acoustic_textile_sensor", "c1": 1, "c2d": 0, "c3a": 2, "c3i": 2, "c4": 0}
+{"id": "W4415256616", "scope": "in", "reason": "gnn_protein_fitness_epistasis", "c1": 2, "c2d": 0, "c3a": 1, "c3i": 0, "c4": 0}
+{"id": "W4402830990", "scope": "out", "reason": "human_cognition", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4401389039", "scope": "out", "reason": "pure_ai_method", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4402827393", "scope": "out", "reason": "pure_ai_method", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4392529717", "scope": "out", "reason": "not_ml_central", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4393853362", "scope": "out", "reason": "pure_ai_method", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4411413310", "scope": "out", "reason": "not_ml_central", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4412720666", "scope": "out", "reason": "human_behavior_social", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4416508055", "scope": "in", "reason": "dl_live_cell_force_microscopy", "c1": 1, "c2d": 0, "c3a": 2, "c3i": 0, "c4": 0}
+{"id": "W4415229224", "scope": "out", "reason": "not_primary_research", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4400313991", "scope": "in", "reason": "plm_antibody_complex_evolution", "c1": 2, "c2d": 2, "c3a": 2, "c3i": 0, "c4": 0}
+{"id": "W4407950139", "scope": "out", "reason": "not_ml_central", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4408612787", "scope": "out", "reason": "pure_ai_method", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4392529738", "scope": "in", "reason": "transformer_aquatic_toxicity", "c1": 1, "c2d": 0, "c3a": 1, "c3i": 0, "c4": 0}
+{"id": "W4402451424", "scope": "in", "reason": "dl_multireceptor_eskin_sensor", "c1": 1, "c2d": 0, "c3a": 2, "c3i": 2, "c4": 0}
+{"id": "W4416641421", "scope": "out", "reason": "not_ml_central", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4392581796", "scope": "out", "reason": "clinical_diagnosis", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4392739671", "scope": "out", "reason": "clinical_treatment", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4399940420", "scope": "out", "reason": "not_ml_central", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4410431873", "scope": "out", "reason": "not_primary_research", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4391383667", "scope": "in", "reason": "ml_global_nh3_emissions", "c1": 1, "c2d": 1, "c3a": 1, "c3i": 0, "c4": 0}
+{"id": "W4408150154", "scope": "in", "reason": "gnn_animal_3d_pose_tracking", "c1": 2, "c2d": 0, "c3a": 2, "c3i": 0, "c4": 0}
+{"id": "W4402860083", "scope": "out", "reason": "clinical_diagnosis", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4409729742", "scope": "in", "reason": "ml_idr_mrna_decay", "c1": 1, "c2d": 0, "c3a": 2, "c3i": 0, "c4": 0}
+{"id": "W4408829264", "scope": "in", "reason": "al_idr_phase_separation", "c1": 1, "c2d": 0, "c3a": 2, "c3i": 1, "c4": 0}
+{"id": "W4415668531", "scope": "in", "reason": "ml_autonomous_cell_imaging", "c1": 0, "c2d": 0, "c3a": 2, "c3i": 2, "c4": 0}
+{"id": "W4401016449", "scope": "out", "reason": "pure_ai_method", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4410551352", "scope": "in", "reason": "earth_system_foundation_model", "c1": 1, "c2d": 0, "c3a": 1, "c3i": 0, "c4": 0}
+{"id": "W4405909579", "scope": "in", "reason": "plm_antibody_optimization", "c1": 1, "c2d": 2, "c3a": 2, "c3i": 0, "c4": 0}
+{"id": "W4394769044", "scope": "out", "reason": "clinical_treatment", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4392746902", "scope": "out", "reason": "not_ml_central", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4413817852", "scope": "out", "reason": "social_science", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4414110320", "scope": "in", "reason": "ml_printed_eskin_soft_robot", "c1": 1, "c2d": 0, "c3a": 2, "c3i": 2, "c4": 0}
+{"id": "W4409094247", "scope": "out", "reason": "clinical_diagnosis", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4409630548", "scope": "out", "reason": "human_behavior_social", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4413389002", "scope": "out", "reason": "not_primary_research", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4410227793", "scope": "in", "reason": "ml_compressed_aoslo_imaging", "c1": 1, "c2d": 0, "c3a": 2, "c3i": 0, "c4": 0}
+{"id": "W3047503326", "scope": "out", "reason": "pure_math_logic", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4407695581", "scope": "out", "reason": "human_behavior_social", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4409889575", "scope": "in", "reason": "equivariant_gnn_molecular_orbitals", "c1": 2, "c2d": 0, "c3a": 0, "c3i": 0, "c4": 2}
+{"id": "W4414010952", "scope": "in", "reason": "ml_ms_fentanyl_screening", "c1": 1, "c2d": 0, "c3a": 2, "c3i": 1, "c4": 0}
+{"id": "W4411731076", "scope": "in", "reason": "dl_atm_snv_fitness", "c1": 0, "c2d": 0, "c3a": 2, "c3i": 0, "c4": 0}
+{"id": "W4411024748", "scope": "out", "reason": "not_ml_central", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4410809675", "scope": "out", "reason": "pure_ai_method", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4400909427", "scope": "out", "reason": "human_behavior_social", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4416204877", "scope": "out", "reason": "pure_ai_method", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4405514994", "scope": "in", "reason": "ml_afm_rna_conformers", "c1": 1, "c2d": 0, "c3a": 2, "c3i": 0, "c4": 0}
+{"id": "W4416664078", "scope": "in", "reason": "ml_2dir_amyloid_structures", "c1": 1, "c2d": 0, "c3a": 1, "c3i": 0, "c4": 0}
+{"id": "W4402263349", "scope": "out", "reason": "not_ml_central", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4401724841", "scope": "in", "reason": "cnn_extreme_event_attribution", "c1": 1, "c2d": 0, "c3a": 1, "c3i": 0, "c4": 0}
+{"id": "W4415965215", "scope": "out", "reason": "not_ml_central", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4403333459", "scope": "out", "reason": "pure_ai_method", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4403680549", "scope": "in", "reason": "dnn_synthetic_cre_design", "c1": 0, "c2d": 2, "c3a": 2, "c3i": 0, "c4": 0}
+{"id": "W3133450183", "scope": "out", "reason": "pure_ai_method", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4406166327", "scope": "in", "reason": "osdl_raman_airborne_pathogens", "c1": 1, "c2d": 0, "c3a": 2, "c3i": 2, "c4": 0}
+{"id": "W4409283601", "scope": "out", "reason": "clinical_diagnosis", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4390904769", "scope": "out", "reason": "human_behavior_social", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4411472684", "scope": "in", "reason": "ai_foraminifera_diversity", "c1": 1, "c2d": 0, "c3a": 1, "c3i": 0, "c4": 0}
+{"id": "W4406456632", "scope": "out", "reason": "human_cognition", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4407574615", "scope": "out", "reason": "pure_ai_method", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4412856331", "scope": "out", "reason": "human_behavior_social", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4411932278", "scope": "in", "reason": "ml_thermal_meta_emitters", "c1": 1, "c2d": 1, "c3a": 0, "c3i": 0, "c4": 0}
+{"id": "W4401071498", "scope": "out", "reason": "not_ml_central", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4411408427", "scope": "out", "reason": "human_behavior_social", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4403276548", "scope": "in", "reason": "ml_graphene_isfet_chemosensors", "c1": 1, "c2d": 0, "c3a": 2, "c3i": 0, "c4": 0}
+{"id": "W4401387177", "scope": "out", "reason": "social_science", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4415929027", "scope": "out", "reason": "pure_ai_benchmark", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4400280482", "scope": "out", "reason": "pure_ai_method", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4409479759", "scope": "out", "reason": "not_ml_central", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4392094935", "scope": "out", "reason": "not_primary_research", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4411237754", "scope": "out", "reason": "human_cognition", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4391428296", "scope": "out", "reason": "human_cognition", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4404400017", "scope": "out", "reason": "clinical_diagnosis", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4399622228", "scope": "in", "reason": "ml_alloy_chemical_sro", "c1": 1, "c2d": 0, "c3a": 0, "c3i": 0, "c4": 0}
+{"id": "W4413362578", "scope": "out", "reason": "not_ml_central", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4412493819", "scope": "out", "reason": "not_ml_central", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4412399976", "scope": "in", "reason": "ml_wildlife_diet_clustering", "c1": 1, "c2d": 0, "c3a": 2, "c3i": 0, "c4": 0}
+{"id": "W4395447615", "scope": "out", "reason": "not_ml_central", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4416186944", "scope": "out", "reason": "pure_math_ai", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4403824354", "scope": "out", "reason": "pure_ai_method", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4400487266", "scope": "out", "reason": "pure_ai_method", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4392283598", "scope": "out", "reason": "human_cognition", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4407199666", "scope": "in", "reason": "plm_protein_compartment_code", "c1": 0, "c2d": 2, "c3a": 2, "c3i": 0, "c4": 0}
+{"id": "W4409764389", "scope": "out", "reason": "not_ml_central", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4411472393", "scope": "out", "reason": "human_behavior_social", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4393863257", "scope": "out", "reason": "social_science", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4398250547", "scope": "in", "reason": "ml_ms_pfas_screening", "c1": 1, "c2d": 0, "c3a": 2, "c3i": 1, "c4": 0}
+{"id": "W4414427111", "scope": "in", "reason": "multimodal_robotic_electrocatalyst", "c1": 1, "c2d": 2, "c3a": 2, "c3i": 2, "c4": 1}
+{"id": "W4409982859", "scope": "in", "reason": "dl_protein_aggregation_canya", "c1": 0, "c2d": 0, "c3a": 2, "c3i": 0, "c4": 0}
+{"id": "W4407574470", "scope": "in", "reason": "ml_2dir_protein_dynamics", "c1": 1, "c2d": 0, "c3a": 1, "c3i": 0, "c4": 0}
+{"id": "W4392383014", "scope": "in", "reason": "dl_enzyme_design_cosann", "c1": 2, "c2d": 2, "c3a": 2, "c3i": 0, "c4": 1}
+{"id": "W4392544734", "scope": "in", "reason": "dl_rosettafold_all_atom", "c1": 2, "c2d": 2, "c3a": 2, "c3i": 0, "c4": 0}
+{"id": "W4406855515", "scope": "out", "reason": "not_primary_research", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4408938637", "scope": "out", "reason": "not_ml_central", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4407504154", "scope": "out", "reason": "not_primary_research", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4402581966", "scope": "out", "reason": "economics_social", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4391591605", "scope": "out", "reason": "human_behavior_language", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4404350026", "scope": "in", "reason": "ml_plastic_waste_ghg", "c1": 1, "c2d": 1, "c3a": 1, "c3i": 0, "c4": 0}
+{"id": "W4406728146", "scope": "in", "reason": "ok", "c1": 1, "c2d": 2, "c3a": 2, "c3i": 0, "c4": 0}
+{"id": "W4410358178", "scope": "out", "reason": "social_ai_agents", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4411472404", "scope": "in", "reason": "ok", "c1": 2, "c2d": 0, "c3a": 0, "c3i": 0, "c4": 2}
+{"id": "W4408928873", "scope": "out", "reason": "pure_ml_theory", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4411360167", "scope": "out", "reason": "no_ml", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4391383377", "scope": "in", "reason": "ok", "c1": 1, "c2d": 0, "c3a": 1, "c3i": 1, "c4": 0}
+{"id": "W4411193859", "scope": "in", "reason": "ok", "c1": 1, "c2d": 0, "c3a": 1, "c3i": 0, "c4": 0}
+{"id": "W4409175470", "scope": "out", "reason": "no_ml", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4411141287", "scope": "in", "reason": "ok", "c1": 1, "c2d": 0, "c3a": 1, "c3i": 0, "c4": 0}
+{"id": "W4406472463", "scope": "in", "reason": "ok", "c1": 1, "c2d": 1, "c3a": 0, "c3i": 0, "c4": 1}
+{"id": "W4412479499", "scope": "out", "reason": "clinical_diagnosis", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4407345157", "scope": "in", "reason": "ok", "c1": 2, "c2d": 0, "c3a": 2, "c3i": 0, "c4": 0}
+{"id": "W4411627384", "scope": "in", "reason": "ok", "c1": 2, "c2d": 0, "c3a": 2, "c3i": 2, "c4": 0}
+{"id": "W4402436044", "scope": "out", "reason": "ml_not_central", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4402217065", "scope": "out", "reason": "hardware_for_ai_no_ml_method", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4400974541", "scope": "in", "reason": "ok", "c1": 1, "c2d": 0, "c3a": 2, "c3i": 0, "c4": 0}
+{"id": "W4413116278", "scope": "in", "reason": "ok", "c1": 1, "c2d": 0, "c3a": 1, "c3i": 0, "c4": 0}
+{"id": "W4406693602", "scope": "in", "reason": "ok", "c1": 1, "c2d": 0, "c3a": 1, "c3i": 0, "c4": 0}
+{"id": "W4402595345", "scope": "out", "reason": "ml_not_central", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4412709685", "scope": "in", "reason": "ok", "c1": 0, "c2d": 1, "c3a": 0, "c3i": 0, "c4": 0}
+{"id": "W4393246006", "scope": "in", "reason": "ok", "c1": 1, "c2d": 0, "c3a": 1, "c3i": 0, "c4": 0}
+{"id": "W4402580783", "scope": "out", "reason": "insufficient", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4408053661", "scope": "in", "reason": "ok", "c1": 1, "c2d": 0, "c3a": 2, "c3i": 1, "c4": 0}
+{"id": "W4412934533", "scope": "in", "reason": "ok", "c1": 2, "c2d": 0, "c3a": 0, "c3i": 0, "c4": 2}
+{"id": "W4410886479", "scope": "in", "reason": "ok", "c1": 1, "c2d": 0, "c3a": 2, "c3i": 1, "c4": 0}
+{"id": "W4399205843", "scope": "out", "reason": "no_ml", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4409094515", "scope": "in", "reason": "ok", "c1": 1, "c2d": 0, "c3a": 1, "c3i": 1, "c4": 0}
+{"id": "W4392763362", "scope": "in", "reason": "ok", "c1": 1, "c2d": 0, "c3a": 1, "c3i": 1, "c4": 0}
+{"id": "W4407218626", "scope": "in", "reason": "ok", "c1": 1, "c2d": 0, "c3a": 2, "c3i": 1, "c4": 0}
+{"id": "W4394993615", "scope": "out", "reason": "no_ml", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4390940921", "scope": "out", "reason": "pure_math", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4403921015", "scope": "out", "reason": "no_ml", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4391019511", "scope": "out", "reason": "clinical_treatment", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4412196454", "scope": "in", "reason": "ok", "c1": 1, "c2d": 0, "c3a": 2, "c3i": 0, "c4": 0}
+{"id": "W4399830285", "scope": "in", "reason": "ok", "c1": 1, "c2d": 2, "c3a": 2, "c3i": 0, "c4": 0}
+{"id": "W4401071032", "scope": "out", "reason": "no_ml", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4399127770", "scope": "out", "reason": "pure_ml_method", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4414798527", "scope": "out", "reason": "economics_human_behavior", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4412073579", "scope": "out", "reason": "human_behavior_cognition", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4391418285", "scope": "in", "reason": "ok", "c1": 1, "c2d": 0, "c3a": 2, "c3i": 1, "c4": 0}
+{"id": "W4396605965", "scope": "in", "reason": "ok", "c1": 2, "c2d": 0, "c3a": 1, "c3i": 0, "c4": 0}
+{"id": "W4409283612", "scope": "out", "reason": "hardware_for_ai_no_ml_method", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4415878608", "scope": "in", "reason": "ok", "c1": 1, "c2d": 2, "c3a": 2, "c3i": 0, "c4": 0}
+{"id": "W4398250580", "scope": "in", "reason": "ok", "c1": 1, "c2d": 0, "c3a": 1, "c3i": 0, "c4": 0}
+{"id": "W4415159344", "scope": "in", "reason": "ok", "c1": 1, "c2d": 0, "c3a": 2, "c3i": 1, "c4": 0}
+{"id": "W4415747588", "scope": "in", "reason": "ok", "c1": 2, "c2d": 0, "c3a": 2, "c3i": 0, "c4": 0}
+{"id": "W4392983286", "scope": "in", "reason": "ok", "c1": 1, "c2d": 0, "c3a": 1, "c3i": 0, "c4": 0}
+{"id": "W4403863275", "scope": "in", "reason": "ok", "c1": 2, "c2d": 0, "c3a": 2, "c3i": 1, "c4": 1}
+{"id": "W4396780833", "scope": "out", "reason": "clinical_prognosis", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W7117115748", "scope": "in", "reason": "ok", "c1": 2, "c2d": 2, "c3a": 2, "c3i": 0, "c4": 1}
+{"id": "W4405104429", "scope": "out", "reason": "human_behavior_cognition", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4414857994", "scope": "in", "reason": "ok", "c1": 2, "c2d": 1, "c3a": 1, "c3i": 0, "c4": 0}
+{"id": "W4403718818", "scope": "in", "reason": "ok", "c1": 1, "c2d": 2, "c3a": 2, "c3i": 0, "c4": 0}
+{"id": "W4408423598", "scope": "in", "reason": "ok", "c1": 2, "c2d": 1, "c3a": 0, "c3i": 0, "c4": 0}
+{"id": "W4395676779", "scope": "in", "reason": "ok", "c1": 1, "c2d": 0, "c3a": 1, "c3i": 0, "c4": 0}
+{"id": "W4406237400", "scope": "out", "reason": "insufficient", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4417251385", "scope": "out", "reason": "insufficient", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4416801215", "scope": "in", "reason": "ok", "c1": 1, "c2d": 0, "c3a": 2, "c3i": 0, "c4": 0}
+{"id": "W4407263644", "scope": "out", "reason": "ml_not_central", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4402474910", "scope": "out", "reason": "human_behavior_cognition", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4402039601", "scope": "in", "reason": "ok", "c1": 1, "c2d": 2, "c3a": 2, "c3i": 0, "c4": 0}
+{"id": "W4407305367", "scope": "in", "reason": "ok", "c1": 1, "c2d": 0, "c3a": 2, "c3i": 1, "c4": 0}
+{"id": "W4413785879", "scope": "out", "reason": "human_behavior_cognition", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4399208451", "scope": "out", "reason": "no_ml", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4393318989", "scope": "in", "reason": "ok", "c1": 2, "c2d": 0, "c3a": 0, "c3i": 0, "c4": 2}
+{"id": "W4414494505", "scope": "in", "reason": "ok", "c1": 2, "c2d": 0, "c3a": 2, "c3i": 0, "c4": 0}
+{"id": "W4402478613", "scope": "out", "reason": "pure_ai_method", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4393193504", "scope": "out", "reason": "not_primary_research", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4392796906", "scope": "in", "reason": "ok", "c1": 1, "c2d": 0, "c3a": 1, "c3i": 2, "c4": 0}
+{"id": "W4415261197", "scope": "out", "reason": "not_primary_research", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4415058531", "scope": "in", "reason": "ok", "c1": 2, "c2d": 2, "c3a": 2, "c3i": 0, "c4": 1}
+{"id": "W4406758912", "scope": "out", "reason": "human_behavior_cognition", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4413312092", "scope": "out", "reason": "pure_ai_method", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4400949264", "scope": "out", "reason": "pure_ai_method", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4412151053", "scope": "out", "reason": "ml_not_central", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4406758970", "scope": "in", "reason": "ok", "c1": 1, "c2d": 0, "c3a": 2, "c3i": 1, "c4": 0}
+{"id": "W4416385048", "scope": "out", "reason": "human_behavior_cognition", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4409094346", "scope": "in", "reason": "ok", "c1": 1, "c2d": 0, "c3a": 1, "c3i": 0, "c4": 0}
+{"id": "W4390691678", "scope": "out", "reason": "no_ml", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4413756207", "scope": "out", "reason": "not_primary_research", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4407199675", "scope": "out", "reason": "ml_not_central", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4396758832", "scope": "in", "reason": "ok", "c1": 2, "c2d": 0, "c3a": 1, "c3i": 0, "c4": 0}
+{"id": "W4403041026", "scope": "out", "reason": "not_primary_research", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4399849668", "scope": "out", "reason": "pure_ai_method", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4401633569", "scope": "in", "reason": "ok", "c1": 1, "c2d": 0, "c3a": 1, "c3i": 0, "c4": 0}
+{"id": "W4404166124", "scope": "out", "reason": "human_behavior_cognition", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4415440484", "scope": "out", "reason": "hardware_for_ai_no_ml_method", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4391383420", "scope": "in", "reason": "ok", "c1": 2, "c2d": 0, "c3a": 0, "c3i": 0, "c4": 0}
+{"id": "W4412704050", "scope": "out", "reason": "human_behavior_cognition", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4401575603", "scope": "in", "reason": "ok", "c1": 1, "c2d": 2, "c3a": 2, "c3i": 0, "c4": 0}
+{"id": "W4415285968", "scope": "in", "reason": "ok", "c1": 2, "c2d": 0, "c3a": 1, "c3i": 0, "c4": 0}
+{"id": "W4394993690", "scope": "out", "reason": "pure_theory_no_system_measurement", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4411472358", "scope": "in", "reason": "ok", "c1": 2, "c2d": 0, "c3a": 1, "c3i": 0, "c4": 0}
+{"id": "W4416385063", "scope": "in", "reason": "ok", "c1": 2, "c2d": 0, "c3a": 2, "c3i": 0, "c4": 0}
+{"id": "W4411193874", "scope": "in", "reason": "ok", "c1": 1, "c2d": 2, "c3a": 2, "c3i": 0, "c4": 0}
+{"id": "W4391940567", "scope": "out", "reason": "pure_ai_alife_sim", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4399757981", "scope": "out", "reason": "pure_ml_method", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4392242467", "scope": "out", "reason": "no_ml", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4407956747", "scope": "out", "reason": "ml_not_central", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4401387286", "scope": "in", "reason": "ok", "c1": 2, "c2d": 2, "c3a": 2, "c3i": 0, "c4": 0}
+{"id": "W4391505881", "scope": "in", "reason": "ok", "c1": 2, "c2d": 2, "c3a": 2, "c3i": 1, "c4": 0}
+{"id": "W4391203107", "scope": "in", "reason": "ok", "c1": 1, "c2d": 2, "c3a": 2, "c3i": 0, "c4": 0}
+{"id": "W4394909859", "scope": "out", "reason": "hardware_for_ai_no_ml_method", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4413919390", "scope": "out", "reason": "human_behavior_cognition", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4416368451", "scope": "in", "reason": "ok", "c1": 1, "c2d": 2, "c3a": 2, "c3i": 0, "c4": 0}
+{"id": "W4400645000", "scope": "out", "reason": "no_ml", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4400880443", "scope": "in", "reason": "ok", "c1": 2, "c2d": 0, "c3a": 1, "c3i": 0, "c4": 2}
+{"id": "W4415440360", "scope": "out", "reason": "no_ml", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4409094242", "scope": "in", "reason": "ok", "c1": 1, "c2d": 0, "c3a": 1, "c3i": 0, "c4": 0}
+{"id": "W4412110756", "scope": "out", "reason": "insufficient", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4394727812", "scope": "out", "reason": "hardware_for_ai_no_ml_method", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4401171518", "scope": "in", "reason": "ok", "c1": 2, "c2d": 0, "c3a": 0, "c3i": 0, "c4": 0}
+{"id": "W4392265963", "scope": "in", "reason": "ok", "c1": 1, "c2d": 1, "c3a": 1, "c3i": 0, "c4": 0}
+{"id": "W4407722206", "scope": "out", "reason": "pure_ai_human_creativity", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4399118336", "scope": "in", "reason": "ok", "c1": 1, "c2d": 0, "c3a": 2, "c3i": 1, "c4": 0}
+{"id": "W4400726292", "scope": "in", "reason": "ok", "c1": 1, "c2d": 0, "c3a": 2, "c3i": 2, "c4": 0}
+{"id": "W4401506443", "scope": "out", "reason": "human_behavior_cognition", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4413786315", "scope": "out", "reason": "clinical_prognosis", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4409009751", "scope": "out", "reason": "clinical_ml_not_central", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4407394592", "scope": "out", "reason": "ai_benchmark", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4412494094", "scope": "in", "reason": "ok", "c1": 1, "c2d": 0, "c3a": 1, "c3i": 1, "c4": 0}
+{"id": "W4417231095", "scope": "in", "reason": "ok", "c1": 2, "c2d": 0, "c3a": 1, "c3i": 0, "c4": 0}
+{"id": "W4417091156", "scope": "in", "reason": "ok", "c1": 1, "c2d": 0, "c3a": 1, "c3i": 0, "c4": 0}
+{"id": "W4399320026", "scope": "out", "reason": "pure_ai_behavior", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4400909254", "scope": "in", "reason": "ok", "c1": 1, "c2d": 1, "c3a": 1, "c3i": 0, "c4": 0}
+{"id": "W4402581002", "scope": "out", "reason": "clinical mental health and human language behavior (depressive symptoms from written sentiment)", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4412165572", "scope": "in", "reason": "generative deep learning (BioEmu) emulates protein equilibrium ensembles and relative free energies using MD and archival experimental data", "c1": 1, "c2d": 0, "c3a": 1, "c3i": 0, "c4": 0}
+{"id": "W4391091973", "scope": "out", "reason": "ML/AI not central (multiresolution consensus cluster analysis of rat spinal cord connectivity)", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4408881381", "scope": "out", "reason": "ML/AI not central (experimental benchmarking of natural FrCas9 against prior LLM-synthesized OpenCRISPR-1)", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4398250017", "scope": "out", "reason": "ML/AI not central (MPRA experimental catalog and organoid comparison; deep learning only a secondary decoding step)", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4410029899", "scope": "out", "reason": "clinical immunotherapy treatment response and no ML/AI method mentioned", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4390821490", "scope": "in", "reason": "deep contrastive twin neural networks test morphological similarity and ridge orientation across fingerprints on record", "c1": 0, "c2d": 0, "c3a": 1, "c3i": 0, "c4": 0}
+{"id": "W4415437559", "scope": "out", "reason": "pure AI method and benchmark (meta-learning reinforcement learning update rule evaluated on Atari)", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4410112350", "scope": "in", "reason": "deep learning segmentation integrated with template matching identifies molecules in newly acquired chromatin condensate cryo-ET", "c1": 1, "c2d": 0, "c3a": 2, "c3i": 0, "c4": 0}
+{"id": "W4403681622", "scope": "out", "reason": "human cognition/motor adaptation (TMS study of biological meta-learning, not ML/AI method)", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4409220151", "scope": "in", "reason": "Transformer and knowledge graph framework (IBIS) performs bacterial enzymatic and metabolic inference from sequencing data", "c1": 2, "c2d": 0, "c3a": 1, "c3i": 0, "c4": 0}
+{"id": "W4400644704", "scope": "out", "reason": "human social psychology/behavior (name-face stereotype matching; ML only complementary)", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4402349563", "scope": "in", "reason": "ML parameterizes a physical model of oxidation states from ICSD to build a solid-state electrochemical series", "c1": 2, "c2d": 0, "c3a": 1, "c3i": 0, "c4": 0}
+{"id": "W4409157115", "scope": "out", "reason": "pure AI method, dataset, and healthcare demographic fairness (FairDiffusion and FairGenMed)", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4404742297", "scope": "out", "reason": "human social behavior and cognition (social rejection game and Bayesian cognitive model)", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4402259694", "scope": "in", "reason": "deep learning model (Deepbiosphere) maps plant species distributions from remote sensing images and citizen science observations", "c1": 1, "c2d": 0, "c3a": 1, "c3i": 0, "c4": 0}
+{"id": "W4392779374", "scope": "in", "reason": "AutoML feature deletion experiments analyze physical determinants of chemisorption energy on a DFT database", "c1": 1, "c2d": 0, "c3a": 0, "c3i": 0, "c4": 0}
+{"id": "W4416801219", "scope": "out", "reason": "human society and history (predicting peaceful interactions in Central Andean Holocene)", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4408790710", "scope": "in", "reason": "ML models methylmercury concentrations in fish from a compiled dataset of 13,000 samples under climate scenarios", "c1": 1, "c2d": 0, "c3a": 1, "c3i": 0, "c4": 0}
+{"id": "W4392716735", "scope": "in", "reason": "probabilistic deep learning detects methane plumes and emissions from archival Landsat 5 observations", "c1": 1, "c2d": 0, "c3a": 1, "c3i": 0, "c4": 0}
+{"id": "W4410140350", "scope": "in", "reason": "physics-informed KAN (AIVT) with governing-equation and BC loss residuals reconstructs turbulent convection from measured 3D velocity data", "c1": 2, "c2d": 0, "c3a": 1, "c3i": 0, "c4": 1}
+{"id": "W4390059994", "scope": "out", "reason": "auto_out_no_abstract", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4390546354", "scope": "out", "reason": "auto_out_no_abstract", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4391103856", "scope": "out", "reason": "auto_out_no_abstract", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4391430126", "scope": "out", "reason": "auto_out_no_abstract", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4391810958", "scope": "out", "reason": "auto_out_no_abstract", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4391878785", "scope": "out", "reason": "auto_out_no_abstract", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4392231154", "scope": "out", "reason": "auto_out_no_abstract", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4392378867", "scope": "out", "reason": "auto_out_no_abstract", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4392782058", "scope": "out", "reason": "auto_out_no_abstract", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4392916807", "scope": "out", "reason": "auto_out_no_abstract", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4392958435", "scope": "out", "reason": "auto_out_no_abstract", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4392958886", "scope": "out", "reason": "auto_out_no_abstract", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4392982528", "scope": "out", "reason": "auto_out_no_abstract", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4392984187", "scope": "out", "reason": "auto_out_no_abstract", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4394577154", "scope": "out", "reason": "auto_out_no_abstract", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4394877608", "scope": "out", "reason": "auto_out_no_abstract", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4394919947", "scope": "out", "reason": "auto_out_no_abstract", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4394933655", "scope": "out", "reason": "auto_out_no_abstract", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4395001647", "scope": "out", "reason": "auto_out_no_abstract", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4395050644", "scope": "out", "reason": "auto_out_no_abstract", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4395676123", "scope": "out", "reason": "auto_out_no_abstract", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4396698107", "scope": "out", "reason": "auto_out_no_abstract", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4396894256", "scope": "out", "reason": "auto_out_no_abstract", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4398204357", "scope": "out", "reason": "auto_out_no_abstract", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4398222507", "scope": "out", "reason": "auto_out_no_abstract", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4398232839", "scope": "out", "reason": "auto_out_no_abstract", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4399101917", "scope": "out", "reason": "auto_out_no_abstract", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4399122904", "scope": "out", "reason": "auto_out_no_abstract", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4399139817", "scope": "out", "reason": "auto_out_no_abstract", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4399232348", "scope": "out", "reason": "auto_out_no_abstract", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4399319225", "scope": "out", "reason": "auto_out_no_abstract", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4399500030", "scope": "out", "reason": "auto_out_no_abstract", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4399501223", "scope": "out", "reason": "auto_out_no_abstract", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4399570263", "scope": "out", "reason": "auto_out_no_abstract", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4399999146", "scope": "out", "reason": "auto_out_no_abstract", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4400049761", "scope": "out", "reason": "auto_out_no_abstract", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4400298397", "scope": "out", "reason": "auto_out_no_abstract", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4400583353", "scope": "out", "reason": "auto_out_no_abstract", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4400884412", "scope": "out", "reason": "auto_out_no_abstract", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4400974074", "scope": "out", "reason": "auto_out_no_abstract", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4400978206", "scope": "out", "reason": "auto_out_no_abstract", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4400981121", "scope": "out", "reason": "auto_out_no_abstract", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4401125176", "scope": "out", "reason": "auto_out_no_abstract", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4401391861", "scope": "out", "reason": "auto_out_no_abstract", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4401459854", "scope": "out", "reason": "auto_out_no_abstract", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4401580555", "scope": "out", "reason": "auto_out_no_abstract", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4401614094", "scope": "out", "reason": "auto_out_no_abstract", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4401757840", "scope": "out", "reason": "auto_out_no_abstract", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4401757947", "scope": "out", "reason": "auto_out_no_abstract", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4401794210", "scope": "out", "reason": "auto_out_no_abstract", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4401798609", "scope": "out", "reason": "auto_out_no_abstract", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4401814380", "scope": "out", "reason": "auto_out_no_abstract", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4401834506", "scope": "out", "reason": "auto_out_no_abstract", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4401952885", "scope": "out", "reason": "auto_out_no_abstract", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4402221833", "scope": "out", "reason": "auto_out_no_abstract", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4402222345", "scope": "out", "reason": "auto_out_no_abstract", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4402223731", "scope": "out", "reason": "auto_out_no_abstract", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4402226764", "scope": "out", "reason": "auto_out_no_abstract", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4402258751", "scope": "out", "reason": "auto_out_no_abstract", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4402417954", "scope": "out", "reason": "auto_out_no_abstract", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4402582138", "scope": "out", "reason": "auto_out_no_abstract", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4402661310", "scope": "out", "reason": "auto_out_no_abstract", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4402661334", "scope": "out", "reason": "auto_out_no_abstract", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4402661440", "scope": "out", "reason": "auto_out_no_abstract", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4402661473", "scope": "out", "reason": "auto_out_no_abstract", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4402860009", "scope": "out", "reason": "auto_out_no_abstract", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4403099195", "scope": "out", "reason": "auto_out_no_abstract", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4403276475", "scope": "out", "reason": "auto_out_no_abstract", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4403303319", "scope": "out", "reason": "auto_out_no_abstract", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4403519986", "scope": "out", "reason": "auto_out_no_abstract", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4403655010", "scope": "out", "reason": "auto_out_no_abstract", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4403683895", "scope": "out", "reason": "auto_out_no_abstract", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4403766429", "scope": "out", "reason": "auto_out_no_abstract", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4404072995", "scope": "out", "reason": "auto_out_no_abstract", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4404303663", "scope": "out", "reason": "auto_out_no_abstract", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4404337009", "scope": "out", "reason": "auto_out_no_abstract", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4404528672", "scope": "out", "reason": "auto_out_no_abstract", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4404568058", "scope": "out", "reason": "auto_out_no_abstract", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4404969601", "scope": "out", "reason": "auto_out_no_abstract", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4405248774", "scope": "out", "reason": "auto_out_no_abstract", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4405249549", "scope": "out", "reason": "auto_out_no_abstract", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4405268539", "scope": "out", "reason": "auto_out_no_abstract", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4405268944", "scope": "out", "reason": "auto_out_no_abstract", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4405269173", "scope": "out", "reason": "auto_out_no_abstract", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4405370506", "scope": "out", "reason": "auto_out_no_abstract", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4405458546", "scope": "out", "reason": "auto_out_no_abstract", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4405886298", "scope": "out", "reason": "auto_out_no_abstract", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4405964215", "scope": "out", "reason": "auto_out_no_abstract", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4406017882", "scope": "out", "reason": "auto_out_no_abstract", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4406119414", "scope": "out", "reason": "auto_out_no_abstract", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4406155267", "scope": "out", "reason": "auto_out_no_abstract", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4406155298", "scope": "out", "reason": "auto_out_no_abstract", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4406394612", "scope": "out", "reason": "auto_out_no_abstract", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4406421723", "scope": "out", "reason": "auto_out_no_abstract", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4406531872", "scope": "out", "reason": "auto_out_no_abstract", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4406624389", "scope": "out", "reason": "auto_out_no_abstract", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4406679897", "scope": "out", "reason": "auto_out_no_abstract", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4407038895", "scope": "out", "reason": "auto_out_no_abstract", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4407838682", "scope": "out", "reason": "auto_out_no_abstract", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4407899633", "scope": "out", "reason": "auto_out_no_abstract", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4407957919", "scope": "out", "reason": "auto_out_no_abstract", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4408059321", "scope": "out", "reason": "auto_out_no_abstract", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4408132492", "scope": "out", "reason": "auto_out_no_abstract", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4408150380", "scope": "out", "reason": "auto_out_no_abstract", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4408160654", "scope": "out", "reason": "auto_out_no_abstract", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4408163246", "scope": "out", "reason": "auto_out_no_abstract", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4408246385", "scope": "out", "reason": "auto_out_no_abstract", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4408667371", "scope": "out", "reason": "auto_out_no_abstract", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4408843432", "scope": "out", "reason": "auto_out_no_abstract", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4408922361", "scope": "out", "reason": "auto_out_no_abstract", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4408954188", "scope": "out", "reason": "auto_out_no_abstract", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4409213055", "scope": "out", "reason": "auto_out_no_abstract", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4409235233", "scope": "out", "reason": "auto_out_no_abstract", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4409282427", "scope": "out", "reason": "auto_out_no_abstract", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4409801131", "scope": "out", "reason": "auto_out_no_abstract", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4409949045", "scope": "out", "reason": "auto_out_no_abstract", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4410042962", "scope": "out", "reason": "auto_out_no_abstract", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4410588598", "scope": "out", "reason": "auto_out_no_abstract", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4410618617", "scope": "out", "reason": "auto_out_no_abstract", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4410695589", "scope": "out", "reason": "auto_out_no_abstract", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4411206503", "scope": "out", "reason": "auto_out_no_abstract", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4411208506", "scope": "out", "reason": "auto_out_no_abstract", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4411211471", "scope": "out", "reason": "auto_out_no_abstract", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4411534342", "scope": "out", "reason": "auto_out_no_abstract", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4411814474", "scope": "out", "reason": "auto_out_no_abstract", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4412001348", "scope": "out", "reason": "auto_out_no_abstract", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4412103463", "scope": "out", "reason": "auto_out_no_abstract", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4412537957", "scope": "out", "reason": "auto_out_no_abstract", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4412551042", "scope": "out", "reason": "auto_out_no_abstract", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4412613702", "scope": "out", "reason": "auto_out_no_abstract", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4412697966", "scope": "out", "reason": "auto_out_no_abstract", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4412707914", "scope": "out", "reason": "auto_out_no_abstract", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4412711173", "scope": "out", "reason": "auto_out_no_abstract", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4412750910", "scope": "out", "reason": "auto_out_no_abstract", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4412753737", "scope": "out", "reason": "auto_out_no_abstract", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4412954339", "scope": "out", "reason": "auto_out_no_abstract", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4413003424", "scope": "out", "reason": "auto_out_no_abstract", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4413295331", "scope": "out", "reason": "auto_out_no_abstract", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4413323756", "scope": "out", "reason": "auto_out_no_abstract", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4413440866", "scope": "out", "reason": "auto_out_no_abstract", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4413743635", "scope": "out", "reason": "auto_out_no_abstract", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4413744417", "scope": "out", "reason": "auto_out_no_abstract", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4413748747", "scope": "out", "reason": "auto_out_no_abstract", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4414284586", "scope": "out", "reason": "auto_out_no_abstract", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4414284870", "scope": "out", "reason": "auto_out_no_abstract", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4414465584", "scope": "out", "reason": "auto_out_no_abstract", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4414560632", "scope": "out", "reason": "auto_out_no_abstract", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4414652152", "scope": "out", "reason": "auto_out_no_abstract", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4414799267", "scope": "out", "reason": "auto_out_no_abstract", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4414857969", "scope": "out", "reason": "auto_out_no_abstract", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4414948303", "scope": "out", "reason": "auto_out_no_abstract", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4415123954", "scope": "out", "reason": "auto_out_no_abstract", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4415140275", "scope": "out", "reason": "auto_out_no_abstract", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4415375950", "scope": "out", "reason": "auto_out_no_abstract", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4415431185", "scope": "out", "reason": "auto_out_no_abstract", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4415444313", "scope": "out", "reason": "auto_out_no_abstract", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4415656554", "scope": "out", "reason": "auto_out_no_abstract", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4415660937", "scope": "out", "reason": "auto_out_no_abstract", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4415747748", "scope": "out", "reason": "auto_out_no_abstract", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4415773318", "scope": "out", "reason": "auto_out_no_abstract", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4415798622", "scope": "out", "reason": "auto_out_no_abstract", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4415847858", "scope": "out", "reason": "auto_out_no_abstract", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4416206565", "scope": "out", "reason": "auto_out_no_abstract", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4416222008", "scope": "out", "reason": "auto_out_no_abstract", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4416274390", "scope": "out", "reason": "auto_out_no_abstract", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4416308132", "scope": "out", "reason": "auto_out_no_abstract", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4416332247", "scope": "out", "reason": "auto_out_no_abstract", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4416365001", "scope": "out", "reason": "auto_out_no_abstract", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4416365598", "scope": "out", "reason": "auto_out_no_abstract", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4416460789", "scope": "out", "reason": "auto_out_no_abstract", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4416591581", "scope": "out", "reason": "auto_out_no_abstract", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4416673625", "scope": "out", "reason": "auto_out_no_abstract", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4416742004", "scope": "out", "reason": "auto_out_no_abstract", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4416945496", "scope": "out", "reason": "auto_out_no_abstract", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}
+{"id": "W4417361069", "scope": "out", "reason": "auto_out_no_abstract", "c1": null, "c2d": null, "c3a": null, "c3i": null, "c4": null}

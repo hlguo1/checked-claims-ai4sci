@@ -1,0 +1,74 @@
+{
+  "10.1038/s41586-018-0412-8": {
+    "text": "Publisher Correction: Controlling an organic synthesis robot with machine learning to search for new reactivity. Correction to: Nature https://doi.org/10.1038/s41586-018-0307-8, published online 18 July 2018. In structure 19 of Fig. 5a of this Letter, the mixed double bond configuration (E/Z) was represented by a crossed double bond, rather than a wavy bond. Figure 5 has been corrected online.",
+    "source_url": "https://scispace.com/pdf/publisher-correction-controlling-an-organic-synthesis-robot-16uv6w131j.pdf"
+  },
+  "10.1038/s41586-019-1582-8": {
+    "text": "Recently, DeVries et al. attempted to solve this scientific problem by deep learning. Using the area under the curve (AUC) of receiver operating characteristic curves, the authors showed that a deep neural network (DNN) considerably outperformed classical Coulomb stress. Here we first clarify that similar performances had already been obtained (by the same authors, in 2017) for various scalar stress metrics, suggesting that deep learning does not actually improve prediction. Second, we reformulate the 2017 results using two-parameter logistic regression (that is, one neuron) and obtain the same performance as that of the 13,451-parameter DNN. We further show that a logistic regression based on the measured distance and mainshock average slip (instead of derived stresses) performs better than the DNN. This demonstrates that so far the proposed deep learning strategy does not provide any new insight (predictive or inferential) in this domain.",
+    "source_url": "https://www.researchgate.net/publication/336221565_One_neuron_versus_deep_learning_in_aftershock_prediction"
+  },
+  "10.1038/s41586-019-1583-7": {
+    "text": "Reply to: One neuron versus deep learning in aftershock prediction. Before commenting on the interesting philosophical issues raised by Mignan and Broccardo, ... strongly correlated with a small number of physical quantities, including the maximum shear stress and the von Mises yield criterion (which, when filtered through a sigmoid, is a single-node network), serving as a parsimonious phenomenological model. We thank the authors for replicating our results and for their insightful Comment.",
+    "source_url": "https://www.researchgate.net/publication/336224447_Reply_to_One_neuron_versus_deep_learning_in_aftershock_prediction"
+  },
+  "10.1038/s41586-021-03476-5": {
+    "text": "Author Correction: Towards real-time photorealistic 3D holography with deep neural networks. Correction to: Nature. Text correction updating definition to \"is the grating pitch (twice the SLM pixel pitch)\" and label \"CNN small\" in Fig. 2d. The original Article has been corrected online.",
+    "source_url": "https://www.researchgate.net/publication/351106934_Author_Correction_Towards_real-time_photorealistic_3D_holography_with_deep_neural_networks"
+  },
+  "10.1038/s41586-021-04078-x": {
+    "text": "On the liquid-liquid phase transition of dense hydrogen (Valentin V. Karasiev, Joshua Hinz, S. X. Hu & S. B. Trickey). VASP was used for 1,024- and 2,048-atom systems. At 350 and 300 GPa, the large-scale DFT-MD rho(T) values ... LLPT. Except for a systematic offset, the MLP-MD rho(T) matches the DFT-MD rho(T) in the atomic fluid region ... to system size while the transition temperature T is affected only modestly.",
+    "source_url": "https://www.researchgate.net/publication/357069898_On_the_liquid-liquid_phase_transition_of_dense_hydrogen"
+  },
+  "10.1038/s41586-021-04207-6": {
+    "text": "Publisher Correction: Disease variant prediction with deep generative models of evolutionary data. Nature 601, E7 (13 January 2022). Correction to: Nature https://doi.org/10.1038/s41586-021-04043-8. In Fig. [Evolutionary index box], the approximate formula P(x|theta) ~ -log(...) was corrected.",
+    "source_url": "https://www.researchgate.net/publication/357137241_Publisher_Correction_Disease_variant_prediction_with_deep_generative_models_of_evolutionary_data"
+  },
+  "10.1038/s41586-022-04657-6": {
+    "text": "Author Correction: A graph placement methodology for fast chip design. Correction to: Nature https://doi.org/10.1038/s41586-021-03544-w, published online 9 June 2021. In this Article, the Code availability section has been updated from: \"The code used to generate these data is available from the corresponding authors upon reasonable request\" to: \"The code used to generate these data is available in the following GitHub repository: https://github.com/google-research/circuit_training\". The original Article has been corrected online.",
+    "source_url": "https://scispace.com/pdf/author-correction-a-graph-placement-methodology-for-fast-gebbmwek.pdf"
+  },
+  "10.1038/s41586-023-05703-7": {
+    "text": "Publisher Correction: Structured cerebellar connectivity supports resilient pattern separation. Competing interests: Harvard University filed a patent application regarding GridTape (WO2017184621A1) on behalf of the inventors including W.-C.A.L. and D.G.C.H., and negotiated licensing agreements with interested partners. The other authors declare no competing interests.",
+    "source_url": "https://crossmark.crossref.org/dialog/?doi=10.1038/s41586-022-05471-w"
+  },
+  "10.1038/s41586-024-08267-2": {
+    "text": "[Preprint PMC10836070 version of Nature Matters Arising]: Though typically associated with a single folded state, some globular proteins remodel their secondary and/or tertiary structures in response to cellular stimuli. AlphaFold21 (AF2) readily generates one dominant protein structure for these fold-switching (a.k.a. metamorphic) proteins2, but it often fails to predict their alternative experimentally observed structures3,4. Wayment-Steele, et al. steered AF2 to predict alternative structures of a few metamorphic proteins using a method they call AF-cluster5. However, their Paper lacks some essential controls needed to assess AF-cluster’s reliability. We find that these controls show AF-cluster to be a poor predictor of metamorphic proteins. First, closer examination of the Paper’s results reveals that random sequence sampling outperforms sequence clustering, challenging the claim that AF-cluster works by “deconvolving conflicting sets of couplings.” Further, we observe that AF-cluster mistakes some single-folding KaiB homologs for fold switchers, a critical flaw bound to mislead users. Finally, proper error analysis reveals that AF-cluster predicts many correct structures with low confidence and some experimentally unobserved conformations with confidences similar to experimentally observed ones. For these reasons, we suggest using ColabFold6-based random sequence sampling7–augmented by other predictive approaches–as a more accurate and less computationally intense alternative to AF-cluster. IntroductionThe Paper reported successful predictions from three naturally evolved fold-switching protein families characterized previously8 (Figure 1a). Most predictions were performed on homologs of KaiB, whose fold switching helps to regulate cyanobacterial circadian rhythms. Later predictions focused on the eukaryotic mitotic spindle protein Mad2, whose N-and C-terminal regions interconvert between open and closed forms with distinct secondary structures and hydrogen bonding partners, and the transcriptional regulator RfaH, who",
+    "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10836070/"
+  },
+  "10.1039/d6mh00268d": {
+    "text": "MatterGen represents a promising advancement in the field of materials discovery. However, as this paper shows, the challenges of predicting and recognising disordered crystal structures persist. Zeni et al. used MatterGen to predict the existence of the novel compound TaCr2O6 and claim to synthesise it as a disordered version with the stoichiometry Ta1/3Cr2/3O2. Unfortunately, this compound is not new; instead, it is an ordered, slightly Cr-rich version of the compound Ta1/2Cr1/2O2, which is part of MatterGen training data.",
+    "source_url": "https://pubs.rsc.org/mh/article/13/11/5672/1228702/Continued-challenges-in-high-throughput-materials"
+  },
+  "10.1073/pnas.1800925115": {
+    "text": "Correction for Sanderman et al., Soil carbon debt of 12,000 years of human land use. This error affected the global and International Geosphere-Biosphere Programme (IGBP) land cover class based total carbon stocks. The country-level calculations were not impacted. Both errors have been rectified. The net result is that the recalculated OCS to 100 cm and 200 cm depth are greater by ~5%. However, because of the land mask issue (error #2), the soil carbon debt for the global and specific IGBP land cover categories are now lower than previously reported. The global total is now 116 Pg C compared with the published value of 133 Pg C.",
+    "source_url": "https://www.pnas.org/doi/10.1073/pnas.1800925115"
+  },
+  "10.1073/pnas.1818590115": {
+    "text": "Correction to Supporting Information for \"Submegabase copy number variations arise during cerebral cortical neurogenesis as revealed by single-cell whole-genome sequencing\". The authors note that the correct legend for Fig. S1 in the SI Appendix was omitted, and the numbered labels for the subsequent SI figures were incorrect. The authors also note that the references section of the SI Appendix was omitted. The SI Appendix has been corrected online.",
+    "source_url": "https://www.pnas.org/doi/10.1073/pnas.1818590115"
+  },
+  "10.1073/pnas.1902386116": {
+    "text": "Correction for \"Robust predictions of specialized metabolism genes through machine learning\". The authors note that the following statement should be added to the Acknowledgments: \"This publication was made possible in part by a predoctoral training award to B.L. from Grant T32-GM110523 from the National Institute of General Medical Sciences of the National Institutes of Health.\"",
+    "source_url": "https://www.pnas.org/doi/10.1073/pnas.1902386116"
+  },
+  "10.1073/pnas.2002727117": {
+    "text": "Correction for Shi et al., Deep elastic strain engineering of bandgap through machine learning (Proc. Natl. Acad. Sci. U.S.A. 116, 4117-4122). The authors note that \"In Fig. 2A, the 6D strain tensor for zero-bandgap was not reported in the [100],[010],[001] coordinate frame, contrary to the rest of the article. The correct values of the strain tensor for the [001],[010],[001] frame along with the revised figure legend are included below. This correction does not alter any conclusions in the paper. We apologize for the error.\"",
+    "source_url": "https://www.pnas.org/doi/10.1073/pnas.2002727117"
+  },
+  "10.1073/pnas.2101727118": {
+    "text": "Correction for \"Prediction of Alzheimer disease-specific phospholipase c gamma-1 SNV by deep learning-based approach for high-throughput screening\", Proc. Natl. Acad. Sci. U.S.A. 118, e2011250118. The editors note that, due to a printer error, the article inadvertently published with a number of language errors. The article has been updated online to correct these errors.",
+    "source_url": "https://www.pnas.org/doi/10.1073/pnas.2101727118"
+  },
+  "10.1103/prxenergy.3.011002": {
+    "text": "Popular Summary: In this Perspective, the authors dig into the results from a recent work reporting completely autonomous materials discovery and synthesis. Substantial errors in the automated analysis of powder X-ray diffraction data are identified and point toward insufficient evidence for the discovery of new materials. We find that two thirds of the claimed successful materials in Szymanski et al. are likely to be known compositionally disordered versions of the predicted ordered compounds. Error (2): disordered version exists already in ICSD (8/36 compounds). Error (3): no evidence for cation ordering (24/36 compounds). Error (4): reporting existing compounds as new (3/36 compounds).",
+    "source_url": "https://link.aps.org/doi/10.1103/PRXEnergy.3.011002"
+  },
+  "10.1142/s2251171722500118": {
+    "text": "Exoplanet detection with Genesis (Visser, Bosma & Postma, 2022, Journal of Astronomical Instrumentation 11(3):2250011). Using the MCCV procedure, we examine the relative contributions of the two views (global view and local view) and free parameters used in Astronet and Exonet-XS in investigating the potential of complexity reduction. Third, we propose a variant of Astronet and Exonet-XS, called Genesis, with an even smaller fraction of free parameters (3.7% compared to Astronet), and perform a comparative evaluation.",
+    "source_url": "https://www.worldscientific.com/doi/pdf/10.1142/S2251171722500118"
+  },
+  "10.3847/2041-8213/aaf23b": {
+    "text": "Scientific Domain Knowledge Improves Exoplanet Transit Classification with Deep Learning (arXiv:1810.13434). Here we expand upon that work by including additional scientific domain knowledge into the network architecture and input representations to significantly increase overall model performance to 97.5% accuracy and 98.0% average precision. Notably, we achieve 15-20% gains in recall for the lowest signal-to-noise transits that can correspond to rocky planets in the habitable zone. We input into the network centroid time-series information derived from Kepler data plus key stellar parameters taken from the Kepler DR25 and Gaia DR2 catalogues. We also implement data augmentation techniques to alleviate model over-fitting. These improvements allow us to drastically reduce the size of the model, while still maintaining improved performance; smaller models are better for generalization, for example from Kepler to TESS data.",
+    "source_url": "https://arxiv.org/abs/1810.13434"
+  }
+}

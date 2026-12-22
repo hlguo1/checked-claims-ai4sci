@@ -1,0 +1,60 @@
+{"id":"ES2B_0061","verdict":"critique","rationale":"Peer-reviewed Science comment arguing that the study's experimental design fails to distinguish chemical descriptors from random-valued features."}
+{"id":"ES2B_0062","verdict":"neither","rationale":"Author correction has empty candidate text, so it cannot be determined whether a headline claim changed."}
+{"id":"ES2B_0063","verdict":"neither","rationale":"Author correction has empty candidate text, so it cannot be determined whether a headline claim changed."}
+{"id":"ES2B_0064","verdict":"neither","rationale":"Author correction has empty candidate text, so it cannot be determined whether a headline claim changed."}
+{"id":"ES2B_0065","verdict":"neither","rationale":"Author correction has empty candidate text, so it cannot be determined whether a headline claim changed."}
+{"id":"ES2B_0066","verdict":"neither","rationale":"Systematic review of SOH benchmark reporting protocols across 168 studies that does not specifically dispute or re-test the target study's claims."}
+{"id":"ES2B_0067","verdict":"neither","rationale":"Separate space-group-resolved error analysis of crystal GNN band gap prediction that neither disputes nor re-tests the study's periodicity and hybridization claims."}
+{"id":"ES2B_0068","verdict":"neither","rationale":"Preprint with empty candidate text, ineligible as a peer-reviewed critique or confirmation."}
+{"id":"ES2B_0069","verdict":"neither","rationale":"Publisher correction has empty candidate text, so it cannot be determined whether a headline claim changed."}
+{"id":"ES2B_0070","verdict":"neither","rationale":"Broad epistemological discussion of protein function prediction that does not specifically dispute or re-test the study's claims."}
+{"id":"ES2B_0071","verdict":"neither","rationale":"Field-wide audit of 532 groundwater ML studies that does not identify, re-test, or dispute this study's global fluoride hazard map claims."}
+{"id":"ES2B_0072","verdict":"neither","rationale":"Preprint with empty candidate text, ineligible as a peer-reviewed critique or confirmation."}
+{"id":"ES2B_0073","verdict":"neither","rationale":"General failure-mode analysis of one-step retrosynthesis models that does not specifically target or dispute this study's SMILES-augmentation claims."}
+{"id":"ES2B_0074","verdict":"neither","rationale":"Applies a similar MLFF grand canonical NQE approach to a different reaction (CO reduction on Cu(111) rather than hydrogen evolution) without re-testing or disputing the target study's claims."}
+{"id":"ES2B_0075","verdict":"neither","rationale":"Author correction has empty candidate text, so it cannot be determined whether a headline claim changed."}
+{"id":"ES2B_0076","verdict":"neither","rationale":"Letter critiques a different paper (van Gerwen et al., 2022) on reaction barrier heights rather than the target study on transition state structures."}
+{"id":"ES2B_0077","verdict":"neither","rationale":"Author correction has empty candidate text, so it cannot be determined whether a headline claim changed."}
+{"id":"ES2B_0078","verdict":"neither","rationale":"Candidate article has empty text, providing insufficient evidence to judge whether it critiques or confirms the study's claims."}
+{"id":"ES2B_0079","verdict":"neither","rationale":"Correction notice contains only boilerplate amendment text with no details on whether a headline claim changed."}
+{"id":"ES2B_0080","verdict":"neither","rationale":"General study of deep-learning RNA folding caveats on synthetic data that does not name MXfold2 or specifically dispute its thermodynamic-integration claims."}
+{"id":"ES2B_0081","verdict":"neither","rationale":"Broad epistemological discussion of protein function prediction that does not name DeepFRI or specifically dispute or re-test its claims."}
+{"id":"ES2B_0082","verdict":"neither","rationale":"Multi-tool benchmark on enzyme-substrate complexes finding low geometric accuracy across all eight ML docking tools without disputing DynamicBind's published study, and noting DynamicBind positively for active-site localization."}
+{"id":"ES2B_0083","verdict":"neither","rationale":"Author correction has empty candidate text, so it cannot be determined whether a headline claim changed."}
+{"id":"ES2B_0084","verdict":"neither","rationale":"Correction notice contains only boilerplate amendment text with no details on whether a headline claim changed."}
+{"id":"ES2B_0085","verdict":"neither","rationale":"Conceptual decision-theoretic article on predictive uncertainty in experimental selection that does not mention, re-test, or dispute the target study's claims."}
+{"id":"ES2B_0086","verdict":"neither","rationale":"Field-wide critique of Materials Project dataset bias that does not identify, re-test, or dispute the target study's stoichiometry-based model claims."}
+{"id":"ES2B_0087","verdict":"neither","rationale":"Author correction has empty candidate text, so it cannot be determined whether a headline claim changed."}
+{"id":"ES2B_0088","verdict":"neither","rationale":"PubMed comment has empty candidate text, so it cannot be determined whether it disputes any headline claim."}
+{"id":"ES2B_0089","verdict":"neither","rationale":"Examines MODIS/VIIRS surface albedo harmonization and 1941-2024 trends without disputing or re-testing the study's cloud radiative effect claims."}
+{"id":"ES2B_0090","verdict":"neither","rationale":"Correction notice contains only boilerplate amendment text with no details on whether a headline claim changed."}
+{"id":"ES2B_0091","verdict":"neither","rationale":"Case study measuring perplexity shifts of an 8M-parameter ESM-2 model under random substitutions rather than disputing or re-testing the study's atomic structure prediction claims."}
+{"id":"ES2B_0092","verdict":"neither","rationale":"Author correction has empty candidate text, so it cannot be determined whether a headline claim changed."}
+{"id":"ES2B_0093","verdict":"neither","rationale":"Preprint with empty candidate text, ineligible as a peer-reviewed critique or confirmation."}
+{"id":"ES2B_0094","verdict":"neither","rationale":"General literature-based analysis of GNN fine-tuning failures in small-data materials regimes that does not identify, re-test, or dispute the target study's specific cross-property transfer-learning results."}
+{"id":"ES2B_0095","verdict":"neither","rationale":"Methodological guide on caveats in NN-based optical equalizers that does not dispute or re-test the target study's specific experimental demonstration."}
+{"id":"ES2B_0096","verdict":"neither","rationale":"arXiv preprint presenting a theoretical Ising-to-NN correspondence without disputing or re-testing the study's equilibrium propagation training claims."}
+{"id":"ES2B_0097","verdict":"neither","rationale":"Preprint auditing waveform provenance and a PhaseNet-style baseline, ineligible as a peer-reviewed critique or confirmation."}
+{"id":"ES2B_0098","verdict":"neither","rationale":"Preprint benchmarking other disordered-protein structure generators, ineligible as a peer-reviewed critique or confirmation."}
+{"id":"ES2B_0099","verdict":"neither","rationale":"Preprint evaluating on-board BMS SOH reporting across manufacturers, ineligible as a peer-reviewed critique or confirmation."}
+{"id":"ES2B_0100","verdict":"neither","rationale":"General failure-mode analysis of GNNs for metastable phase energies that does not identify, re-test, or dispute the target study's crystal structure prediction claims."}
+{"id":"ES2B_0101","verdict":"neither","rationale":"Author correction has empty candidate text, so it cannot be determined whether a headline claim changed."}
+{"id":"ES2B_0102","verdict":"neither","rationale":"Evaluates phylogenetic reasoning from PLM embeddings without naming ProtGPT2 or disputing or re-testing its de novo protein generation claims."}
+{"id":"ES2B_0103","verdict":"neither","rationale":"Publisher correction has empty candidate text, so it cannot be determined whether a headline claim changed."}
+{"id":"ES2B_0104","verdict":"neither","rationale":"Candidate article on ALS has empty text, providing insufficient evidence of disputing or re-testing the target Parkinson's study's claims."}
+{"id":"ES2B_0105","verdict":"neither","rationale":"arXiv preprint analyzing Q events in wall-bounded turbulence, ineligible as a peer-reviewed critique or confirmation."}
+{"id":"ES2B_0106","verdict":"neither","rationale":"Comparative benchmark of four MLFFs on azobenzene isomerization confirming global 1 kcal/mol accuracy for sGDML while noting general transition-region challenges rather than disputing the target study's published results."}
+{"id":"ES2B_0107","verdict":"neither","rationale":"Letter on genetic studies of liver injury has empty candidate text and does not address the target HLA imputation study's claims."}
+{"id":"ES2B_0108","verdict":"neither","rationale":"Author correction has empty candidate text, so it cannot be determined whether a headline claim changed."}
+{"id":"ES2B_0109","verdict":"neither","rationale":"bioRxiv preprint benchmarking splice-disruption predictors, ineligible as a peer-reviewed critique or confirmation."}
+{"id":"ES2B_0110","verdict":"neither","rationale":"Unrelated medical-education letter with empty candidate text."}
+{"id":"ES2B_0111","verdict":"neither","rationale":"bioRxiv preprint re-evaluating epigenetic control of alternative splicing, ineligible as a peer-reviewed critique or confirmation."}
+{"id":"ES2B_0112","verdict":"neither","rationale":"General theoretical analysis of deep-learning image super-resolution in microscopy that does not name, re-test, or specifically dispute SFSRM's claims."}
+{"id":"ES2B_0113","verdict":"neither","rationale":"Publisher correction has empty candidate text, so it cannot be determined whether a headline claim changed."}
+{"id":"ES2B_0114","verdict":"neither","rationale":"ChemRxiv preprint analyzing MOF topology hold-out splits, ineligible as a peer-reviewed critique or confirmation."}
+{"id":"ES2B_0115","verdict":"neither","rationale":"Nature comment has empty candidate text, providing insufficient information to determine whether it disputes any headline claim."}
+{"id":"ES2B_0116","verdict":"neither","rationale":"Corrigendum only adds a missing funding acknowledgement and does not alter any headline claim."}
+{"id":"ES2B_0117","verdict":"neither","rationale":"General failure-mode analysis of uncertainty sampling for defect formation energies that does not identify, re-test, or dispute the target study's claims."}
+{"id":"ES2B_0118","verdict":"neither","rationale":"bioRxiv preprint benchmarking AI-designed VHH antibodies, ineligible as a peer-reviewed critique or confirmation."}
+{"id":"ES2B_0119","verdict":"neither","rationale":"Positive follow-on commentary written by the original team rather than a non-author critique or independent confirmation."}
+{"id":"ES2B_0120","verdict":"neither","rationale":"Letter critiques a different paper on cerium oxide catalysts rather than the target study on CO on platinum."}

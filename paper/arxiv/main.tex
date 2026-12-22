@@ -1,0 +1,581 @@
+\pdfoutput=1
+\documentclass[10pt]{article}
+\usepackage[letterpaper,textwidth=5.75in,textheight=9in,centering]{geometry}
+\usepackage{times}
+\usepackage{natbib}
+
+\usepackage{amsmath,amssymb}
+\usepackage{booktabs}
+\usepackage{graphicx}
+\usepackage{xcolor}
+\usepackage{hyperref}
+\usepackage{url}
+\usepackage{multirow}
+\usepackage{array}
+\usepackage{microtype}
+\emergencystretch=3em
+
+% NeurIPS-style paragraph spacing and crisp section headings
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{5.5pt}
+\makeatletter
+\renewcommand{\section}{\@startsection{section}{1}{\z@}%
+  {-2.0ex \@plus -0.5ex \@minus -0.2ex}%
+  {1.0ex \@plus 0.2ex}%
+  {\large\bfseries}}
+\renewcommand{\subsection}{\@startsection{subsection}{2}{\z@}%
+  {-1.6ex \@plus -0.5ex \@minus -0.2ex}%
+  {0.6ex \@plus 0.2ex}%
+  {\normalsize\bfseries}}
+\renewcommand{\subsubsection}{\@startsection{subsubsection}{3}{\z@}%
+  {-1.4ex \@plus -0.4ex \@minus -0.2ex}%
+  {0.5ex \@plus 0.2ex}%
+  {\normalsize\bfseries}}
+\makeatother
+
+\renewenvironment{abstract}{%
+  \begin{center}%
+    {\large\bfseries Abstract\vspace{-0.25em}}%
+  \end{center}%
+  \begin{list}{}{%
+    \setlength{\leftmargin}{0.35in}%
+    \setlength{\rightmargin}{0.35in}%
+    \setlength{\listparindent}{0pt}%
+    \setlength{\itemindent}{0pt}%
+    \setlength{\parsep}{5.5pt}%
+    \setlength{\topsep}{4pt}%
+  }\item\relax
+}{\end{list}\vspace{0.5em}}
+
+\hypersetup{
+    colorlinks=true,
+    citecolor=blue!55!black,
+    linkcolor=red!50!black,
+    urlcolor=blue!55!black,
+    pdftitle={Checked Claims Are Rare in AI for Science: Verdicts, Re-tests and a Check with Measured Recall},
+    pdfauthor={Haolin Guo, Zhiruo Zhao, and Shuyan Chen}
+}
+
+\begin{document}
+
+\vbox{%
+  \hsize\textwidth
+  \linewidth\hsize
+  \noindent\rule{\linewidth}{4pt}\par
+  \vspace{0.18in}
+  \centering
+  {\LARGE\bfseries Checked Claims Are Rare in AI for Science:\\[0.2em]
+  Verdicts, Re-tests and a Check with Measured Recall\par}
+  \vspace{0.14in}
+  \noindent\rule{\linewidth}{1pt}\par
+  \vspace{1.5em}
+  {\normalsize
+    \textbf{Haolin Guo}$^{1,\dagger}$\hspace{2.5em}%
+    \textbf{Zhiruo Zhao}$^{2}$\hspace{2.5em}%
+    \textbf{Shuyan Chen}$^{2}$\par}
+  \vspace{0.55em}
+  {\normalsize
+    $^{1}$Columbia University\hspace{2.0em}$^{2}$Barnard College\par}
+  \vspace{0.4em}
+  {\small $^{\dagger}$Correspondence: \texttt{hg2691@columbia.edu}\par}
+  \vspace{1.4em}
+}
+
+\begin{abstract}
+How often is a published AI-for-science claim checked in public, and does closing the loop through measurement change the answer? We measure two outcomes for a systematic sample of 437 AI-for-science studies from \emph{Nature}, \emph{Science}, \emph{Cell}, \emph{PNAS} and \emph{Science Advances} (2016--2023), and for the remaining 222 in-scope studies of the same frame (659 total). Adverse verdicts are corrections that change a headline claim or peer-reviewed critiques by other groups. We find them with a machine-readable check of Crossref, Retraction Watch, PubMed \texttt{CommentsCorrections} links, PubPeer, citing letters and comments, and other citing works, and two independent blind coders (distinct instruction protocols, same underlying model family) judge every record without seeing design codes. Re-tests are citing papers that test a study's claim themselves, coded in up to 8 sampled citing papers per study. Nine of the 437 studies carry an adverse record (2.1\%, 95\% CI 1.1--3.9\%). Combining citation-route hits in a keyword-selected set (13 of 14) with link-route hits in the primary frame records (4 of 6) gives 98\% (87--100\%) under an independence model. On 10 adverse studies found without it, through publisher comment listings and Semantic Scholar citation sentences, it discovers 8 and counts 7 (70\%, 95\% CI 40--89\%); corrected for that, the adverse rate is 2.9\% (1.4--6.7\%), and the union of the 10 with the check's carriers gives an observed minimum of 10 of the 437 sampled studies (2.3\%, 1.1--4.2\%). Of 5,125 sampled citing papers, 26 re-test the study (0.51\%), and 16 of the 26 agree with it. Candidate-issuing and predict-only studies have similar adverse shares (2 of 77 vs.\ 6 of 292; stratified odds ratio 0.93, 95\% CI 0.16--5.45). At these base rates the exact test has 15\% power to detect an odds ratio of 2, and detecting one would take roughly 1,270 studies per arm. A purposive set of 36 well-known studies shows a reversed ordering that systematic sampling does not reproduce. These are rates of detected records, not of claims ever checked. The rubric, every record and label, the recall data and the checking code are available at \url{https://github.com/hlguo1/checked-claims-ai4sci}.
+\end{abstract}
+
+\section{Introduction}
+
+A claim about a physical system is only as good as its contact with measurement. That intuition shapes how AI-for-science systems are built and judged. A model that proposes new materials, molecules or experimental settings and then has them made and measured seems to earn more trust than one that predicts held-out data, and autonomous laboratories and agent ``scientists'' are designed around exactly that loop. Two questions come before any comparison of designs: how often does anyone outside the original team check a published claim, and how well can that checking be measured?
+
+We answer with two public outcomes. A published correction that changes a headline claim, or a peer-reviewed critique by people outside the original team, is a public statement that a claim did not survive scrutiny. A later paper that re-tests the claim with its own data or experiments is a public check whichever way it comes out. Neither measures truth: a verdict can reflect prominence, contestation or error, and its absence can mean that nobody looked. But their rates tell us how much checking happens.
+
+This paper makes four contributions. (1) \emph{A measured base rate of public checking.} In 437 AI-for-science studies sampled from five journals, 2.1\% carry an adverse verdict (2.9\% after correcting for adverse records the check fails to count, and at least 2.3\% once adverse studies found without the check are added), and, across all 659 studies, 0.51\% of sampled citing papers re-test the study they cite. (2) \emph{A verdict check with recall measured on 2016--2023 works}, measured per route and end to end on events found independently of it, with two independent blind coders who judge records blind to design (they agree on the design contrast for 416 of 437 studies, $\kappa = 0.90$; scope $\kappa = 0.89$) and match the original hand-coded outcome record of the purposive corpus (the hand record) on 33 of 36 studies each when judging the retrieved evidence records. (3) \emph{A test of design closure.} Adverse shares are similar for studies that issue candidates for physical test and for studies that only predict (2 of 77 vs.\ 6 of 292), compatible with odds ratios from 0.16 to 5.45; we state the sample size a decisive test would need. Re-test rates are reported by arm but cannot be compared fairly, because re-testing a new material costs a synthesis while re-testing a prediction can reuse existing data. (4) \emph{A reanalysis of a purposive corpus of 36 well-known studies}, where the adverse ordering is reversed (5 of 16 vs.\ 1 of 19 in the hand record; 3 of 16 vs.\ 0 of 19 when both blind coders judge the retrieved evidence records) and systematic sampling does not reproduce it.
+
+Nothing here measures current agent systems; the corpus ends in 2023 (2025 for the purposive set). What carries over is the instrument, which can be pointed at claims that agents produce.
+
+\section{Related Work}
+
+Agent benchmarks such as CORE-Bench \citep{siegel2024core} and PaperBench \citep{starace2025paperbench} evaluate reproduction with supplied code and data and replication from scratch, respectively, a different outcome from a public ruling on whether a headline claim holds against a physical readout. Replication programmes generate new outcomes by re-running studies: the Open Science Collaboration's 100 replications \citep{osc2015estimating}, the Social Science Replication Project \citep{camerer2018evaluating}, Many Labs 2 \citep{klein2018many}, and the SCORE programme's 274 claims from 164 papers, of which 151 replicated \citep{tyner2026investigating}. \citet{raff2019step} attempted to re-implement 255 machine-learning papers, reproducing 162, and related documentation features to success. These programmes measure whether claims replicate when a project sets out to test them; we measure how often anyone tests them unprompted, and none of them asks whether design features predict the public record.
+
+Our records come from open bibliographic infrastructure: OpenAlex \citep{priem2022openalex}, Semantic Scholar \citep{kinney2023semantic}, Crossref update relations, which now include the Retraction Watch database \citep{retractionwatch2026}, NCBI PubMed E-utilities \citep{sayers2022database} (exposing the same MEDLINE comment and correction links indexed by Europe PMC \citep{europepmc2015}), and PubPeer. A preregistered audit of bibliographic APIs \citep{czuma2026invisible} checks the fidelity of this infrastructure for abstract text rather than scientific claims.
+
+\section{Measuring Checkability}
+
+\textbf{Design closure.} We code four conditions on a 0/1/2 scale (full anchors in Appendix~\ref{app:rubric}): $\mathrm{C1}$, how explicitly the model represents the physical system; $\mathrm{C2d}$, whether the study issues candidates (materials, molecules, sequences, reactions, settings, newly identified objects) and tests them by new physical measurement (2), only computationally or against archival data (1), or not at all (0); $\mathrm{C3a}$, whether the study acquires new physical measurements (2), uses existing measurements (1), or none (0); and $\mathrm{C4}$, whether hard physical constraints hold by construction (2), are encouraged softly (1), or are absent (0). A descriptor, $\mathrm{C3i}$, records whether the system itself interprets raw readouts. The tested contrast is $\mathrm{C2d}$: high studies ($\mathrm{C2d}=2$) close the loop through measurement; low studies ($\mathrm{C2d}=0$) predict, classify or emulate. Studies coded 1, or coded differently by the two coders, form a middle group that is reported but not contrasted.
+
+\textbf{Adverse verdicts.} A \emph{correction} is a correction, erratum or amendment, issued by anyone (authors included), whose content changes, withdraws or re-scopes a headline claim (a retraction always counts); corrections of typos, formatting or secondary details do not count. A \emph{critique} is a peer-reviewed publication by people who are not authors of the study whose content disputes a headline claim; preprints, PubPeer threads, news pieces and the authors' own replies do not count. A study with at least one counting correction or critique is an \emph{adverse carrier}. A \emph{confirmation} is a peer-reviewed independent re-test that reproduces a headline claim; a study with a confirmation and no adverse record is \emph{full} if the confirmation covers all headline claims and \emph{partial} otherwise.
+
+\textbf{Finding records.} For each study we collect candidate records from six sources: Crossref update relations (\texttt{updated-by} and \texttt{filter=updates:}), the Retraction Watch database (matched on DOI, PubMed id or title; 74,813 notices accessed 21 December 2026), PubMed comment and correction links via NCBI E-utilities, PubPeer thread counts, OpenAlex works that cite the study and whose titles match a fixed list of critique and re-test words (``comment on'', ``matters arising'', ``reinvestigation'', ``re-analysis'', ``fails'', ``reproduction'', and others; Appendix~\ref{app:outcomes}), and OpenAlex works of type \texttt{letter} that cite the study, the type under which \emph{Nature}'s Matters Arising, \emph{PNAS} Letters and correspondence are indexed. PubPeer threads are recorded but never counted, since their content is not peer-reviewed.
+
+\textbf{Coding.} Two independent blind coding passes, \emph{Coder~A} (direct rubric prompt) and \emph{Coder~B} (structured exclusion-and-evidence checklist prompt), applied the rubric to each study's title and abstract and the outcome rules to each candidate record. Each pass ran in a fresh isolated session and saw only its own packet, with no web access, no outside sources and no other coder's labels; both passes used the same underlying model family (disclosed in Section~\ref{sec:limitations}). Candidate records pass a title screen (``could this record be a correction of, a critique of, or a failed re-test of this specific study?'') if either coder says yes, and are judged on their abstract or notice text at a second stage. Crossref notices, PubMed erratum, retraction and expression-of-concern links, and citing letters skip the title screen; PubMed comment links and title-matched citing works go through it. Both coders judged 22 of the 30 linked correction and erratum records on expanded or full text (from PMC XML, Unpaywall PDFs, PubMed, cached OpenAlex/Semantic Scholar, and 18 archived public web snippets; collisions on untitled OpenAlex abstracts guarded by lexical overlap) and the other 8 on API text or titles. Our primary rule counts a record when both coders accept it; a lenient rule counts it when either does. Outcome records were coded without access to design codes or arm, and design was coded from the papers without access to outcome records.
+
+\textbf{Re-tests.} Because absence of a verdict does not show that a claim was checked and held, we also count re-tests among citing papers. For every in-scope study we draw a seeded random sample of citing papers from Semantic Scholar (one page of up to 1,000 citations, at a random offset for more-cited studies), keep up to 12 citing papers with an abstract or citation context at random, and code up to the first 8. Both coders classify each citing paper, from its title, abstract and the sentences in which it cites the study, as a re-test that agrees, disagrees or is mixed; a use or extension of the study's method or data without checking its claim; background; or unclear (instructions in Appendix~\ref{app:retests}). A re-test must be the citing paper's own: it re-runs the analysis, measures the predicted property or object, or applies the claim to new data in order to check it. Coders saw no design codes or arm; the primary rule again needs both.
+
+\textbf{Recall.} We measure what the check misses in four ways. (a) \emph{Known events}: PubMed comment, erratum, retraction or expression-of-concern records in the five frame journals and \emph{Nature Communications} linked to a 2016--2023 original matching the frame's AI terms (not screened for scope), judged by both coders; they measure the citation routes (title screen and letter route) and Crossref. (b) \emph{Frame records found by the citation routes}, which measure the link routes (Crossref and PubMed). (c) \emph{The purposive corpus}, whose hand-recorded verdict artefacts were assembled independently and on which we run the whole pipeline blind. (d) \emph{An independent set}, assembled without the check's routes: Crossref publisher comment, correction and reply title listings across the five journals and the Semantic Scholar citation sentences of all 659 in-scope studies screened for dispute wording (56,032 citing papers with contexts); records on in-scope frame studies were judged under the same rules by both coders, blind to the check's output. Combining (a) and (b) assumes that link and citation routes miss independently and mixes a keyword-selected set with a frame-record set; (c) covers every format but has six carriers. Uncertainty is propagated from Jeffreys posteriors; we also report two-source capture--recapture \citep{chapman1951some}.
+
+\section{Two Corpora}
+
+\textbf{Systematic sample.} The frame is the OpenAlex works retrieved from \emph{Nature}, \emph{Science}, \emph{Cell}, \emph{PNAS} or \emph{Science Advances} published 2016--2023 whose title or abstract mentions \emph{machine learning}, \emph{deep learning}, \emph{neural network(s)}, \emph{artificial intelligence}, \emph{Bayesian optimization}, \emph{active learning}, \emph{reinforcement learning}, \emph{generative model} or \emph{language model}: 1,915 unique works (zero duplicates). We drew a seeded random order and screened the first 1,279. A work is in scope when both coders find a primary research article in which an AI method is central and whose headline claim concerns measurable quantities of a physical, chemical, biological, earth or engineered system; clinical diagnosis, human behaviour, methods without a physical claim, and news items are out. OpenAlex has no abstract for 328 of the 1,279 works (254 in \emph{Nature}, 38 in \emph{Science}, 36 in \emph{Cell}). We retrieved abstracts for 117 from PubMed (112) and Semantic Scholar (5) and coded them the same way; 210 have no usable abstract in the searched sources and fewer than 25 references, and stay out automatically (1 lacking an abstract has $\ge$25 references and is coded). With the retrieved abstracts, 437 works are in scope (scope $\kappa = 0.89$; 59 coder disagreements are reported as a sensitivity), of which 77 are high, 292 low and 68 middle. Coders agreed on $\mathrm{C2d}$ for 416 of the 437 ($\kappa = 0.90$). Without the retrieved abstracts the sample is 386 (57 high, 268 low, 61 middle); we report both.
+
+\textbf{Frame completion.} The remaining 636 works of the frame went through the same pipeline after the sample's results were read (153 lacked an OpenAlex abstract; 68 were retrieved: 62 PubMed, 6 Semantic Scholar; 85 stay out). They add 222 in-scope studies (33 high, 150 low, 39 middle). We report them beside the sample and pool all 659 as a sensitivity; the 437-study sample stays the primary analysis.
+
+\textbf{Purposive corpus.} The second corpus is 36 studies assembled by hand from well-known AI-for-science work: 25 studies from 2016--2025 spanning materials and chemistry, life science, manufacturing, energy and climate, physics and earth science, and agent chemistry systems, and 11 studies added after the first 25 under the same scheme. Its original hand-coded record carries single-coder 5-digit design codes and verdict outcomes (Appendix~\ref{app:purposive}). Every part of it is coded independently here: the machine check over all 36 studies (34 with a DOI), the outcome labels by both coders from the 12 retrieved non-post-hoc evidence records, and the design codes by both coders under the rubric. Eleven of the 36 also fall in the systematic sample's screened block (15 in the full frame).
+
+\section{Results}
+
+\subsection{Public checking is rare}
+
+Of the 437 in-scope studies, 257 have a candidate record and 91 a record that reaches the second stage, but only 9 carry a counting correction or critique under the primary rule (2.1\%, 95\% CI 1.1--3.9\%), and 18 under the lenient rule (4.1\%). The Retraction Watch database (74,813 notices) matches none of the 437 (or any of the 1,915 frame works). PubPeer has threads on 10 (13 of 659 in the full frame; never counted). Four of the 9 primary carriers are corrections: the 2026 correction to \citet{szymanski2023autonomous} \citep{szymanski2026correction}, which re-scopes its novelty claim to ``new to the prediction platform'' and confirms 36 of 40 reported syntheses; a correction lowering \citet{sanderman2017soil}'s headline soil-carbon debt estimate ``from 133 to 116 Pg C'' \citep{sanderman2018correction}; a 2025 correction reporting stochastic training and inference variation after hyperparameter selection in active-nematic hydrodynamics \citep{colen2025correction}; and the amendment to \citet{granda2018controlling} for misidentification of compound 22 \citep{granda2019correction}. The five critiques dispute protein-structure prediction \citep{chakravarty2022alphafold2}, ghost cytometry \citep{dicarlo2019comment}, a cross-coupling yield model \citep{chuang2018comment}, a density-functional theory claim \citep{gerasimov2022comment}, and a grapevine introgression analysis \citep{blancopastor2023inclusion}. Rejudging the 22 recovered linked correction and erratum notices (of 30 linked notices across Stage~2; 15 in the sample) on expanded text lifts the primary sample count from 6 (1.4\%, 1 of 77 vs.\ 4 of 292 on API text) to 9 (2 of 77 vs.\ 6 of 292) and lowers the lenient count from 22 to 18 by ruling out minor patent, figure-label and equation notes (Table~\ref{tab:sens}); broader recovery for short non-linked records adds no further sample carrier. When a verdict arrives it arrives early: the median lag from publication to the first counting record in the sample is 0.86 years. The 222 frame-completion studies add one primary carrier, \citet{merchant2023scaling} \citep{cheetham2024artificial}, for 10 of 659 in the full frame (1.5\%, 0.8--2.8\%), and one further carrier after broader content recovery, \citet{devries2018deep} \citep{mignan2019one}, for 11 of 659 (1.7\%, 0.9--3.0\%).
+
+Re-tests are rare too. Of 5,125 sampled citing papers of 645 studies (14 studies have no DOI or Semantic Scholar citation record; 129,733 citations scanned), both coders call 26 a re-test (0.51\%, 95\% CI 0.35--0.74\%), and either coder calls 54 a re-test (1.05\%). Of the 26, 16 agree with the study, 8 disagree and 2 are mixed. Coders agree on re-test versus not with $\kappa = 0.65$ (exact six-class $\kappa = 0.71$, 4,413 of 5,125); both call 1,026 papers (20\%) unclear, usually for lack of a citation context, so some re-tests may be missed. Only 23 of the 645 studies have a re-test among their sampled citing papers. Formal confirmations are rarer still: across the full frame, both coders accept 1 partial confirmation (completion split) and 0 full confirmations after overriding 2 AlphaFold2 partial confirmations (Appendix~\ref{app:sample}).
+
+\subsection{What the check misses}
+
+Of 486 PubMed \texttt{CommentsCorrections} pairs linked to 372 AI-term originals across six journals (not screened for scope), both coders count 14 as critiques and 5 as corrections (467 neither). The title screen catches 4 of the 14 critiques, missing most ordinary-sentence titles; the letter route recovers 10 of 14; either citation route catches 13 of 14 (93\%); and Crossref links all 5 corrections (Table~\ref{tab:recall}). In the primary frame records (R7), the 2 counting records that the link routes miss are critiques published as ordinary articles in other journals, so link routes find 4 of 6 (67\%; 5 of 7 under broader recovery R12, and 5 of 39 on the lenient denominator where most Coder-A-only records lack publisher links). On the purposive corpus the blind pipeline discovers 5 of the 8 hand-found artefacts (4 of 6 studies under both R7 and R12, 3 on API text) and counts no record for any of the 30 non-carriers; the two missed critiques are ordinary articles not indexed as letters, linked, or titled with screen words \citep{walters2020assessing,juelsholt2026continued}.
+
+\begin{table}[t]
+\centering
+\caption{Recall of the verdict check. Each row counts records, or studies with a counting record, found independently of the route measured; the rule is primary (both coders) unless noted. Known critiques: PubMed-linked records across six journals on originals matched by AI terms. Frame records: primary counting records of the 659 in-scope studies (R7; after recovery R12). Independent set: adverse studies found without the check's routes. Corrected rates divide the sample adverse rate (9/437 under R7 and R12) by recall, propagating both Jeffreys posteriors over 20,000 draws; lenient-rule point estimates in parentheses.}
+\label{tab:recall}
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\resizebox{\linewidth}{!}{%
+\begin{tabular}{@{}llrr@{}}
+\toprule
+Route measured & Reference set & Recall [95\% CI] & Corrected rate [95\% CI] \\
+\midrule
+Title screen & known critiques (PubMed) & 4/14 (0.29 [0.12, 0.55]) & --- \\
+Letter route & known critiques (PubMed) & 10/14 (0.71 [0.45, 0.88]) & --- \\
+Either citation route & known critiques (PubMed) & 13/14 (0.93 [0.69, 0.99]) & --- \\
+Link routes & primary frame records by cit.\ routes & 4/6 (0.67 [0.30, 0.90]) & --- \\
+Mixed-set model & known critiques + link routes (R7) & 0.98 [0.87, 1.00] & 2.1\% [1.0, 3.9\%] (4.2\%) \\
+All routes, frame & capture--recapture (10 obs., $\hat{N}{=}11.6$) & 0.86 & --- \\
+Whole pipeline (discovery) & independent set (10 studies) & 8/10 (0.80 [0.49, 0.94]) & --- \\
+Whole pipeline (primary, R7) & independent set, counted (10 studies) & 7/10 (0.70 [0.40, 0.89]) & 2.9\% [1.4, 6.7\%] \\
+Whole pipeline (after rec., R12) & independent set, counted (10 studies) & 7/10 (0.70 [0.40, 0.89]) & 2.9\% [1.4, 6.7\%] \\
+Whole pipeline (discovery) & hand-found carriers (6 studies) & 4/6 (0.67 [0.30, 0.90]) & --- \\
+Whole pipeline (primary, R7) & hand-found, counted (6 studies) & 4/6 (0.67 [0.30, 0.90]) & 3.1\% [1.4, 8.6\%] (6.2\%) \\
+Whole pipeline (after rec., R12) & hand-found, counted (6 studies) & 4/6 (0.67 [0.30, 0.90]) & 3.1\% [1.4, 8.6\%] \\
+\bottomrule
+\end{tabular}%
+}
+\end{table}
+
+Combined under an independence model, the known and frame sets give about 98\% (87--100\%; 94\%, 75--99\%, on the lenient denominator), and two-source Chapman capture--recapture gives 0.86 ($\hat{N} = 11.6$ against 10 observed; R12: 0.89, $\hat{N} = 12.3$). The independent set is the end-to-end check. Its routes yield 457 candidate pairs (29 Crossref publisher comment/correction/reply listings and 428 Semantic Scholar dispute-sentence hits across 56,032 citing papers); enriching short Crossref notices and clearing 3 colliding untitled PNAS abstracts, both coders count 12 primary records across 10 of the 659 studies (7 in the sample, 3 in completion). The check discovers 8 of the 10 and counts 7 under both R7 and R12 (4 on API text; 6 of 7 in the sample). The 3 misses are ordinary articles disputing weather extremes (\citealt{bi2023a}; \texttt{10.1126/sciadv.aec1433}), Ediacaran biomineralization, and biodiversity estimates (the last discovered by the check but uncounted). Dividing 9/437 by 7/10 gives 2.9\% (1.4--6.7\%). Without any recall model, the union of the independent set with the check's carriers gives an observed minimum of 10 of 437 sampled studies (2.3\%, exact Clopper--Pearson CI 1.1--4.2\%) and 13 of 659 in the full frame under R7 (2.0\%, 1.1--3.3\%; 14 of 659 under R12, 2.1\%, 1.2--3.5\%). On the six hand-found purposive carriers, counting recall gives 3.1\% (1.4--8.6\%). Missed text is balanced across arms: Stage-2 record text ($\ge$100 characters) was retrievable for 72.5\% in the high arm against 73.0\% in the low arm on API text, and 82.5\% against 87.8\% after recovery.
+
+\subsection{No detectable association with design closure}
+
+Table~\ref{tab:outcomes} gives the contrasts. Under the primary rule (R7) the high and low arms have similar adverse shares, 2.6\% and 2.1\% (risk difference $+0.54$ percentage points, Newcombe 95\% CI $-2.47$ to $+7.03$; Fisher $p = 0.674$). Stratifying across era and venue tier gives Mantel--Haenszel OR 0.93 (0.16--5.45), and logistic regression gives 0.92 (0.16--5.19). Exposure adjustment does not change the picture (0.51 vs.\ 0.36 carriers per 100 study-years; exact rate ratio 1.41, 0.14--7.86), nor do the lenient sample rule (6.5\% vs.\ 3.8\%, MH OR 1.40 [0.42, 4.74]), the 386 studies coded without retrieved abstracts (1.8\% vs.\ 2.2\%), the full frame (R7: 1.8\% vs.\ 1.4\%, MH OR 1.03 [0.18, 5.79]; R12: 1.8\% vs.\ 1.6\%, 0.84 [0.15, 4.59]), judging linked notices on API text (1/77 vs.\ 4/292), or adding the independent set (2/77 vs.\ 7/292, MH OR 0.70 [0.13, 3.82]). Two counting corrections fall in each arm (2/77 vs.\ 2/292, $p = 0.194$), and all four counting critiques fall in the low arm (0/77 vs.\ 4/292, $p = 0.584$). One sensitivity diverges: in the lenient full frame, Coder~A's higher permissiveness lifts high-arm rates above low (11/110 vs.\ 16/442, $p = 0.011$; MH OR 2.45 [1.03, 5.79]); this divergence disappears under both primary rules (Section~\ref{sec:limitations}).
+
+\begin{table}[t]
+\centering
+\caption{Outcomes by design arm ($\mathrm{C2d}$). Adverse rows give carriers / studies (\%); re-test rows give re-tests / sampled citing papers (\%). Primary rule (R7) requires both coders with linked notices on expanded text; lenient requires either; R12 applies recovery to all short Stage-2 records. Exposure is publication date to 21 December 2026 (min.\ 0.5 yr).}
+\label{tab:outcomes}
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\resizebox{\linewidth}{!}{%
+\begin{tabular}{@{}llrrl@{}}
+\toprule
+Corpus & Outcome, rule & High & Low & Odds ratio [95\% CI] \\
+\midrule
+Systematic & adverse, primary (R7) & 2/77 (2.6) & 6/292 (2.1) & 0.93 [0.16, 5.45]$^{a}$ \\
+($n=437$) & adverse, lenient (R7) & 5/77 (6.5) & 11/292 (3.8) & 1.40 [0.42, 4.74]$^{a}$ \\
+ & adverse, after recovery (R12) & 2/77 (2.6) & 6/292 (2.1) & 0.93 [0.16, 5.45]$^{a}$ \\
+ & adverse, $+$ independent set$^{d}$ & 2/77 (2.6) & 7/292 (2.4) & 0.70 [0.13, 3.82]$^{a}$ \\
+ & corr.\ / crit.\ only (R7) & 2/77; 0/77 & 2/292; 4/292 & --- \\
+ & per 100 study-years (R7) & 0.51 & 0.36 & RR 1.41 [0.14, 7.86] \\
+ & re-tests, primary$^{b}$ & 1/603 (0.17) & 16/2280 (0.70) & 0.25 [0.03, 1.97]$^{c}$ \\
+ & re-tests, new data only$^{b}$ & 0/603 (0.00) & 6/2280 (0.26) & --- \\
+ & re-tests, lenient$^{b}$ & 3/603 (0.50) & 30/2280 (1.32) & 0.45 [0.13, 1.56]$^{c}$ \\
+Subsample$^{e}$ & adverse, primary (R7, $n=386$) & 1/57 (1.8) & 6/268 (2.2) & 0.57 [0.06, 5.67]$^{a}$ \\
+Full frame & adverse, primary (R7) & 2/110 (1.8) & 6/442 (1.4) & 1.03 [0.18, 5.79]$^{a}$ \\
+($n=659$) & adverse, after recovery (R12) & 2/110 (1.8) & 7/442 (1.6) & 0.84 [0.15, 4.59]$^{a}$ \\
+ & adverse, lenient (R7) & 11/110 (10.0) & 16/442 (3.6) & 2.45 [1.03, 5.79]$^{a}$ \\
+ & re-tests, primary$^{b}$ & 2/861 (0.23) & 21/3454 (0.61) & 0.37 [0.08, 1.66]$^{c}$ \\
+ & re-tests, new data only$^{b}$ & 0/861 (0.00) & 10/3454 (0.29) & --- \\
+\midrule
+Purposive & adverse, hand record & 5/16 (31.3) & 1/19 (5.3) & Fisher $p = 0.073$ \\
+($n=36$) & adverse, primary (both coders)$^{f}$ & 3/16 (18.8) & 0/19 (0.0) & Fisher $p = 0.086$ \\
+ & adverse, primary (rubric arms)$^{f}$ & 2/13 (15.4) & 0/18 (0.0) & Fisher $p = 0.168$ \\
+\bottomrule
+\multicolumn{5}{@{}p{0.97\linewidth}@{}}{\footnotesize $^{a}$Mantel--Haenszel OR across era (2016--19, 2020--23) $\times$ tier (NSC vs.\ PSA); logistic regression gives 0.92 [0.16, 5.19] (sample R7) and 1.04 [0.19, 5.65] (full R7). $^{b}$Not a fair comparison across arms (cost asymmetry). $^{c}$Study-level adjusted logistic OR for any sampled re-test. $^{d}$Check carriers union independent set (R7 and R12 identical on sample). $^{e}$OpenAlex abstracts only. $^{f}$Blind coding of Table~\ref{tab:purpevid} evidence records (pipeline R7 gives 3/16 vs.\ 1/19, $p=0.312$).}
+\end{tabular}%
+}
+\end{table}
+
+Re-tests cannot be compared fairly across arms. Re-testing a high-arm claim usually means making and measuring a new material, molecule or structure; a predict-only claim can often be re-tested by re-running the analysis or applying the model to existing data. In the sample, 1 of 603 sampled citing papers of high-arm studies re-tests them, against 16 of 2,280 for low-arm studies (adjusted OR 0.25, 0.03--1.97); in the full frame, 2 of 861 against 21 of 3,454 (0.37, 0.08--1.66). As a post hoc sensitivity, both coders separated re-tests with new data or measurements from re-analyses of the study's own data or model (11 and 4 of the 26, by both coders). Restricted to new-data re-tests the counts are 0 of 603 against 6 of 2,280 in the sample and 0 of 861 against 10 of 3,454 in the full frame. The restriction removes re-analysis but not the cost gap between a new synthesis and a new dataset, so these figures describe how often each kind of claim is re-tested, not whether closing the loop changes it.
+
+How large an effect could this design detect? At the low arm's adverse rate (2.05\%, 6/292) and the observed arm sizes (77 vs.\ 292), the exact two-sided Fisher test at the 5\% level has 15\%, 37\%, 75\% and 99\% power to detect odds ratios of 2, 3, 5 and 10; for the full frame (110 vs.\ 442, low-arm rate 1.36\%), 16\%, 38\%, 77\% and 99\%. Detecting an odds ratio of 2 with 80\% power needs about 1,271 studies per arm, and an odds ratio of 3 about 430 (Appendix~\ref{app:prospective}). The whole frame holds 659 in-scope studies, so no audit of these five journals can settle moderate effects. The data rule out large effects: the upper limit of the adverse risk difference is $+7.0$ percentage points, against a gap of 26 points (hand record) or 19 points (both coders) in the purposive corpus.
+
+\subsection{The purposive corpus and why it differs}
+
+In the 36 hand-picked studies the ordering runs the other way (Figure~\ref{fig:forest}). Five candidate-issuing studies carry adverse records in the hand record: a robotic chemistry platform whose reported reaction product was reassigned in a Matters Arising and an amendment \citep{granda2018controlling}, a generative drug-design study whose lead compound's novelty was questioned in correspondence \citep{zhavoronkov2019deep}, a large-scale crystal-discovery study \citep{merchant2023scaling} and a generative crystal model \citep{zeni2025generative} whose novelty claims were disputed in peer-reviewed critiques, and an autonomous laboratory with both a critique and a correction \citep{szymanski2023autonomous}; one low-arm study, the protein-structure predictor \citep{jumper2021highly}, also carries an adverse record. On the 12 non-post-hoc evidence records retrieved for blind coding (Table~\ref{tab:purpevid}), each coder agreed with the hand record on 33 of 36 studies (and on $\mathrm{C2d}$, 35/36 A--B, $\kappa = 0.95$; 30/36 A--hand, 31/36 B--hand). The three hand-adverse studies not counted from those 12 records are \citet{granda2018controlling} (paywalled critique lacking text and brief amendment notice), \citet{zhavoronkov2019deep} (paywalled critique lacking text), and \citet{jumper2021highly} (\citealt{terwilliger2024alphafold} frames AlphaFold predictions as valuable hypotheses with scope limits); however, the full six-source check counts 4 of the 6 hand-adverse studies (catching Granda's PubMed correction and \citealt{chakravarty2022alphafold2}; 3/16 vs.\ 1/19 on hand arms, $p = 0.312$). On the 12 evidence records alone, the contrast is 3 of 16 vs.\ 0 of 19 ($p = 0.086$; rubric arms 2/13 vs.\ 0/18, $p = 0.168$).
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=0.76\linewidth]{figure1.pdf}
+\caption{Share of studies carrying a counting correction or critique, by design arm, with 95\% Wilson intervals. The purposive corpus shows a reversed ordering; the systematic sample and the full frame (R7 primary) show similar, low shares.}
+\label{fig:forest}
+\end{figure}
+
+The purposive corpus differs because its studies were chosen for being well known, and the best-known loop-closing studies in this field are the ones that drew public argument: most of its high-arm carriers are materials or chemistry discovery claims whose novelty independent chemists checked within about a year. A corpus built from the studies one has heard of selects on scrutiny. Under the rubric, the crystal-discovery study moves to the middle group because both coders read its experimental realisations as archival, giving 2 of 13 high vs.\ 0 of 18 low. Systematic sampling removes that selection effect.
+
+\subsection{The other design conditions}
+
+The original hand record scored no study as $\mathrm{C3a}=0$ and one as $\mathrm{C4}=2$ \citep{beucler2021enforcing}. Under the blind rubric, both coders give $\mathrm{C3a}=0$ to 6 purposive studies (sparse equation discovery on simulated dynamics, climate emulators trained on simulations, symbolic regression on simulations, a power-flow model on synthetic grids, and a catalyst dataset benchmark) and $\mathrm{C4}=2$ to 2 (the conservation-enforcing climate emulator \citealt{beucler2021enforcing} and the differentiable general circulation model \citealt{kochkov2024neural}). In the systematic sample, both coders agree on $\mathrm{C3a}=0$ for 75 studies, $\mathrm{C3a}=1$ for 147 and $\mathrm{C3a}=2$ for 201, with 0, 4 and 3 adverse carriers; $\mathrm{C4}=2$ occurs in 14 studies, none of them carriers (35 soft with 2 carriers, 352 none with 7 carriers). Neither corpus supports a powered contrast on $\mathrm{C3a}$ or $\mathrm{C4}$.
+
+\section{Using the Benchmark}
+
+The benchmark is the rubric, the outcome definitions, the checking code with its measured recall, and the labelled corpora. For a new set of claims, code the design from the paper alone, run the check after allowing about a year for scrutiny, have two independent coders (ideally from different model families) judge the records under both rules, and divide by the recall of finding and counting. Our recall was measured on 2016--2023 works in five flagship journals and does not transfer automatically to newer years, preprints or other venues where critique formats differ. Measure it again on each new set of claims before dividing; critiques published as ordinary articles elsewhere are the format most often missed. It is not a quality score: a critique can reflect prominence as much as error, and a missing record does not show that no one checked the claim.
+
+\section{Limitations}
+\label{sec:limitations}
+
+Adverse records are rare, so the design contrast rules out large effects only ($\mathrm{OR} \gtrsim 5.5$). Recall rests on 14 known critiques, 5 known corrections, 6 primary (39 lenient) frame records, 10 independently found adverse studies and 6 hand-found carriers strictly inside 2016--2023 (2016--2025 purposive); a secondary extension covering 2024--2025 publications in the five journals and \emph{Nature Communications} (2016--2025) is reported in Appendix~\ref{app:extension}. The route-based estimate assumes link and citation routes miss independently, and critiques published as ordinary articles without screen words remain the dominant misses. Verdicts and re-tests confound checking with prominence, contestation and error, and design and re-test codes come from titles, abstracts and truncated contexts rather than full texts. Both blind coding passes ran in fresh isolated sessions with distinct instruction protocols and zero visibility into each other or design arms, but shared the same underlying model family; on known PubMed events both agreed perfectly ($\kappa = 1.00$; verbatim rationale overlap 3/486), while on Stage-1 screening ($\kappa = 0.32$) and lenient judging Coder~A was more permissive, producing the lenient full-frame divergence (11/110 vs.\ 16/442, MH OR 2.45 [1.03, 5.79]) absent under both primary rules. Finally, Europe PMC TLS connections reset, so NCBI PubMed E-utilities supplied equivalent MEDLINE links; \emph{Nature} HTML and \emph{PNAS} PDFs were blocked, so expanded-text recovery combined cached OpenAlex (guarding 8 untitled-record PNAS/Nature abstract collisions), PubMed, PMC XML, Unpaywall PDFs and 18 archived public web snippets. Nothing here is a finding about current agent systems.
+
+\section{Conclusion}
+
+Across 659 AI-for-science studies in five leading journals, roughly 1.5--2.1\% carry a detected public correction or critique (2.1\% in the sample, 1.5\% overall under R7 and 1.7\% under R12), at least 2.3\% in the sample once adverse studies found without the check are added (2.9\% after recall correction), and fewer than 1 in 100 sampled citing papers re-tests the claim it cites (0.51\%). The adverse rate shows no detectable difference between studies that close the loop through measurement and studies that only predict (MH OR 0.93, 95\% CI 0.16--5.45), within intervals that still allow moderate effects in either direction; re-test rates differ by arm in ways that the cost of re-testing a new material can explain, and the reversed ordering in a hand-picked corpus of famous studies does not survive systematic sampling. We do not estimate that loop-closing claims fail, but that public adverse records and re-tests are rare; we do not estimate the share of claims ever checked. Settling the design question needs thousands of studies per arm, and a registry of agent-produced claims followed with this instrument could supply them (Appendix~\ref{app:prospective}).
+
+\section*{AI Use Statement}
+
+All research ideas, research questions, study design, coding rubric, outcome definitions, and scientific interpretation are solely the authors' own. Large language models were used under the authors' direction only to assist with implementing the data-collection, text-recovery, statistical analysis, and figure-generation code; to run the blind classification passes described in Section~3 (two isolated passes, \emph{Coder~A} and \emph{Coder~B}, using distinct instruction protocols on the same underlying model family, each reading only its single assigned packet with no web access and no visibility into design arms or the other pass's labels); and for copy-editing, reference formatting, and \LaTeX\ formatting of the manuscript. We did not use generative AI tools to generate research ideas or synthetic datasets, to fabricate labels or snapshots, to assist with translation, or to formulate mathematical claims or proofs. All code and coder outputs were reviewed by the authors, schema-validated (100\% ID coverage), checked for rationale distinctiveness, audited against the 36-study hand record, and verified by automated unit and integration tests against raw JSONL files.
+
+\section*{Reproducibility Statement}
+
+All code, rubrics, blind coding packets, coder labels, archived public web snippets, recall data, the hand record, and the pure standard-library Python~3 analysis and test suite regenerating every tabulated analysis and figure are publicly available at \url{https://github.com/hlguo1/checked-claims-ai4sci}. Appendix~\ref{app:repro} lists sources, queries, seeds, rules and statistics.
+
+\bibliography{references}
+\bibliographystyle{plainnat}
+
+\clearpage
+\appendix
+
+\section{Coding Rubric}
+\label{app:rubric}
+
+Coders see the title and abstract only and answer ``insufficient'' when these do not decide a code.
+
+\textbf{Scope (systematic sample).} \emph{In} only if (1) the work is a primary research article (not a review, perspective, news item, editorial, comment or correction); (2) a machine-learning or AI method is central to it; and (3) its headline claim concerns measurable quantities of a physical, chemical, biological, earth/space or engineered system. \emph{Out} if the headline claim concerns patients' diagnosis, prognosis or treatment; human behaviour, cognition, language, society or economics; the AI method itself, a benchmark or a dataset with no claim about a physical system; pure mathematics or computation; or optimisation performance only. \emph{Out} if insufficient.
+
+\textbf{C1, representation of the physical system.} 0: generic inputs (images, raw signals, text, tabular descriptors) with no physical structure. 1: physical inputs and outputs, no explicit physical structure in the model. 2: explicit representation (atomistic structures, molecular graphs, governing equations, physical fields with physical priors, an embedded physics solver).
+
+\textbf{C2d, issuance of candidates for test.} 0: no candidates; the system predicts, classifies, emulates, forecasts or analyses and is evaluated against existing or held-out data. 1: candidates (new materials, molecules, sequences, reactions, designs, settings or newly identified objects) are issued but tested only computationally or against archival data. 2: candidates are issued and tested by new physical measurements reported in the paper, including closed loops in which the system chooses the next experiment on a physical apparatus.
+
+\textbf{C3a, acquisition of a physical readout.} 0: no physical measurement anywhere (simulation or theory only, including simulated training data). 1: existing measured data (archival or public measurements, observation-based reanalysis), no new measurement. 2: new physical measurements acquired for the study.
+
+\textbf{C3i, interpretation of the readout (descriptor).} 0: people interpret readouts. 1: readouts are scored by a fixed metric inside the workflow. 2: the system interprets raw readouts (for example automated spectral or diffraction analysis) to make decisions.
+
+\textbf{C4, enforcement of hard physical constraints.} 0: none. 1: soft (loss penalties, augmentation, post-hoc filtering, stability screens). 2: constraints hold exactly by construction (architecture, projection, or an embedded solver that guarantees them).
+
+\section{Outcome Rules and the Verdict Check}
+\label{app:outcomes}
+
+\textbf{Rules given to outcome coders.} A \emph{headline claim} is a central claim stated in the title or abstract. \textsc{Correction}: a correction, erratum or amendment, issued by anyone, counts only if its content changes, withdraws or re-scopes a headline claim. \textsc{Critique}: a peer-reviewed publication by people who are not authors of the study whose content disputes a headline claim; preprints, PubPeer comments, news pieces, highlights, News \& Views, positive commentaries and the authors' own replies do not count. \textsc{Confirmation}: a peer-reviewed publication by non-authors that independently re-tests a headline claim and reproduces it; using the method as a tool, building on it or citing it approvingly is not a confirmation. Coders were told to use only the material in their packet and no outside knowledge of the papers.
+
+\textbf{Sources.} (1) Crossref: the work's \texttt{updated-by} field and \texttt{works?filter=updates:<DOI>}. (2) The Retraction Watch database in its Crossref distribution (74,813 notices on 21 December 2026), matched on original DOI, PubMed id, or the first 60 characters of the title. (3) NCBI PubMed E-utilities {\small\texttt{CommentsCorrectionsList}} (\texttt{ErratumIn}, \texttt{RetractionIn}, {\small\texttt{ExpressionOfConcernIn}}, \texttt{CommentIn}), exposing the equivalent MEDLINE links indexed by Europe PMC. (4) PubPeer publication feedback (thread and comment counts only). (5) OpenAlex works citing the study whose titles match: \emph{comment on, reply to, response to, matters arising, reinvestigat*, re-analys*, reanalysis, perspective on the article, a closer look, revisit*, critique, rebuttal, does not, do not, fail*, overstat*, caveat*, reproduc*, replicat*}; records of OpenAlex type \texttt{peer-review} are dropped. (6) OpenAlex works of type \texttt{letter} citing the study (one query per 50 studies); these go straight to the second stage. Record text is taken from OpenAlex or PubMed abstracts; for expanded-text recovery, also from PMC full-text XML, Unpaywall open-access PDFs, cached Semantic Scholar abstracts and 18 archived public web notice snippets.
+
+\textbf{Two-stage screen, systematic sample.} For the 437 in-scope studies there are 1,869 candidate records (1,739 \texttt{citing\_screen}, 86 \texttt{pubmed}, 26 \texttt{letter\_route}, 18 \texttt{crossref}; 257 studies with at least one candidate). The title screen screens 1,811 non-direct records and passes 150 (either coder; $\kappa = 0.32$); with the 58 direct records, 208 records across 91 studies reach the second stage. Binary counting agreement at Stage~2 is 186/208 ($\kappa = 0.32$) on API text and 193/208 ($\kappa = 0.51$) under Rule~R7 after linked-notice text recovery. Both coders judged all 26 in-scope sample letter-route records as neither. Across all 777 target studies (659 in-scope frame + 82 scope-disputed frame + 36 purposive), deduplication yields 3,608 candidate records (396 judged at Stage~2).
+
+\section{Purposive Corpus: Hand Record}
+\label{app:purposive}
+
+The 36 purposive studies span 2016--2025 (25 initial plus 11 added, marked $^{\dagger}$): 16 in \emph{Nature}/\emph{Science}/\emph{Cell} and 20 in other journals or venues (16 high, 19 low, 1 middle by original arm; 11 in 2016--2019, 17 in 2020--2023, 8 in 2024--2025). The original outcome labels were single-coder.
+
+The machine check catches \citet{granda2019correction} (PubMed correction) and \citet{chakravarty2022alphafold2} (critique of AlphaFold2), plus \citet{cheetham2024artificial}, \citet{leeman2024challenges}, \citet{szymanski2026correction} and the minor notices \citet{stokes2020b} and \citet{bi2023b}. PubPeer records threads on three studies already counted adverse: \citet{jumper2021highly} (4 comments, low), \citet{merchant2023scaling} (1 comment, high) and \citet{szymanski2023autonomous} (2 comments, high). \citet{chanussot2021b} is a post-hoc audit of \citet{chanussot2021a} and is neither judged nor counted.
+
+Table~\ref{tab:purposive} lists every study with its original 5-digit code, blind rubric codes from both coders, hand-record outcome, and blind evidence-coding verdicts on Table~\ref{tab:purpevid}. Using $2026 - \text{year}$, total exposure is 67.0 (high), 110.0 (low) and 6.0 (middle) study-years, giving 7.46 vs.\ 0.91 adverse carriers per 100 study-years (exact RR 8.21 [0.92, 388.3]); from exact publication dates to 21 December 2026, exposure averages 4.79 yr (median 3.48 yr, 76.7 study-years) high versus 6.34 yr (median 5.80 yr, 120.5 study-years) low, giving 6.52 vs.\ 0.83 per 100 study-years (RR 7.85 [0.88, 371.4]). Within \emph{Nature}, \emph{Science} and \emph{Cell} the hand split is 4/11 vs.\ 1/5 ($p = 1.00$); elsewhere 1/5 vs.\ 0/14 ($p = 0.263$). Splitting at the median citation rate among high/low studies (245.0 citations/year on 21 December 2026) gives 4/10 vs.\ 1/7 above median ($p = 0.338$) and 1/6 vs.\ 0/12 at or below median ($p = 0.333$); the protein-structure study is the most cited (52,975 citations) and the least cited has 15.
+
+\begin{table}[ht]
+\centering
+\caption{Purposive corpus hand record (36 studies). Original codes are $\mathrm{C1,C2d,C3a,C3i,C4}$ as one string; C2d, C3a, C4 show blind codes (A/B). Outcomes: \texttt{adv} = adverse carrier, \texttt{part} = partial confirmation, \texttt{--} = no record that counts. Coders shows blind A/B judgments on the retrieved Table~\ref{tab:purpevid} evidence records (`--/--' if no evidence record). $^{\dagger}$Added studies. $^{a}$Paywalled/brief notice; the six-source pipeline catches Granda via PubMed correction and Jumper via \citet{chakravarty2022alphafold2} (pipeline R7: 4/6 hand-adverse).}
+\label{tab:purposive}
+\scriptsize
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{}llcccccc@{}}
+\toprule
+Study & Original & Arm & C2d & C3a & C4 & Hand & Coders (A/B) \\
+\midrule
+\citet{brunton2016discovering} & 10120 & low & 0/0 & 0/0 & 0/1 & -- & --/-- \\
+\citet{moller2016photometric}$^\dagger$ & 10220 & low & 0/0 & 1/1 & 0/0 & -- & --/-- \\
+\citet{raccuglia2016machine} & 22220 & high & 1/1 & 1/1 & 0/0 & -- & --/-- \\
+\citet{weimer2016design} & 00110 & low & 0/0 & 1/0 & 0/0 & -- & --/-- \\
+\citet{gobert2018application} & 10120 & low & 0/0 & 1/1 & 0/0 & -- & --/-- \\
+\citet{granda2018controlling} & 12210 & high & 2/2 & 2/2 & 0/0 & adv & --/--$^{a}$ \\
+\citet{perol2018convolutional} & 00220 & low & 0/0 & 1/1 & 0/0 & -- & --/-- \\
+\citet{rasp2018deep} & 10110 & low & 0/0 & 0/0 & 0/0 & -- & --/-- \\
+\citet{scime2018multi} & 10110 & low & 0/0 & 1/1 & 0/0 & -- & --/-- \\
+\citet{shallue2018identifying}$^\dagger$ & 10210 & low & 1/1 & 1/1 & 0/0 & part & --/-- \\
+\citet{zhavoronkov2019deep} & 12220 & high & 2/2 & 2/2 & 1/1 & adv & --/--$^{a}$ \\
+\citet{burger2020mobile} & 12221 & high & 2/2 & 2/2 & 0/0 & -- & --/-- \\
+\citet{cranmer2020discovering} & 20110 & low & 0/0 & 0/0 & 0/1 & -- & --/-- \\
+\citet{fioretto2020predicting} & 11111 & middle & 0/0 & 0/0 & 1/1 & -- & --/-- \\
+\citet{stokes2020a} & 22220 & high & 2/2 & 2/2 & 0/0 & -- & --/-- \\
+\citet{zhong2020accelerated}$^\dagger$ & 12220 & high & 2/2 & 2/2 & 0/0 & -- & --/-- \\
+\citet{beucler2021enforcing} & 20112 & low & 0/0 & 0/0 & 2/2 & -- & --/-- \\
+\citet{chanussot2021a}$^\dagger$ & 20110 & low & 0/0 & 0/0 & 0/0 & -- & --/-- \\
+\citet{jumper2021highly} & 20100 & low & 0/0 & 1/1 & 0/0 & adv & --/--$^{a}$ \\
+\citet{rambach2021robust}$^\dagger$ & 20210 & low & 2/0 & 2/2 & 0/0 & -- & --/-- \\
+\citet{shields2021bayesian} & 12221 & high & 1/1 & 2/2 & 0/0 & -- & --/-- \\
+\citet{bi2023a}$^\dagger$ & 10120 & low & 0/0 & 1/1 & 0/0 & -- & --/-- \\
+\citet{boiko2023autonomous} & 02220 & high & 2/2 & 2/2 & 0/0 & -- & --/-- \\
+\citet{lam2023learning} & 10120 & low & 0/0 & 1/1 & 0/0 & -- & --/-- \\
+\citet{madani2023large} & 12220 & high & 2/2 & 2/2 & 0/0 & -- & --/-- \\
+\citet{merchant2023scaling} & 22101 & high & 1/1 & 1/1 & 1/1 & adv & adv/adv \\
+\citet{nguyen2023climax}$^\dagger$ & 10110 & low & 0/0 & 1/1 & 0/0 & -- & --/-- \\
+\citet{szymanski2023autonomous} & 12211 & high & 2/2 & 2/2 & 1/1 & adv & adv/adv \\
+\citet{bran2024augmenting} & 02110 & high & 2/2 & 2/2 & 0/0 & -- & --/-- \\
+\citet{kochkov2024neural} & 20120 & low & 0/0 & 1/1 & 2/2 & -- & --/-- \\
+\citet{shevchik2024unsupervised}$^\dagger$ & 10120 & low & 0/0 & 1/1 & 0/0 & -- & --/-- \\
+\citet{wong2024discovery} & 22221 & high & 2/2 & 2/2 & 0/1 & -- & --/-- \\
+\citet{johnson2025bayesian}$^\dagger$ & 12221 & high & 2/2 & 2/2 & 0/0 & -- & --/-- \\
+\citet{price2025probabilistic}$^\dagger$ & 10120 & low & 0/0 & 1/1 & 0/0 & -- & --/-- \\
+\citet{savit2025polybart}$^\dagger$ & 22221 & high & 2/2 & 2/2 & 0/0 & -- & --/-- \\
+\citet{zeni2025generative} & 22211 & high & 2/2 & 2/2 & 1/1 & adv & adv/adv \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[ht]
+\centering
+\caption{Verdict evidence records for the purposive corpus (12 non-post-hoc records coded blindly as \texttt{PE\_01}--\texttt{PE\_12}, plus 1 excluded post-hoc audit). Corrections marked minor leave every headline claim intact.}
+\label{tab:purpevid}
+\scriptsize
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{}ll>{\raggedright\arraybackslash}p{5.8cm}@{}}
+\toprule
+Study & Record & Source (chars); A/B verdict \\
+\midrule
+Granda 2018 & \citet{sader2019reinvestigation}; \citet{granda2019correction} & none (0) \texttt{neither/neither}; PubMed (187) \texttt{neither/neither} \\
+Shallue 2018 & \citet{ansdell2018exoplanet}; \citet{visser2022exoplanet} & Crossref (1655, 1606) \texttt{neither/neither} each \\
+Zhavoronkov 2019 & \citet{walters2020assessing} (missed by screen) & none (0) \texttt{neither/neither} \\
+Stokes 2020 & \citet{stokes2020b} (minor) & S2 reprint excerpt (1125) \texttt{neither/neither} \\
+Jumper 2021 & \citet{terwilliger2024alphafold} & PMC XML (2500) \texttt{neither/neither} \\
+Bi 2023 & \citet{bi2023b} (minor) & PMC XML (482) \texttt{neither/neither} \\
+Merchant 2023 & \citet{cheetham2024artificial} & PMC XML (2500) \texttt{critique/critique} \\
+Szymanski 2023 & \citet{leeman2024challenges}; \citet{szymanski2026correction} & Crossref (2317) \texttt{critique/critique}; PMC XML (1885) \texttt{corr./corr.} \\
+Zeni 2025 & \citet{juelsholt2026continued} (missed by screen) & PubMed (1293) \texttt{critique/critique} \\
+Chanussot 2021 & \citet{chanussot2021b} & post-hoc audit; not counted \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\section{Systematic Sample: Details}
+\label{app:sample}
+
+\textbf{Flow.} 1,915 unique works in the frame (\emph{PNAS} 753, \emph{Nature} 474, \emph{Science Advances} 362, \emph{Science} 263, \emph{Cell} 63; zero duplicates); 1,279 screened in seeded order; 328 without an OpenAlex abstract (254 \emph{Nature}, 38 \emph{Science}, 36 \emph{Cell}), 117 recovered (PubMed 112, Semantic Scholar 5), 210 without a usable abstract and fewer than 25 references coded out automatically (1 coded without an abstract); 437 in scope by both coders (\emph{PNAS} 185, \emph{Science Advances} 140, \emph{Nature} 57, \emph{Science} 38, \emph{Cell} 17; 2016--2019: 104, 2020--2023: 333), 59 disputed, 573 out. Arms: \emph{Nature}/\emph{Science}/\emph{Cell} 37 high, 58 low, 17 middle; \emph{PNAS}/\emph{Science Advances} 40 high, 234 low, 51 middle.
+
+\textbf{Carriers.} Primary rule (R7, sample): \citet{granda2018controlling} (high, corr.\ \citealt{granda2019correction}, lag 1.00 yr), \citet{szymanski2023autonomous} (high, corr.\ \citealt{szymanski2026correction}, lag 2.59 yr), \citet{sanderman2017soil} (low, corr.\ \citealt{sanderman2018correction}, lag 0.86 yr), \citet{colen2021machine} (low, corr.\ \citealt{colen2025correction}, lag 4.33 yr), \citet{ota2018ghost} (low, crit.\ \citealt{dicarlo2019comment}, lag 1.05 yr), \citet{ahneman2018predicting} (low, crit.\ \citealt{chuang2018comment}, lag 0.37 yr), \citet{kirkpatrick2021pushing} (low, crit.\ \citealt{gerasimov2022comment}, lag 0.56 yr), \citet{xiao2023adaptive} (low, crit.\ \citealt{blancopastor2023inclusion}, lag 0.07 yr), and \citet{jumper2021highly} (middle, crit.\ \citealt{chakravarty2022alphafold2}, lag 0.86 yr). Completion adds \citet{merchant2023scaling} (middle, crit.\ \citealt{cheetham2024artificial}, lag 0.36 yr) under R7 and \citet{devries2018deep} (low, crit.\ \citealt{mignan2019one}, lag 0.84 yr) under R12. Confirmations accepted by both coders: 1 partial (\texttt{VC\_02455}, completion split) and 0 full after R10 overrides 2 AlphaFold2 partial confirmations (\texttt{VC\_00251}, \texttt{VC\_00448}).
+
+\textbf{Linked notices on full text.} Recovery inspects 123 of 396 Stage-2 records (all 30 linked notices plus all short records) and retrieves expanded text for 44 (22/30 linked notices; 15 in-scope sample) via PMC XML (11), Unpaywall PDFs (11), PubMed (6), archived public web snippets (13), cached Semantic Scholar (2), and cached OpenAlex (1), skipping 8 untitled-record PNAS/Nature abstract collisions lacking lexical overlap. Twelve linked-notice classifications change under R7 (14 total under R12): three promotions to primary correction (\texttt{VC\_00883}, \texttt{VC\_01077}, \texttt{VC\_01664}), six demotions from lenient minor notices (\texttt{VC\_01526}, \texttt{VC\_01774}, \texttt{VC\_01797}, \texttt{VC\_01806}, \texttt{VC\_01825}, \texttt{VC\_01961}), and one R12 promotion (\texttt{VC\_02065}). Stage-2 text retrievability ($\ge$100 characters) is balanced across arms: high 29/40 (72.5\% API) $\to$ 33/40 (82.5\%); low 84/115 (73.0\%) $\to$ 101/115 (87.8\%); middle 30/53 (56.6\%) $\to$ 36/53 (67.9\%).
+
+\textbf{Retraction Watch.} Matching every frame work on DOI, PubMed id and normalized title (74,813 notices accessed 21 December 2026) finds zero hits across all 1,915 works.
+
+\textbf{Frame completion.} The 636 works after the first 1,279 in the seeded order: 153 without an OpenAlex abstract, 68 recovered (PubMed 62, Semantic Scholar 6), 85 auto-out; 222 in scope by both coders (33 high, 150 low, 39 middle), 23 disputed; 458 candidate records and 73 second-stage records for the 222 in-scope studies (516 and 80 with the disputed works). Table~\ref{tab:sens} lists all sensitivity variants.
+
+\begin{table}[ht]
+\centering
+\caption{Systematic sample: sensitivities. Carriers / studies (\%). ``API text'' judges linked notices on the text returned by the bibliographic APIs instead of their expanded text. $^{a}$A disputed work takes the $\mathrm{C2d}$ code of the coder who put it in scope.}
+\label{tab:sens}
+\scriptsize
+\renewcommand{\arraystretch}{0.92}
+\setlength{\tabcolsep}{4.5pt}
+\begin{tabular}{@{}lcccc@{}}
+\toprule
+Variant & High & Low & Middle & MH OR [95\% CI] \\
+\midrule
+Primary (both coders, R7) & 2/77 (2.6) & 6/292 (2.1) & 1/68 & 0.93 [0.16, 5.45] \\
+Lenient (either coder, R7) & 5/77 (6.5) & 11/292 (3.8) & 2/68 & 1.40 [0.42, 4.74] \\
+After content recovery (both, R12) & 2/77 (2.6) & 6/292 (2.1) & 1/68 & 0.93 [0.16, 5.45] \\
+Primary, linked notices on API text & 1/77 (1.3) & 4/292 (1.4) & 1/68 & 0.61 [0.06, 6.06] \\
+Lenient, linked notices on API text & 5/77 (6.5) & 14/292 (4.8) & 3/68 & 0.86 [0.28, 2.71] \\
+Independent set added (R7/R12) & 2/77 (2.6) & 7/292 (2.4) & 1/68 & 0.70 [0.13, 3.82] \\
+Scope disagreements included$^{a}$ & 2/80 (2.5) & 6/340 (1.8) & 1/76 & 1.05 [0.18, 6.12] \\
+Arms from Coder A codes only & 2/82 (2.4) & 7/317 (2.2) & 0/54 & 0.76 [0.14, 4.10] \\
+Arms from Coder B codes only & 2/83 (2.4) & 6/333 (1.8) & 1/64 & 1.00 [0.17, 5.83] \\
+Without retrieved abstracts & 1/57 (1.8) & 6/268 (2.2) & 1/61 & 0.57 [0.06, 5.67] \\
+Frame completion only (R7) & 0/33 (0.0) & 0/150 (0.0) & 1/39 & Fisher $p = 1.00$ \\
+Frame completion only (R12) & 0/33 (0.0) & 1/150 (0.7) & 1/39 & Fisher $p = 1.00$ \\
+Full frame, primary (R7) & 2/110 (1.8) & 6/442 (1.4) & 2/107 & 1.03 [0.18, 5.79] \\
+Full frame, lenient (R7) & 11/110 (10.0) & 16/442 (3.6) & 8/107 & 2.45 [1.03, 5.79] \\
+Full frame, after recovery (R12) & 2/110 (1.8) & 7/442 (1.6) & 2/107 & 0.84 [0.15, 4.59] \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\section{Re-tests Among Citing Papers}
+\label{app:retests}
+
+\textbf{Sampling.} For each in-scope study we read its citation count from Semantic Scholar and one page of up to 1,000 citing papers (at a seeded random offset when a study has more than 1,000, capped at 10,000; 129,733 citations scanned). From the citing papers with an abstract or a citation context we drew up to 12 at random with a seed derived from the study's identifier and coded up to the first eight. 645 of 659 studies have at least one usable citing paper; 5,125 citing papers were coded. Citation contexts were available for 2,476 of them and abstracts for 4,823. Abstracts and contexts were truncated to 700 characters each.
+
+\textbf{Instructions.} Six classes: re-test that agrees, disagrees or is mixed; uses (applies, adapts, extends or benchmarks against the study's method, data or model without checking its claim); background; unclear. A re-test must be the citing paper's own; reporting someone else's re-test is background. Coders also flagged evident author overlap.
+
+\textbf{Agreement.} The coders gave the same class to 4,413 of 5,125 papers ($\kappa = 0.71$ over six classes) and agreed on re-test versus not with $\kappa = 0.65$. Coder~A called 1,494 papers unclear and Coder~B 1,230; both called 1,026 unclear.
+
+\textbf{New data or re-analysis.} As a post hoc sensitivity, both coders classed each of the 54 citing papers that either had called a re-test as a check with new data or measurements, a re-analysis of the study's own data, model or code, not a re-test, or unclear. Of the 26 primary re-tests, 11 are new-data for both coders, 4 are re-analyses for both, 5 are not-re-test for both, 3 are not-re-test for one and new-data for the other, 1 is unclear for both, 1 is unclear vs.\ not-re-test, and 1 is unclear vs.\ new-data. Table~\ref{tab:retests} gives the arm breakdown.
+
+\begin{table}[ht]
+\centering
+\caption{Re-tests by arm: re-tests / sampled citing papers (\%), and studies with any sampled re-test / sampled studies.}
+\label{tab:retests}
+\scriptsize
+\renewcommand{\arraystretch}{0.92}
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{}llccc@{}}
+\toprule
+Set & Rule & High & Low & Middle \\
+\midrule
+Sample & primary & 1/603 (0.17); 1/76 & 16/2280 (0.70); 15/287 & 2/512 (0.39); 1/64 \\
+Sample & primary, no self re-tests & 1/603 (0.17); 1/76 & 9/2280 (0.39); 9/287 & 2/512 (0.39); 1/64 \\
+Sample & lenient & 3/603 (0.50); 3/76 & 30/2280 (1.32); 27/287 & 7/512 (1.37); 4/64 \\
+Full frame & primary & 2/861 (0.23); 2/109 & 21/3454 (0.61); 19/434 & 3/810 (0.37); 2/102 \\
+Full frame & lenient & 4/861 (0.46); 4/109 & 41/3454 (1.19); 36/434 & 9/810 (1.11); 6/102 \\
+Sample & primary, new data only & 0/603 (0.00); 0/76 & 6/2280 (0.26); 6/287 & 0/512 (0.00); 0/64 \\
+Full frame & primary, new data only & 0/861 (0.00); 0/109 & 10/3454 (0.29); 9/434 & 1/810 (0.12); 1/102 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\section{Recall of the Check}
+\label{app:recall}
+
+\textbf{Known events.} PubMed E-utilities records of types {\small\texttt{CommentIn}}, {\small\texttt{ErratumIn}}, {\footnotesize\texttt{ExpressionOfConcernIn}} or {\small\texttt{RetractionIn}} in \emph{Nature}, \emph{Science}, \emph{Cell}, \emph{PNAS}, \emph{Science Advances} and \emph{Nature Communications} linked to a PubMed original published 2016--2023 whose title or abstract contains one of the frame's AI terms: 486 deduplicated pairs across 372 originals (353 \texttt{CommentIn}, 131 \texttt{ErratumIn}, 1 {\footnotesize\texttt{ExpressionOfConcernIn}}, 1 \texttt{RetractionIn}; 268/486 with $\ge$50 characters of abstract/notice text). Both coders judged each record against its original under the outcome rules. Both counted 14 as critiques and 5 as corrections (467 neither; perfect A--B agreement). For each original we ran the citing-work screen and the letter route and read Crossref's \texttt{updated-by} field.
+
+\textbf{Estimates.} Link-route recall is 4 of 6 on primary R7 in-scope frame counting records found by a citation route (5 of 7 under R12; 5 of 39 on the lenient denominator); citation-route recall is 13 of 14 (known critiques; the title screen alone finds 4 and the letter route 10). Combining the two sets under an independence model gives $1 - (1-p_a)(1-p_b) = 0.98$ (95\% interval 0.87--1.00 from 20,000 draws of Jeffreys posteriors; lenient 0.94, 0.75--0.99). Two-source capture--recapture over the primary R7 frame records estimates $\hat{N} = 11.6$ against 10 observed (SE 1.83, recall 0.86; R12: $\hat{N} = 12.3$, recall 0.89; lenient: $\hat{N} = 92.3$, recall 0.51). Corrected rates divide a draw of the adverse rate (Jeffreys) by a draw of recall. The primary correction uses end-to-end counting recall on the independent set: 7 of 10 under both R7 and R12, giving 2.9\% [1.4, 6.7\%]. On the hand-found set (4 of 6 under R7 and R12), the same calculation gives 3.1\% [1.4, 8.6\%] (lenient 6.2\%).
+
+\textbf{Hand-found set.} The pipeline was run blind on the 36 purposive studies: 1,046 candidate records, 85 judged at the second stage, 19 from the letter route. Of the 8 artefacts behind the 6 adverse carriers, it discovers 5 and counts 4 of the 6 carriers under both R7 and R12 (3 on API text), missing \citet{walters2020assessing} and \citet{juelsholt2026continued}. It counts no record for any of the 30 non-carriers.
+
+\textbf{Independent set.} Built without the check's six routes from Crossref journal-level publisher comment, correction and reply title listings (29 pairs) and a dispute-pattern screen over all 56,032 Semantic Scholar citing papers with contexts returned for the 659 in-scope studies (428 pairs): 457 deduplicated pairs, with 14 short or colliding Crossref notices enriched (3 PMC XML, 8 web snippets, 1 Unpaywall PDF, 2 PubMed) and 3 unrecoverable PNAS OpenAlex abstract collisions cleared and re-coded blindly. Both coders count 12 primary records across 10 unique studies (7 sample, 3 completion): 3 \emph{Science} Comments, 2 \emph{PNAS} Corrections, 1 \emph{Nature} Author Correction, and 6 citing-context articles. The check discovers 8 of 10 and counts 7 under both R7 and R12 (6/7 in the sample), giving observed minimums of 10/437 (2.3\%, 1.1--4.2\%) and 13/659 under R7 (2.0\%, 1.1--3.3\%; 14/659 under R12, 2.1\%, 1.2--3.5\%).
+
+\textbf{Newer works.} Appendix~\ref{app:extension} extends the pipeline to 2024--2025 publications in the five journals (1,196 works) and \emph{Nature Communications} 2016--2025 (3,117 works) as a secondary analysis with an AI-hardware scope clarification and calibration anchors.
+
+\section{A Prospective Test}
+\label{app:prospective}
+
+At the low-arm adverse rate observed here (6 of 292, 2.05\%), detecting an odds ratio of 2 between candidate-issuing and predict-only studies with 80\% power, using the exact two-sided Fisher test at the 5\% level (power computed by exact enumeration), needs about 1,271 studies per arm, and an odds ratio of 3 about 430; at the lenient rate (11 of 292) the figures are about 715 and 258. Power at the observed arm sizes (77 vs.\ 292) is 15.2\%, 36.8\%, 75.2\% and 99.1\% for odds ratios 2, 3, 5 and 10 (full frame, 110 vs.\ 442 at 1.36\%: 15.6\%, 38.3\%, 77.2\% and 99.3\%). The frame studied here holds 659 in-scope studies, so a decisive test has to look beyond these journals or beyond this period: for instance a registry of agent-produced claims, enrolled at publication with prominence recorded, followed for at least two years with the check above and corrected by its measured recall. Re-test planning needs its own baseline rate and a model of clustering within studies.
+
+\section{Extension to Newer Works (Secondary Analysis)}
+\label{app:extension}
+
+\textbf{Sources and plan.} The 2024--2025 corpus retrieves OpenAlex articles from the five frame journals using the identical 10-term title-and-abstract query (\texttt{publication\_year:2024-2025}, 1,196 works; 244 lacked an OpenAlex abstract, 65 recovered from PubMed and 4 from Semantic Scholar, 175 auto-excluded with fewer than 25 references, 1,021 coded). The \emph{Nature Communications} corpus applies the same query to source \texttt{S64187185} over 2016--2025 (3,117 works; 0 missing abstracts, all 3,117 coded). Both sorted ID lists are released as \texttt{data/expansion\_ids\_2024\_25.txt} and \texttt{data/expansion\_ids\_ncomms.txt}, with SHA-256 hashes:\\
+{\footnotesize\nolinkurl{bd277def00867270e3d7d554546866df16d78095a64bb7b75ff6cceef1310817}}\\
+{\footnotesize\nolinkurl{3dbdcae217cddffffcebce9188064c5076af4a0b1badf3fce489029fd9bd8bbd}}\\
+We keep the 2016--2023 five-journal frame (without the AI-hardware clarification) as the primary analysis in the main text and report the combined frame here as a secondary analysis. Under the clarified rule, 427 of the 2024--2025 works (81 high, 286 low, 60 middle; 48 disputed; clarified scope $\kappa = 0.90$, rubric alone $0.86$; $\mathrm{C2d}\ \kappa = 0.87$) and 1,302 \emph{Nature Communications} works (259 high, 760 low, 283 middle; 230 disputed; clarified scope $\kappa = 0.85$, rubric alone $0.82$; $\mathrm{C2d}\ \kappa = 0.87$) are in scope.
+
+\textbf{AI-hardware clarification.} Every work placed in scope by at least one coder (741 in 2016--2023, 500 in 2024--2025, 1,586 in \emph{Nature Communications}) was coded blindly by both coders from full abstracts (up to 2,500 characters) on one binary question: does the work build or demonstrate a physical device whose purpose is to execute machine-learning or neural-network computation (neuromorphic devices or synapses, memristive or in-memory computing, photonic, optical or diffractive networks used for inference, physical reservoir computers, quantum machine-learning processors), with a headline claim about that hardware's computing performance? ML used to design, control, measure or analyse a physical system (including a device) is ``no'', as is any doubt. A coder's clarified scope is ``in'' iff rubric scope is ``in'' and hardware is ``no''. In 2016--2023, Coder~A answered yes for 43 and Coder~B for 45 of 741 works (agreement 739/741); 38 of 659 in-scope studies move to out and 2 to disputed (619 clarified: 420 sample, 199 completion), 5 of 82 rubric-disputed become out, and 0 adverse carriers leave scope. In 2024--2025, both answered yes for 25 of 500 (500/500 agreement; 2 of 429 leave to out, 23 of 71 disputed become out). In \emph{Nature Communications}, yes counts are 54 and 56 of 1,586 (1,584/1,586 agreement; 10 of 1,312 leave to out, 44 of 274 disputed become out). The 12 newer works excluded only by this clarification produced 4 candidate records, 0 Stage-2 records and 0 counting records.
+
+\textbf{Flow and calibration anchors.} Table~\ref{tab:expflow} gives the flow in both newer sources. Before coding, 20 agreed Stage-1 records (6 positive, 14 negative; seed \texttt{20261231}) and 20 agreed Stage-2 API-text records (5 positive, 15 negative; seed \texttt{20261232}) from 2016--2023 were mixed randomly into each source's packets under ordinary sequential IDs (ID seeds \texttt{20261234}--\texttt{20261237}); both coders scored \textbf{20/20} on every source and stage (threshold $\ge 18/20$), and anchors were dropped before counting. Stage-2 recovery inspected 132 of 280 rubric-target records (73 linked notices), recovering 90 records and 72 of 73 linked notices (80 PMC XML, 5 Unpaywall PDF, 3 OpenAlex, 2 PubMed; 0 collisions skipped). Retraction Watch matched 1 of 4,313 expansion works (\texttt{10.1126/science.adq1814}, out of scope by both coders) and 0 clarified in-scope works.
+
+\begin{table}[ht]
+\centering
+\caption{Flow of the verdict check in the newer sources (clarified in-scope studies; primary Rule~R7 unless noted).}
+\label{tab:expflow}
+\scriptsize
+\setlength{\tabcolsep}{5pt}
+\begin{tabular}{@{}lcc@{}}
+\toprule
+Quantity & 2024--25 (5 journals) & \emph{Nature Communications} \\
+\midrule
+Works; auto-out (no abstract, $<25$ refs) & 1,196; 175 & 3,117; 0 \\
+Clarified in scope; scope disputed & 427; 48 & 1,302; 230 \\
+High / low / middle (in scope) & 81 / 286 / 60 & 259 / 760 / 283 \\
+Mean exposure to 21 Dec 2026 (yr) & 1.87 & 3.51 \\
+Candidate records (total) & 710 & 1,115 \\
+\quad citing screen; Crossref; letters; PubMed & 672; 9; 4; 25 & 1,051; 52; 7; 5 \\
+Title screen: screened; passed (either coder) & 690; 63 & 1,044; 91 \\
+Judged at Stage~2 & 83 & 162 \\
+Counting records, R7 (both; either) & 3; 3 & 4; 7 \\
+Counting records, API text (both; either) & 3; 3 & 1; 4 \\
+Short/linked recovered; labels changed (R7 / R12) & 18; 0 / 0 & 57; 3 / 3 \\
+Calibration anchors, Stage~1 (A, B) & 20/20, 20/20 & 20/20, 20/20 \\
+Calibration anchors, Stage~2 (A, B) & 20/20, 20/20 & 20/20, 20/20 \\
+PubPeer threads (not counted); RW matches & 7; 0 & 12; 0 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\textbf{Combined-frame results.} Table~\ref{tab:expcomb} gives the combined-frame analysis over 2,348 clarified in-scope studies (mean exposure 5.55 yr in 2016--2023, 1.87 yr in 2024--2025, 3.51 yr in \emph{Nature Communications}). Fifteen of the 2,348 studies carry a primary R7 adverse record (0.64\%, 95\% CI 0.39--1.05\%), and 42 under the lenient rule (1.79\%). In 2024--2025 the single carrier is AlphaFold~3 (\texttt{W4396721167}, low arm), with three peer-reviewed critiques ({\small\nolinkurl{10.1093/nar/gkag608}}, {\small\nolinkurl{10.1021/acs.jcim.6c03068}}, {\small\nolinkurl{10.34133/csbj.0142}}). In \emph{Nature Communications}, the four carriers are three Author Corrections recovered via PMC XML---lowering global sea-level exposure estimates ({\small\nolinkurl{10.1038/s41467-019-13552-0}}, low arm), correcting duplicate entries in a materials-property prediction model ({\small\nolinkurl{10.1038/s41467-020-17054-2}}, low arm), and amending a biophysical neural-adaptation hardware claim ({\small\nolinkurl{10.1038/s41467-025-57762-1}}, high arm)---plus one peer-reviewed critique of \emph{Klebsiella} phage adsorption prediction ({\small\nolinkurl{10.1371/journal.pcbi.1014350}}, middle arm). Across 9 strata (era $\times$ venue group), the primary Mantel--Haenszel OR is 0.85 (95\% CI 0.21--3.41; risk difference $+0.05$ pp, $-0.66$ to $+1.36$; logistic OR 0.93, 0.23--3.74; exact RR 1.20, 0.21--4.82). At the combined low-arm rate (0.62\%, 9/1,452) and arm sizes (449 vs.\ 1,452), exact Fisher power is 23.9\%, 58.0\% and 94.4\% for ORs of 2, 3 and 5 (43.8\%, 87.7\% and 99.9\% at the pilot rate of 1.36\%).
+
+For re-tests in the newer sources, due to Semantic Scholar HTTP~429 throttling on anonymous requests (Disclosures, item~3), we drew a reproducible seeded random sample of 200 of the 1,729 clarified in-scope newer studies (\texttt{seed=20261228}, 0 failed requests, 197 with usable citing papers, 1 without DOI/404, 15,629 citations scanned, 1,518 citing papers coded). Pooled with the clarified 2016--2023 census (803 studies, 6,331 citing papers total), 28 papers are primary re-tests (0.44\%, 95\% CI 0.31--0.64\%) and 58 lenient; high-arm papers are re-tested less often (2/1,123 = 0.18\% vs.\ 22/4,090 = 0.54\%, cluster-bootstrap difference $-0.36$ pp, 95\% CI $-0.69$ to $-0.01$; lenient $-0.67$ pp, $-1.13$ to $-0.17$), consistent with the cost asymmetry of testing a new physical synthesis versus reusing existing data.
+
+\begin{table}[ht]
+\centering
+\caption{Combined-frame analysis (secondary; clarified scope across 9 strata: 2016--19, 2020--23, and 2024--25 $\times$ NSC, PSA, and \emph{Nat.\ Commun.}). Adverse rows give carriers / studies (\%); re-test rows pool clarified 2016--2023 studies with the 200-study seeded newer S2 sample (cluster-bootstrap RD, seed \texttt{7}, 4,000 resamples).}
+\label{tab:expcomb}
+\scriptsize
+\setlength{\tabcolsep}{4pt}
+\resizebox{\linewidth}{!}{%
+\begin{tabular}{@{}llrrl@{}}
+\toprule
+Frame & Outcome, rule & High & Low & Estimate [95\% CI] \\
+\midrule
+Combined (2,348) & adverse, primary (R7) & 3/449 (0.67) & 9/1,452 (0.62) & MH OR 0.85 [0.21, 3.41] \\
+ & adverse, lenient (R7) & 11/449 (2.45) & 21/1,452 (1.45) & MH OR 1.47 [0.66, 3.28] \\
+ & adverse, logistic$^{a}$ & \multicolumn{2}{c}{12 events, $n=1{,}901$} & OR 0.93 [0.23, 3.74] \\
+ & per 100 study-years (R7) & 0.19 & 0.16 & RR 1.20 [0.21, 4.82] \\
+ & re-tests, primary & 2/1,123 (0.18) & 22/4,090 (0.54) & RD $-0.36$ pp [$-0.69, -0.01$] \\
+ & re-tests, lenient & 4/1,123 (0.36) & 42/4,090 (1.03) & RD $-0.67$ pp [$-1.13, -0.17$] \\
+2024--25 (427) & adverse, primary (R7) & 0/81 (0.00) & 1/286 (0.35) & RD $-0.35$ pp [$-1.95, +4.19$] \\
+\emph{Nat.\ Commun.} (1,302) & adverse, primary (R7) & 1/259 (0.39) & 2/760 (0.26) & MH OR 1.35 [0.12, 15.31] \\
+Newer, together (1,729) & adverse, primary (R7) & 1/340 (0.29) & 3/1,046 (0.29) & MH OR 0.83 [0.09, 8.00] \\
+\bottomrule
+\multicolumn{5}{@{}p{0.97\linewidth}@{}}{\footnotesize $^{a}$IRLS logistic regression on arm (high = 1), publication year minus 2020, $\log(1 + \text{citations/year})$, venue group (PSA, \emph{Nat.\ Commun.}), and $\log(\text{exposure})$. Middle-arm primary R7 carriers: 3/447 combined (0/60 in 2024--25, 1/283 in \emph{Nat.\ Commun.}).}
+\end{tabular}%
+}
+\end{table}
+
+\textbf{Sensitivities.} Table~\ref{tab:expsens} reports all 12 sensitivities of the combined-frame contrast; point estimates remain between 0.65 and 1.47 across every variant, and every confidence interval spans 1.
+
+\begin{table}[ht]
+\centering
+\caption{Sensitivities of the combined-frame contrast (carriers / studies; MH OR across applicable era $\times$ venue-group strata).}
+\label{tab:expsens}
+\scriptsize
+\setlength{\tabcolsep}{4.5pt}
+\begin{tabular}{@{}lccc@{}}
+\toprule
+Variant & High & Low & MH OR [95\% CI] \\
+\midrule
+Combined frame, primary rule (R7) & 3/449 & 9/1,452 & 0.85 [0.21, 3.41] \\
+Lenient rule (R7) & 11/449 & 21/1,452 & 1.47 [0.66, 3.28] \\
+After text recovery (R12) & 3/449 & 10/1,452 & 0.75 [0.19, 2.94] \\
+Independent set's adverse studies added & 3/449 & 12/1,452 & 0.65 [0.17, 2.49] \\
+2016--23 sample (main-text primary) & 2/77 & 6/292 & 0.93 [0.16, 5.45] \\
+2016--23 works (main-text full frame) & 2/110 & 6/442 & 1.03 [0.18, 5.79] \\
+2016--23 works, with the clarification & 2/109 & 6/406 & 0.87 [0.15, 5.00] \\
+Five journals 2016--25 (clarified) & 2/190 & 7/692 & 0.70 [0.13, 3.83] \\
+\emph{Nature Communications} alone & 1/259 & 2/760 & 1.35 [0.12, 15.31] \\
+Excluding 2024--25 & 2/223 & 7/803 & 0.74 [0.13, 4.08] \\
+Scope-disputed studies included & 3/465 & 9/1,737 & 0.96 [0.24, 3.81] \\
+Without the AI-hardware clarification & 3/450 & 9/1,499 & 0.95 [0.24, 3.75] \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\textbf{Independent set and re-test agreement.} Publisher listings from Crossref (\emph{Nature Communications} 2016+, five journals 2024+, capped at 1,200 rows per \emph{Nature Communications} query; 46 matched pairs, 37/38 short notices enriched via PubMed/PMC/Unpaywall) and the dispute-pattern screen across the 5,958 citing papers with contexts in the 200-study newer S2 sample (40 hits) yield 85 deduplicated pairs (17 in 2024--2025, 68 in \emph{Nature Communications}). Both blind coders judged all 85 pairs as \texttt{neither}, leaving combined independent-set recall unchanged from 2016--2023 at 7/10 (70\%, 95\% CI 40--89\%). Dividing 15/2,348 by 7/10 gives a purely descriptive recall-corrected rate of 0.91\% (0.51--1.87\%, seed \texttt{20261213}, 20,000 draws) and an observed minimum of 18/2,348 (0.77\%, Clopper--Pearson 0.45--1.21\%); because newer-work recall was not separately validated with positive independent-set events, we do not treat the 2016--2023 recall as transferring automatically. On the 1,518 newer citing papers, six-class re-test agreement is 76.9\% (1,168/1,518; $\kappa = 0.49$, binary re-test $\kappa = 0.67$): 95.9\% on the 734 papers with citation contexts versus 59.2\% on the 784 without contexts (unclear: 12.4\% Coder~A vs.\ 32.9\% Coder~B), mirroring 2016--2023 (96.0\% of 2,476 with context vs.\ 76.8\% of 2,649 without).
+
+\textbf{Seeds and disclosures.} Seeds: AI-hardware 2016--2023 \texttt{20261219}; newer design \texttt{20261220}--\texttt{20261221}; newer AI-hardware \texttt{20261222}--\texttt{20261223}; Stage-1 \texttt{20261224}--\texttt{20261225} (anchor IDs \texttt{20261234}--\texttt{20261235}); Stage-2 \texttt{20261226}--\texttt{20261227} (anchor IDs \texttt{20261236}--\texttt{20261237}); re-test 200-study sample \texttt{20261228}; independent-set packet \texttt{20261230}; anchor draws \texttt{20261231}--\texttt{20261232}; recall MC \texttt{20261213}. Disclosures: (1) Crossref's heavy \texttt{filter=updates:} list query was skipped in favor of each work's \texttt{updated-by} field (which yielded identical notices in our primary check). (2) PubPeer returned HTTP~429 (\texttt{Retry-After: 45}) and was run as a separate polite pass honoring \texttt{Retry-After} across all 42 batches of 2,086 rubric-target DOIs. (3) Semantic Scholar anonymous requests throttled heavily on newer works, so re-test sampling and citation-sentence screening covered a reproducible, unbiased seeded random sample of 200 of the 1,729 clarified in-scope newer studies (0 failed requests); all adverse-verdict checks remained a 100\% census of all 4,313 expansion works. (4) Crossref \emph{Nature Communications} Author/Publisher Correction title queries were capped at 1,200 rows each. (5) The combined frame is reported here as secondary; the main text preserves the 2016--2023 primary analysis unchanged.
+
+\section{Reproducibility}
+\label{app:repro}
+
+Verbatim prompts, full query strings, packet formats and coding rules are archived at \url{https://github.com/hlguo1/checked-claims-ai4sci}, with the code and every ID list named below.
+
+\textbf{Frame.} OpenAlex \texttt{works} API, \texttt{type:article}, \texttt{publication\_year:2016-2023}, sources \emph{Nature} (\texttt{S137773608}), \emph{Science} (\texttt{S3880285}), \emph{Cell} (\texttt{S110447773}), \emph{PNAS} (\texttt{S125754415}) and \emph{Science Advances} (\texttt{S2737427234}), matching the 10 AI terms in title or abstract. The sorted list of 1,915 unique IDs is the reference frame (SHA-256):\\
+{\footnotesize\nolinkurl{4091cc2c20eaa7d781564957d040ba4cc4a4a7085760a7c8e361e3a862de2fc9}}\\
+Appendix~\ref{app:extension} lists the expansion frames, SHA-256 hashes, calibration seeds and scripts:\\
+{\footnotesize\raggedright\nolinkurl{code/fetch_expansion.py}, \nolinkurl{code/run_expansion_verdict_check.py}, \nolinkurl{code/exp_text_recovery.py}, \nolinkurl{code/fetch_exp_retests.py}, \nolinkurl{code/fetch_exp_independent_set.py}, \nolinkurl{code/analyze_expansion.py}.\par} Missing abstracts (under 50 characters) came from PubMed or, failing that, Semantic Scholar. Exposure cutoff: 21 December 2026 (minimum 0.5 yr).
+
+\textbf{Seeds and sampling.} Frame order: the released list, sorted as strings, shuffled with {\small\texttt{random.\allowbreak Random(20261114)}}; positions 1--1,279 form the sample, 1,280--1,915 the completion. Re-test sampling uses {\small\texttt{random.\allowbreak Random("retest|" + oa\_id)}} to pick a page offset into Semantic Scholar's citation list (0 if at most 1,000 citations, else uniform up to $\min(n, 10^4) - 1000$), draw up to 12 citing papers with an abstract or citation context, and code up to the first eight. Recall and corrected rates: seeds 11 (known and hand-found sets), 12 (purposive), 13 (independent set) and \texttt{20261213} (combined frame), 20,000 draws.
+
+\textbf{Coders.} \emph{Coder~A} (direct first-principles rubric prompt) and \emph{Coder~B} (structured exclusion-and-evidence checklist prompt) ran in fresh isolated agent sessions per batch, reading only their single packet and writing only their output, with no web access, on the same underlying model family. Eight untitled-record OpenAlex abstract collisions on PNAS/Nature notices were skipped automatically via lexical overlap during recovery (and 3 unrecoverable PNAS collisions inside the independent set were cleared and re-coded blindly). All 18 public web notice snippets used as a last-resort fallback are archived with exact source URLs in \texttt{data/web\_recovery\_snippets.json}.
+
+\textbf{Rubric outputs.} Scope is ``in'' or ``out''; a coder who finds the title and abstract insufficient answers ``out''. In-scope works receive integer codes 0--2 (null only when out of scope). The 59 sample scope disagreements (23 in completion) are where coders read the abstract boundary differently.
+
+\textbf{Rules.} R1 scope: in when both coders say in. R2 arm: both $\mathrm{C2d} = 2$ high, both 0 low, otherwise middle. R3 primary: a record counts when both coders give a counting label (correction or critique; mixed $\to$ critique). R4 lenient: either coder gives a counting label. R5 carrier: a study with at least one counting record; PubPeer never counts. R6 routes: Crossref, Retraction Watch, PubMed erratum/retraction/expression-of-concern links, and citing letters go straight to judging; PubMed comment links and title-matched citing works pass the title screen where either coder's yes sends them on; deduplicated per study by DOI in order Crossref, RW, PubMed, \texttt{citing\_screen}, \texttt{letter\_route}. R7 linked notices are judged on expanded/full text where available (22 of 30 recovered in 2016--2023; 72 of 73 in Appendix~\ref{app:extension}). R8 re-test: both coders (primary) or either (lenient) choose a re-test class. R9 new-data re-test: classed as new data by both post hoc. R10 confirmation: both coders; overridden by any primary adverse record. R11 exposure: publication date to 21 December 2026 (min.\ 0.5 yr). R12 text: Stage-2 records under 100 characters also judged on recovered text. R13 corrected rate: $(x/n)/(k/m)$ with 95\% CI from $\mathrm{Beta}(x+\tfrac{1}{2}, n-x+\tfrac{1}{2})/\mathrm{Beta}(k+\tfrac{1}{2}, m-k+\tfrac{1}{2})$ draws.
+
+\textbf{Statistics and power.} Analysis uses pure Python~3 standard-library code (\texttt{code/stats\_lib.py}, \texttt{code/analyze.py}, \texttt{code/analyze\_expansion.py}): two-sided Fisher exact tests; Wilson intervals for adverse and re-test rates; Clopper--Pearson intervals for observed minimums; Newcombe hybrid intervals for risk differences; exact conditional interval for the rate ratio; Cohen's $\kappa$. Mantel--Haenszel odds ratios use Robins--Breslow--Greenland intervals over four strata, with (high carriers, high others, low carriers, low others) of $(1,5,2,14)$ for 2016--19 \emph{Nature}/\emph{Science}/\emph{Cell}, $(0,7,1,61)$ for 2016--19 \emph{PNAS}/\emph{Science Advances}, $(1,30,1,41)$ for 2020--23 \emph{Nature}/\emph{Science}/\emph{Cell} and $(0,33,2,170)$ for 2020--23 \emph{PNAS}/\emph{Science Advances} (9 strata in Appendix~\ref{app:extension}). Logistic regression (IRLS) uses intercept, arm (high = 1), year minus 2020, $\log(1+\text{citations/year})$, and venue tier (plus $\log(\text{exposure})$ in Appendix~\ref{app:extension}). Exact binomial-enumeration power sets $p_1 = \psi p_0 / (1 - p_0 + \psi p_0)$ at $\alpha = 0.05$. Unit and integration tests in \texttt{code/tests/test\_analysis.py} verify all primitives and recompute R1--R5, R7, R8--R9, R12, R13, purposive evidence coding, Table~1 row counts, and Appendix~\ref{app:extension} checksums, calibration scores, AI-hardware clarification and combined-frame counts directly from raw JSONL files (11/11 pass, zero warnings under \texttt{python3 -W error}).
+
+\end{document}

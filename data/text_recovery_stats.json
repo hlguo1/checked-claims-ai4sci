@@ -1,0 +1,21 @@
+{
+  "checked_count": 123,
+  "linked_notices_total": 30,
+  "linked_notices_recovered": 22,
+  "recovered_count": 44,
+  "by_source": {
+    "pmc_fulltext": 11,
+    "unpaywall_pdf": 11,
+    "pubmed": 6,
+    "web_snippet": 13,
+    "semanticscholar_abstract": 2,
+    "openalex": 1
+  },
+  "s2_stats": {
+    "live_attempts": 0,
+    "live_ok": 0,
+    "live_404": 0,
+    "live_429_exhausted": 0,
+    "live_other_err": 0
+  }
+}

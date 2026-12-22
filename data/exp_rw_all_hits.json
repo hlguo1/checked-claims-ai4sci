@@ -1,0 +1,29 @@
+{
+  "rw_rows": 74813,
+  "hits": [
+    {
+      "id": "W4402474910",
+      "source_group": "2024_25",
+      "doi": "10.1126/science.adq1814",
+      "title": "Durably reducing conspiracy beliefs through dialogues with AI",
+      "scope_a": "out",
+      "scope_b": "out",
+      "hw_a": null,
+      "hw_b": null,
+      "notices": [
+        {
+          "RetractionDOI": "10.1126/science.aem1178",
+          "RetractionNature": "Correction",
+          "RetractionDate": "10/22/2026 0:00",
+          "Reason": "Error in Analyses;Error in Data;Error in Methods;Upgrade/Update of Prior Notice(s);"
+        },
+        {
+          "RetractionDOI": "10.1126/science.aej2383",
+          "RetractionNature": "Expression of concern",
+          "RetractionDate": "6/11/2026 0:00",
+          "Reason": "Concerns/Issues about Data;Concerns/Issues about Results and/or Conclusions;EOC Lifted;Error in Data;Error in Methods;Investigation by Journal/Publisher;Investigation by Third Party;Updated to Correction;"
+        }
+      ]
+    }
+  ]
+}

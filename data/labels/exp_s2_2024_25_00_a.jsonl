@@ -1,0 +1,60 @@
+{"id":"ES2A_0001","verdict":"neither","rationale":"Preprint on Zenodo (not peer-reviewed) evaluating general TCR representations rather than TULIP's headline claims."}
+{"id":"ES2A_0002","verdict":"neither","rationale":"Preprint on Research Square (not peer-reviewed)."}
+{"id":"ES2A_0003","verdict":"neither","rationale":"Author reply defending the original study rather than a non-author critique or replication."}
+{"id":"ES2A_0004","verdict":"neither","rationale":"Author reply with empty candidate text (insufficient evidence and not a non-author critique)."}
+{"id":"ES2A_0005","verdict":"neither","rationale":"Evaluates substitution-attack perplexity on a small ESM-2 (8M) model and biosecurity governance without disputing or re-testing the study's headline claims."}
+{"id":"ES2A_0006","verdict":"neither","rationale":"Reproduces a separate 2007–2023 geodetic InSAR/GNSS inversion model rather than the target study's ML-based seismic catalog findings."}
+{"id":"ES2A_0007","verdict":"neither","rationale":"Broad conceptual discussion of epistemic limits in protein function prediction without specifically disputing or re-testing the target study's headline claims."}
+{"id":"ES2A_0008","verdict":"critique","rationale":"Peer-reviewed non-author article systematically testing AlphaFold 3 under mutations and finding severe structural invariance and unreliable confidence metrics that dispute its accuracy and generalization claims."}
+{"id":"ES2A_0009","verdict":"neither","rationale":"Empty candidate text provides insufficient evidence to determine whether the correction alters a headline claim."}
+{"id":"ES2A_0010","verdict":"neither","rationale":"Brief descriptive editorial highlight summarizing the study without disputing or re-testing its claims."}
+{"id":"ES2A_0011","verdict":"neither","rationale":"Single-protein application finding experimental discrepancies with an unspecified AlphaFold-predicted NS4B oligomer model, without disputing AlphaFold 3's headline benchmark claims."}
+{"id":"ES2A_0012","verdict":"neither","rationale":"Tests unnamed ML conformational sampling for downstream rigid protein-protein docking rather than disputing or reproducing BioEmu's headline claims."}
+{"id":"ES2A_0013","verdict":"neither","rationale":"Empty candidate text provides insufficient evidence (and title suggests a positive commentary)."}
+{"id":"ES2A_0014","verdict":"neither","rationale":"Empty candidate text provides insufficient evidence (and title suggests a positive commentary)."}
+{"id":"ES2A_0015","verdict":"neither","rationale":"Preprint on bioRxiv (not peer-reviewed) assessing PoseBusters checks on RNA-ligand complexes."}
+{"id":"ES2A_0016","verdict":"neither","rationale":"Preprint on Research Square (not peer-reviewed)."}
+{"id":"ES2A_0017","verdict":"neither","rationale":"Preprint on Research Square (not peer-reviewed)."}
+{"id":"ES2A_0018","verdict":"neither","rationale":"Empty candidate text for a research highlight/commentary."}
+{"id":"ES2A_0019","verdict":"neither","rationale":"Empty candidate text for a research highlight/commentary."}
+{"id":"ES2A_0020","verdict":"neither","rationale":"Empty candidate text for a research highlight/commentary."}
+{"id":"ES2A_0021","verdict":"critique","rationale":"Peer-reviewed non-author review demonstrating issues with AlphaFold 3 on protein-DNA recognition and challenging its headline protein-nucleic acid interaction accuracy claim."}
+{"id":"ES2A_0022","verdict":"neither","rationale":"Brief descriptive editorial highlight summarizing the study without disputing or re-testing its claims."}
+{"id":"ES2A_0023","verdict":"neither","rationale":"Empty candidate text provides insufficient evidence (and title suggests a positive commentary)."}
+{"id":"ES2A_0024","verdict":"neither","rationale":"Protocol and application paper using AlphaFold 3 to model glycans with caveats on static models, neither disputing nor re-testing its headline benchmark claims."}
+{"id":"ES2A_0025","verdict":"neither","rationale":"Preprint on arXiv (not peer-reviewed)."}
+{"id":"ES2A_0026","verdict":"neither","rationale":"Preprint on Zenodo (not peer-reviewed)."}
+{"id":"ES2A_0027","verdict":"neither","rationale":"Descriptive commentary summarizing the study without disputing or re-testing its claims."}
+{"id":"ES2A_0028","verdict":"neither","rationale":"Empty candidate text provides insufficient evidence to evaluate whether this letter disputes a headline claim."}
+{"id":"ES2A_0029","verdict":"neither","rationale":"Empty candidate text provides insufficient evidence to evaluate whether this article critiques or re-tests GDML."}
+{"id":"ES2A_0030","verdict":"neither","rationale":"Empty candidate text for a commentary/highlight."}
+{"id":"ES2A_0031","verdict":"neither","rationale":"Protocol paper on modeling glycans with AlphaFold 3 that does not mention, dispute, or re-test RoseTTAFold All-Atom."}
+{"id":"ES2A_0032","verdict":"neither","rationale":"Preprint on SSRN (not peer-reviewed) with empty candidate text."}
+{"id":"ES2A_0033","verdict":"neither","rationale":"General literature-based conceptual analysis of diffusion models for crystal design that does not name or specifically dispute MatterGen's headline claims."}
+{"id":"ES2A_0034","verdict":"critique","rationale":"Peer-reviewed non-author perspective directly examining the study's materials-discovery claims and finding scant evidence of novel, credible, and useful compounds."}
+{"id":"ES2A_0035","verdict":"neither","rationale":"Empty candidate text for a commentary/highlight."}
+{"id":"ES2A_0036","verdict":"neither","rationale":"Author reply with empty candidate text."}
+{"id":"ES2A_0037","verdict":"neither","rationale":"Empty candidate text provides insufficient evidence to evaluate the article's relationship to NeuralGCM."}
+{"id":"ES2A_0038","verdict":"neither","rationale":"Preprint on arXiv (not peer-reviewed)."}
+{"id":"ES2A_0039","verdict":"critique","rationale":"Peer-reviewed non-author PNAS comment disputing the study's domestication-history introgression claim due to inclusion of highly admixed recent-hybrid genotypes."}
+{"id":"ES2A_0040","verdict":"neither","rationale":"Positive commentary praising the study rather than disputing or re-testing its claims."}
+{"id":"ES2A_0041","verdict":"neither","rationale":"Empty candidate text for a commentary/highlight."}
+{"id":"ES2A_0042","verdict":"neither","rationale":"Brief descriptive editorial highlight summarizing the study without disputing or re-testing its claims."}
+{"id":"ES2A_0043","verdict":"neither","rationale":"Critiques general crystal structure prediction benchmark datasets and match-rate metrics rather than disputing GNoME's headline stability-discovery claims."}
+{"id":"ES2A_0044","verdict":"neither","rationale":"Letter critiques a different Heliyon review on epitope-based vaccine design rather than RoseTTAFold All-Atom."}
+{"id":"ES2A_0045","verdict":"neither","rationale":"Preprint on arXiv (not peer-reviewed)."}
+{"id":"ES2A_0046","verdict":"neither","rationale":"Empty candidate text provides insufficient evidence to judge whether this commentary critiques the study."}
+{"id":"ES2A_0047","verdict":"neither","rationale":"Letter responding to a separate editorial while positively citing the study's in silico toxin-neutralizing approach."}
+{"id":"ES2A_0048","verdict":"neither","rationale":"Unrelated correspondence on biliary tract cancer with empty candidate text."}
+{"id":"ES2A_0049","verdict":"neither","rationale":"Preprint on arXiv (not peer-reviewed)."}
+{"id":"ES2A_0050","verdict":"neither","rationale":"Preprint on bioRxiv (not peer-reviewed)."}
+{"id":"ES2A_0051","verdict":"neither","rationale":"Empty candidate text provides insufficient evidence to judge whether this comment disputes the study's headline claims."}
+{"id":"ES2A_0052","verdict":"neither","rationale":"Unrelated author reply with empty candidate text."}
+{"id":"ES2A_0053","verdict":"neither","rationale":"Empty candidate text for a research highlight/commentary."}
+{"id":"ES2A_0054","verdict":"neither","rationale":"Preprint on bioRxiv (not peer-reviewed)."}
+{"id":"ES2A_0055","verdict":"critique","rationale":"Peer-reviewed non-author Science comment directly disputing DM21's headline claim of generalizable accuracy on strongly correlated systems."}
+{"id":"ES2A_0056","verdict":"neither","rationale":"Preprint on arXiv (not peer-reviewed)."}
+{"id":"ES2A_0057","verdict":"neither","rationale":"Empty candidate text provides insufficient evidence to determine whether the correction alters a headline claim."}
+{"id":"ES2A_0058","verdict":"neither","rationale":"Preprint on bioRxiv (not peer-reviewed)."}
+{"id":"ES2A_0059","verdict":"neither","rationale":"Empty candidate text provides insufficient evidence to determine whether the correction alters a headline claim."}
+{"id":"ES2A_0060","verdict":"neither","rationale":"Author reply with empty candidate text."}
