@@ -1,6 +1,6 @@
 # Checked Claims Are Rare in AI for Science: Verdicts, Re-tests and a Check with Measured Recall
 
-**Haolin Guo** (Columbia University, [`hg2691@columbia.edu`](mailto:hg2691@columbia.edu)), **Zhiruo Zhao** (Barnard College), and **Shuyan Chen** (Barnard College)
+[**Haolin Guo**](https://hlguo1.github.io/) (Columbia University, [`hg2691@columbia.edu`](mailto:hg2691@columbia.edu) · [Google Scholar](https://scholar.google.com/citations?user=U6IoAjQAAAAJ&hl=en) · [ORCID](https://orcid.org/0000-0001-5704-3616)), **Zhiruo Zhao** (Barnard College), and **Shuyan Chen** (Barnard College)
 
 ![Python 3.10+ stdlib only](https://img.shields.io/badge/Python-3.10%2B%20stdlib%20only-blue)
 ![License: MIT](https://img.shields.io/badge/License-MIT-green)
